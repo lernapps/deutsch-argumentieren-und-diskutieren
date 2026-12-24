@@ -1,0 +1,62 @@
+# Modus finden: der Beitrag, der die Diskussion nicht weiterbringt.
+# Für diese App geschrieben (CC BY 4.0); Personen und Zahlen sind erfunden.
+- id: wasser
+  frage: "Ein Beitrag bringt die Diskussion nicht weiter. Tippe ihn an und sag, was die Person tut."
+  zeile: 4
+  regel: wiederholt
+  hinweis: "Frag bei jeder Sprechblase: Geht sie auf das ein, was davor gesagt wurde, und kommt etwas Neues dazu?"
+  zeilen:
+    - { wer: Ada, text: "Ein Wasserspender wäre gut, weil viele im Sommer zu wenig trinken." }
+    - { wer: Ben, text: "Aber die Wartung kostet jedes Jahr Geld, sagt die Hausmeisterin." }
+    - { wer: Cem, text: "Die Wartung könnte der Förderverein bezahlen, er sucht gerade ein Projekt." }
+    - { wer: Ada, text: "Ich sage doch: Ein Spender ist gut. Wirklich richtig gut!" }
+- id: start
+  frage: "Ein Beitrag bringt die Diskussion nicht weiter. Tippe ihn an und sag, was die Person tut."
+  zeile: 2
+  regel: anderes
+  hinweis: "Frag bei jeder Sprechblase: Geht sie auf das ein, was davor gesagt wurde, und kommt etwas Neues dazu?"
+  zeilen:
+    - { wer: Eli, text: "Ich bin gegen den späteren Start, weil der Bus danach nicht mehr passt." }
+    - { wer: Dana, text: "Das Essen in der Mensa schmeckt aber inzwischen viel besser." }
+    - { wer: Fin, text: "Man könnte die Busfirma fragen, ob sie eine Fahrt verschiebt." }
+    - { wer: Gül, text: "Und wenn die Firma Nein sagt, hätten die Buskinder ein großes Problem." }
+- id: radweg
+  frage: "Ein Beitrag bringt die Diskussion nicht weiter. Tippe ihn an und sag, was die Person tut."
+  zeile: 3
+  regel: persoenlich
+  hinweis: "Frag bei jeder Sprechblase: Geht sie auf das ein, was davor gesagt wurde, und kommt etwas Neues dazu?"
+  zeilen:
+    - { wer: Hana, text: "Ein Radweg vor der Schule schützt die Kinder auf dem Rad." }
+    - { wer: Ivo, text: "Dafür müssten aber Parkplätze weg, so steht es im Plan der Stadt." }
+    - { wer: Jule, text: "Typisch Ivo, du denkst immer nur an die Autos deiner Eltern." }
+    - { wer: Kim, text: "Wie viele Parkplätze sind es, und gibt es in der Nähe Ersatz?" }
+- id: buecherei
+  frage: "Ein Beitrag bringt die Diskussion nicht weiter. Tippe ihn an und sag, was die Person tut."
+  zeile: 3
+  regel: wiederholt
+  hinweis: "Frag bei jeder Sprechblase: Geht sie auf das ein, was davor gesagt wurde, und kommt etwas Neues dazu?"
+  zeilen:
+    - { wer: Mo, text: "Ich bin gegen die Mittagsöffnung, weil niemand aufpassen kann." }
+    - { wer: Nia, text: "Ältere Schülerinnen könnten aufpassen, drei haben sich schon gemeldet." }
+    - { wer: Mo, text: "Es geht nicht, weil keiner aufpassen kann. Keiner, echt!" }
+    - { wer: Ole, text: "Dürfen Schülerinnen das allein, oder muss jemand Erwachsenes dabei sein?" }
+- id: garten
+  frage: "Ein Beitrag bringt die Diskussion nicht weiter. Tippe ihn an und sag, was die Person tut."
+  zeile: 4
+  regel: anderes
+  hinweis: "Frag bei jeder Sprechblase: Geht sie auf das ein, was davor gesagt wurde, und kommt etwas Neues dazu?"
+  zeilen:
+    - { wer: Ole, text: "Ein Schulgarten wäre gut für den Biologieunterricht." }
+    - { wer: Pia, text: "Aber wer gießt die Pflanzen in den Sommerferien?" }
+    - { wer: Rui, text: "Die Ferienbetreuung ist im Haus und könnte das übernehmen." }
+    - { wer: Sam, text: "Die Klassenzimmer müssten dringend einmal gestrichen werden." }
+- id: handy
+  frage: "Ein Beitrag bringt die Diskussion nicht weiter. Tippe ihn an und sag, was die Person tut."
+  zeile: 2
+  regel: persoenlich
+  hinweis: "Frag bei jeder Sprechblase: Geht sie auf das ein, was davor gesagt wurde, und kommt etwas Neues dazu?"
+  zeilen:
+    - { wer: Tara, text: "Ein Handyverbot wäre gut, weil dann mehr Leute miteinander reden." }
+    - { wer: Uwe, text: "Das sagst du doch nur, weil dein eigenes Handy kaputt ist." }
+    - { wer: Vera, text: "Viele rufen aber bei Stundenausfall zu Hause an." }
+    - { wer: Tara, text: "Für solche Anrufe könnte es eine Handyecke am Eingang geben." }

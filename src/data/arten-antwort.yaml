@@ -1,0 +1,7 @@
+# Drei Arten zu entkräften.
+- id: stimmtnicht
+  name: Sie zeigt, dass es nicht stimmt.
+- id: wenigerwichtig
+  name: Sie zeigt, dass es weniger wiegt.
+- id: ausweg
+  name: Sie nennt einen Ausweg.

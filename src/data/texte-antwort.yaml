@@ -1,0 +1,10 @@
+# Texte der Gesprächsszene. Ein Datensatz.
+- regelFrage: Wie entkräftet die Person?
+  satzFrage: Welchen Beitrag sagst du jetzt am besten?
+  grundFrage: Warum hilft er vor allem?
+  gewaehlt: gewählt
+  unbeantwortet: Wähle alles aus. Dann kannst du prüfen.
+  falschZeile: "Diese Sprechblase ist es nicht. {hinweis}"
+  falschRegel: "Die Stelle stimmt. Frag: Bestreitet {wer} das Gegenargument, nennt {wer} etwas Wichtigeres oder löst {wer} das Problem?"
+  falschSatz: "Dieser Beitrag hilft noch nicht. {hinweis}"
+  falschGrund: "Der Beitrag passt, die Begründung nicht: Überleg, was er mit dem Gegenargument macht."

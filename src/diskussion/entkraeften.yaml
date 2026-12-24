@@ -1,0 +1,91 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gegenargumente entkräften
+description: Zeigen, dass ein Gegenargument nicht stimmt, weniger wiegt oder sich lösen lässt.
+competencies: [diskussion-fuehren]
+scope: |
+  Entkräften heißt, auf genau das Gegenargument zu antworten: Man zeigt, dass es nicht stimmt, dass es weniger wiegt
+  als das eigene Argument, oder man nennt einen Ausweg. Danach folgt ein eigenes Argument. Wiederholen ist keine
+  Entkräftung.
+blocks:
+  - type: section
+    id: einstieg
+    title: Welche Antwort trifft?
+    blocks:
+      - type: single-choice
+        id: ek-raten
+        text: "Jemand sagt: „Ein Klassentier geht nicht, weil es am Wochenende allein ist.“ Welche Antwort trifft das?"
+        options:
+          - text: "Ein Klassentier ist aber toll, und fast alle wünschen sich eines."
+            correct: false
+            info: "Das Wochenende bleibt ungelöst. Wünsche helfen dem Tier nicht."
+          - text: "Jedes Wochenende nimmt eine andere Familie das Tier mit nach Hause."
+            correct: true
+            info: "Die Antwort löst genau das Problem, das genannt wurde."
+          - text: "In der Schule ist es montags bis freitags sehr lebendig und hell."
+            correct: false
+            info: "Das sagt nichts über Samstag und Sonntag."
+        explanation: Eine Entkräftung antwortet auf genau das, was die Gegenseite sagt.
+  - type: section
+    id: regel
+    title: Drei Wege
+    blocks:
+      - type: table
+        caption: Drei Wege, ein Gegenargument zu entkräften
+        header: [Weg, Gegenargument, Antwort]
+        rows:
+          - ["Es stimmt nicht", "„Niemand will draußen lernen.“", "„In der Umfrage waren 19 von 26 dafür.“"]
+          - [
+              "Es wiegt weniger",
+              "„Man muss Stühle tragen.“",
+              "„Das ist wenig gegen eine ganze Stunde an der frischen Luft.“",
+            ]
+          - ["Es gibt einen Ausweg", "„Bei Regen fällt alles aus.“", "„Dann nehmen wir den Pavillon.“"]
+      - type: text
+        text: Erst entkräften, dann mit einem **eigenen Argument** weitermachen. So bleibt dein Grund im Gespräch.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: "Die eigene Meinung lauter wiederholen. Das Gegenargument bleibt dabei unberührt."
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: ek-art
+        component: Gespraechsszene
+        props:
+          modus: finden
+          szenen: { data: szenen-antwort }
+          regeln: { data: arten-antwort }
+          texte: { data: texte-antwort }
+        examples:
+          accepted: [{ "seed": 1, "answer": { "zeile": 2, "regel": "ausweg" } }]
+          rejected: [{ "seed": 1, "answer": { "zeile": 1, "regel": "ausweg" } }]
+      - type: vue-component
+        id: ek-stecken
+        component: Argumentbaukasten
+        props:
+          modus: entkraeften
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted: [{ "seed": 1, "answer": { "entkraeftung": "start-pro1-x", "eigenes": "start-contra1-b" } }]
+          rejected: [{ "seed": 1, "answer": { "entkraeftung": "start-contra1-b", "eigenes": "start-pro1-x" } }]
+      - type: open-task
+        id: ek-eigene
+        task: |
+          Thema: Die Schule will das Fahrradfahren auf dem Hof verbieten. Du bist dagegen. Jemand sagt: „Radfahren
+          auf dem Hof ist gefährlich für die Kleinen.“ Schreib oder sprich eine Entkräftung und danach ein eigenes
+          Argument.
+        points:
+          - text: Meine Antwort nennt die Gefahr für die Kleinen und geht darauf ein.
+            source: /diskussion/entkraeften/#regel
+          - text: Ich nutze einen der drei Wege.
+            source: /diskussion/entkraeften/#regel
+          - text: Mein eigenes Argument bringt etwas Neues.
+            source: /argument/pruefen/#regel
+        solution: |
+          „Stimmt, die Kleinen müssen geschützt werden. Deshalb könnte das Rad nur an der Seite geschoben oder auf
+          einer markierten Spur gefahren werden. Außerdem kommt man so schneller zu den Ständern, und niemand muss das
+          Rad draußen anschließen.“

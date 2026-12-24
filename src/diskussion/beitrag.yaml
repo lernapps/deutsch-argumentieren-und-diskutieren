@@ -1,0 +1,94 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Dein Diskussionsbeitrag
+description: "In drei Schritten antworten: aufgreifen, entkräften, eigenes Argument."
+competencies: [diskussion-fuehren]
+scope: |
+  Ein Diskussionsbeitrag geht auf das Gesagte ein: Man greift das Gegenargument auf, antwortet darauf und bringt ein
+  eigenes Argument. Man wiederholt nicht nur, redet nicht am Thema vorbei und greift niemanden an.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was bringt weiter?
+    blocks:
+      - type: single-choice
+        id: bt-raten
+        text: "Nach „Ein Trinkbrunnen kostet viel.“ sagt Noor: „Ein Trinkbrunnen wäre aber schön.“ Was fehlt?"
+        options:
+          - text: "Noor sagt nicht, ob sie oder er für den Brunnen ist."
+            correct: false
+            info: "Dass Noor dafür ist, hört man an „wäre schön“."
+          - text: "Noor geht nicht auf die Kosten ein."
+            correct: true
+            info: "Das Gegenargument bleibt stehen, als hätte es niemand gesagt."
+          - text: "Noor spricht die andere Person nicht mit Namen an."
+            correct: false
+            info: "Ein Name wäre nett, die Kosten bleiben trotzdem offen."
+        explanation: Erst aufgreifen, dann antworten.
+  - type: section
+    id: regel
+    title: Drei Schritte
+    blocks:
+      - type: table
+        caption: Ein Beitrag in drei Schritten
+        header: [Schritt, Beispiel]
+        rowHeaders: true
+        rows:
+          - ["Aufgreifen", "„Du sagst, der Brunnen kostet viel.“"]
+          - ["Antworten", "„Der Förderverein hat angeboten, ihn zu bezahlen.“"]
+          - ["Eigenes Argument", "„Außerdem braucht man dann weniger Plastikflaschen.“"]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: "Mit „Aber du …“ die Person angreifen. Ein Beitrag richtet sich gegen das Argument, nicht gegen den Menschen."
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: ordering
+        id: bt-reihenfolge
+        text: "Bring diesen Beitrag in die Reihenfolge aufgreifen, antworten, eigenes Argument."
+        items:
+          - "Du meinst: keine Zeit."
+          - "Die AG kann mittags sein."
+          - "Auch lernen Kleine von Großen."
+        explanation: Erst zeigen, dass du zugehört hast, dann antworten, dann dein Grund.
+      - type: vue-component
+        id: bt-stoert
+        component: Gespraechsszene
+        props:
+          modus: finden
+          szenen: { data: szenen-stoert }
+          regeln: { data: arten-stoert }
+          texte: { data: texte-stoert }
+        examples:
+          accepted: [{ "seed": 1, "answer": { "zeile": 4, "regel": "anderes" } }]
+          rejected: [{ "seed": 1, "answer": { "zeile": 1, "regel": "anderes" } }]
+      - type: vue-component
+        id: bt-weiter
+        component: Gespraechsszene
+        props:
+          modus: weiter
+          szenen: { data: szenen-beitrag }
+          texte: { data: texte-stoert }
+        examples:
+          accepted: [{ "seed": 1, "answer": { "satz": 0, "grund": 0 } }]
+          rejected: [{ "seed": 1, "answer": { "satz": 1, "grund": 0 } }]
+      - type: open-task
+        id: bt-beitrag
+        task: |
+          Die Klasse diskutiert: „Soll es statt Noten nur noch Rückmeldungen in Worten geben?“ Jemand sagt: „Dann weiß
+          niemand, wie gut man wirklich ist.“ Du bist für die Rückmeldungen. Sag deinen Beitrag laut oder schreib ihn
+          auf, in drei Schritten.
+        points:
+          - text: Ich greife den Satz mit eigenen Worten auf.
+            source: /diskussion/beitrag/#regel
+          - text: Ich antworte genau darauf, auf einem der drei Wege.
+            source: /diskussion/entkraeften/#regel
+          - text: Ich bringe ein neues Argument mit Begründung und Beispiel.
+            source: /argument/beleg/#regel
+          - text: Ich greife niemanden an.
+            source: /diskussion/beitrag/#regel
+        solution: |
+          „Du meinst, ohne Note weiß man seinen Stand nicht. In einer Rückmeldung steht aber genau, was schon klappt
+          und was noch fehlt. Außerdem kann man damit weiterüben, zum Beispiel an den Stellen, die der Text nennt.“

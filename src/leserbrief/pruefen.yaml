@@ -85,11 +85,11 @@ blocks:
           So könnte Mikas Brief überarbeitet aussehen. Bring die Sätze in die richtige Reihenfolge. Die Argumente
           sollen sich steigern.
         items:
-          - "in Ihrem Artikel „Baustelle am Markt“ im Stadtboten vom 4. September berichten Sie über die Umwege."
-          - "Ich halte den Plan für die Bauzeit für schlecht."
-          - "Die Bagger sind von manchen Fenstern aus gut zu hören."
-          - "Durch die Umwege kommen viele Kinder zu spät zum Unterricht."
-          - "Bitte sorgen Sie dafür, dass die Busse während der Bauzeit früher fahren."
+          - "zu Ihrem Artikel „Baustelle“ vom 4. September:"
+          - "Der Plan ist schlecht."
+          - "Die Bagger sind laut."
+          - "Viele Kinder kommen zu spät."
+          - "Bitte: Busse früher fahren!"
         explanation: |
           Erst Bezug, dann Position. Der Lärm stört nur manche, die Verspätungen treffen viele und das Lernen. Deshalb
           stehen sie zuletzt vor der Forderung.

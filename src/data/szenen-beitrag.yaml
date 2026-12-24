@@ -1,0 +1,50 @@
+# Modus weiter: der beste nächste Beitrag (erster Satz und erster Grund sind richtig; die Komponente mischt).
+# Für diese App geschrieben (CC BY 4.0); Personen und Zahlen sind erfunden.
+- id: spender
+  frage: "Ben hat gesagt: „Vor dem Spender gibt es lange Schlangen.“ Du bist für den Spender."
+  hinweis: "Frag: Hörst du im Beitrag, worauf er antwortet?"
+  zeilen: []
+  saetze:
+    - "Die Schlange lässt sich teilen: zwei Spender an zwei Orten. Und so trinken auch mehr Kinder."
+    - "Ich verstehe dich, aber ein Wasserspender ist einfach eine richtig tolle Sache für uns alle, und ich will ihn unbedingt haben."
+    - "Du stellst dich doch sowieso nie an, Ben, also kann dir die Schlange ganz egal sein."
+  gruende:
+    - "Er löst das Problem mit der Schlange und bringt einen neuen Grund."
+    - "Er fängt freundlich an und bleibt beim Wasserspender."
+    - "Er zeigt Ben deutlich, was man selbst möchte."
+- id: handy
+  frage: "Uwe sagt: „Ohne Handy kann niemand bei Stundenausfall zu Hause anrufen.“ Du bist für das Verbot."
+  hinweis: "Frag: Was macht der Beitrag mit dem Anruf?"
+  zeilen: []
+  saetze:
+    - "Ich finde ein Verbot trotzdem gut, ich finde es richtig gut, und ich bleibe dabei, egal was du jetzt dazu noch sagst."
+    - "Für Anrufe reicht eine Handyecke am Eingang. So reden in der Pause alle wieder miteinander."
+    - "Danke, das ist ein Punkt. Dann reden wir doch lieber über die neuen Bänke auf dem Hof."
+  gruende:
+    - "Er beantwortet die Sorge um den Anruf und sagt, was man gewinnt."
+    - "Er bleibt bei der Meinung und gibt nicht so schnell nach."
+    - "Er bedankt sich und vermeidet damit jeden Streit."
+- id: garten
+  frage: "Pia sagt: „In den Ferien vertrocknet der Schulgarten.“ Du bist für den Garten."
+  hinweis: "Frag: Löst der Beitrag das Problem der Ferien?"
+  zeilen: []
+  saetze:
+    - "Du hast wohl keine Lust zu gießen, Pia, sonst wäre dir sicher längst etwas eingefallen."
+    - "Ein Garten ist schön, und schöne Dinge braucht jede Schule, das weiß doch wirklich jedes Kind hier."
+    - "Die Ferienbetreuung kann gießen. Und im Herbst ernten wir für das Schulfest."
+  gruende:
+    - "Er nennt jemanden für die Ferien und fügt einen Nutzen hinzu."
+    - "Er sagt, dass der Garten schön ist und zur Schule passt."
+    - "Er bringt Pia dazu, über ihren eigenen Fleiß nachzudenken."
+- id: radweg
+  frage: "Ivo sagt: „Für den Radweg fallen Parkplätze weg.“ Du bist für den Radweg."
+  hinweis: "Frag: Vergleicht oder löst der Beitrag etwas?"
+  zeilen: []
+  saetze:
+    - "Ein paar Parkplätze wiegen wenig gegen den sicheren Schulweg. Außerdem kommen dann mehr Kinder mit dem Rad."
+    - "Ich bin für den Radweg, weil ich für den Radweg bin und Radwege richtig finde."
+    - "Gut, dann reden wir nicht mehr über Parkplätze, sondern über den Sportplatz."
+  gruende:
+    - "Er wiegt Parkplätze gegen Sicherheit und bringt ein neues Argument."
+    - "Er sagt ganz klar, auf welcher Seite man steht."
+    - "Er beendet das schwierige Thema und geht zum nächsten."

@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 4 }
 ---
 
 # Plan: deutsch-argumentieren-und-diskutieren, first version
@@ -215,7 +215,7 @@ page, which a link. -->
       Creator: Orchestrator: Ja, die anderen Seiten folgen diesem Muster. Gegenseite in jedem Kapitel üben; Fehlerzahl erst nach dem ersten Prüfen.
 - [x] argument: Wiederholung und Seite pruefen mit offener Aufgabe
 - [x] ordnen: Modi vergleichen und ordnen, Seiten gewicht und steigern
-- [ ] leserbrief: Wiederholung, aufbau, pruefen, eigener-brief
+- [x] leserbrief: Wiederholung, aufbau, pruefen, eigener-brief
 - [ ] diskussion: Modus entkraeften, Wiederholung, vorbereiten, entkraeften, beitrag
 - [ ] Selbsteinschätzung je Kapitel
 - [ ] Zwei Prüfer (Kind, fachlich), dann Fable-Prüfer, Funde beheben, beide Prüfer nachprüfen

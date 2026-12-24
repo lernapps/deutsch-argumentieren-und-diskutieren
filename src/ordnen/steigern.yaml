@@ -107,7 +107,7 @@ blocks:
         explanation: Die Überleitung kündigt an, wie schwer das Folgende wiegt.
       - type: single-choice
         id: os-gegen
-        text: "Jemand ist **gegen** die längere Pause. Welche Reihenfolge ist steigernd? A: Die Busfirma schreibt, dann verpassen viele den Bus. B: Ich finde das Warten langweilig. C: Nachmittags bleibt weniger Zeit."
+        text: "Jemand ist gegen die längere Pause. Welche Reihenfolge ist steigernd? A: Die Busfirma schreibt, dann verpassen viele den Bus. B: Ich finde das Warten langweilig. C: Nachmittags bleibt weniger Zeit."
         options:
           - text: "B, dann C, dann A"
             correct: true
