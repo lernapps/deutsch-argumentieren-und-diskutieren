@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: plan
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -35,6 +35,7 @@ Gegenargumente und schreiben einen Leserbrief und einen Diskussionsbeitrag.
 - Diskussionsbeitrag aufschreiben oder laut sagen, keine Aufnahme (Orchestrator).
 - Sachlicher Brief: eigene Wiederholung mit den Begriffen aus E20 (Orchestrator).
 - Keine Geschichte, die durch die App läuft: Jede Übung nennt Anlass und Gegenüber (guess).
+- `scope` in app.yaml und je Seite, weil die App offene Aufgaben hat.
 
 ## Notes
 
@@ -136,10 +137,11 @@ erfunden (CC BY 4.0).
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
 - [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Ok zum Plan, auch zu vergleichen. In späteren Runden sind beide Argumente stark, erst die drei Fragen entscheiden; offensichtlich schwache Paare nur in der ersten Runde. Weiter mit der Musterseite.
 
 ### Content method
 
@@ -195,16 +197,16 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite argument/beleg bauen: Argumentbaukasten und Gespraechsszene aus E08 kopieren, Beleg und zirkel ergänzen, Daten, Seite mit Übungen
+- [x] Musterseite argument/beleg bauen: Argumentbaukasten und Gespraechsszene aus E08 kopieren, Beleg und zirkel ergänzen, Daten, Seite mit Übungen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.

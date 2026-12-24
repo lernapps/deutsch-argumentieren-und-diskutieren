@@ -1,0 +1,598 @@
+# Streitfragen und Bausteine für den Argumentationsbaukasten (K-10). Für diese App geschrieben (CC BY 4.0).
+# Alle Personen, Zahlen und Fachleute sind erfunden. pro und contra sind die beiden Thesen.
+# gewicht (1 bis 3) folgt den Fragen: Wie viele betrifft es? Wie schwer wiegt die Folge? Ist es belegt?
+- id: wasser
+  frage: "Soll unsere Schule einen Trinkwasserspender bekommen?"
+  pro: "Unsere Schule soll einen Trinkwasserspender bekommen."
+  contra: "Unsere Schule soll keinen Trinkwasserspender bekommen."
+  bausteine:
+    - {
+        id: wasser-pro1-b,
+        typ: begruendung,
+        seite: pro,
+        argumentId: wasser-pro1,
+        gewicht: 3,
+        text: "Wer genug trinkt, kann sich im Unterricht besser konzentrieren.",
+        warum: "Es geht um das Lernen aller Kinder, und eine Fachperson stützt es.",
+      }
+    - {
+        id: wasser-pro1-e,
+        typ: beleg,
+        seite: pro,
+        argumentId: wasser-pro1,
+        text: "Schulärztin Dr. Sommer schreibt im Elternbrief: Schon wenig Durst macht viele Kinder müde.",
+      }
+    - {
+        id: wasser-pro2-b,
+        typ: begruendung,
+        seite: pro,
+        argumentId: wasser-pro2,
+        gewicht: 2,
+        text: "Am Spender füllt man seine Flasche neu und kauft weniger Plastikflaschen.",
+        warum: "Es schont die Umwelt, gezeigt wird aber nur ein Fall.",
+      }
+    - {
+        id: wasser-pro2-e,
+        typ: beispiel,
+        seite: pro,
+        argumentId: wasser-pro2,
+        text: "Seit im Sportverein ein Spender steht, bringt Jonas jedes Mal dieselbe Flasche mit.",
+      }
+    - {
+        id: wasser-contra1-b,
+        typ: begruendung,
+        seite: contra,
+        argumentId: wasser-contra1,
+        gewicht: 2,
+        text: "Ein Spender muss oft gereinigt werden, und das kostet Arbeit.",
+        warum: "Die Arbeit trifft wenige Menschen, ist aber mit einem Angebot belegt.",
+      }
+    - {
+        id: wasser-contra1-e,
+        typ: beleg,
+        seite: contra,
+        argumentId: wasser-contra1,
+        text: "Laut Angebot der Firma muss der Spender jede Woche geputzt und jedes halbe Jahr geprüft werden.",
+      }
+    - {
+        id: wasser-contra2-b,
+        typ: begruendung,
+        seite: contra,
+        argumentId: wasser-contra2,
+        gewicht: 1,
+        text: "Vor dem Spender entstehen in der Pause lange Schlangen.",
+        warum: "Es ist eine kleine Unannehmlichkeit und nur an einem Fall gezeigt.",
+      }
+    - {
+        id: wasser-contra2-e,
+        typ: beispiel,
+        seite: contra,
+        argumentId: wasser-contra2,
+        text: "In Lenas alter Schule stand sie einmal die ganze Pause an und kam nicht zum Essen.",
+      }
+    - {
+        id: wasser-z-pro,
+        typ: stoerer,
+        seite: pro,
+        argumentId: keins,
+        art: zirkel,
+        text: "Ein Trinkwasserspender ist einfach eine gute Sache.",
+      }
+    - {
+        id: wasser-z-contra,
+        typ: stoerer,
+        seite: contra,
+        argumentId: keins,
+        art: zirkel,
+        text: "Ein Spender ist einfach keine gute Idee.",
+      }
+- id: buecherei
+  frage: "Soll die Schulbücherei länger geöffnet sein?"
+  pro: "Die Schulbücherei soll länger geöffnet sein."
+  contra: "Die Schulbücherei soll nicht länger geöffnet sein."
+  bausteine:
+    - {
+        id: buecherei-pro1-b,
+        typ: begruendung,
+        seite: pro,
+        argumentId: buecherei-pro1,
+        gewicht: 3,
+        text: "Viele Kinder haben nach dem Unterricht keinen ruhigen Platz für die Hausaufgaben.",
+        warum: "Es betrifft viele, es geht um die Hausaufgaben, und eine Zahl belegt es.",
+      }
+    - {
+        id: buecherei-pro1-e,
+        typ: beleg,
+        seite: pro,
+        argumentId: buecherei-pro1,
+        text: "Bei der Umfrage der Schülervertretung sagten 120 von 400 Kindern, dass es zu Hause oft laut ist.",
+      }
+    - {
+        id: buecherei-pro2-b,
+        typ: begruendung,
+        seite: pro,
+        argumentId: buecherei-pro2,
+        gewicht: 1,
+        text: "Wer länger stöbern kann, findet eher ein Buch, das ihm gefällt.",
+        warum: "Es ist angenehm, aber keine große Folge und nur ein Fall.",
+      }
+    - {
+        id: buecherei-pro2-e,
+        typ: beispiel,
+        seite: pro,
+        argumentId: buecherei-pro2,
+        text: "Emre entdeckte seine Lieblingsreihe erst, als er einmal bis zum Bus in der Bücherei saß.",
+      }
+    - {
+        id: buecherei-contra1-b,
+        typ: begruendung,
+        seite: contra,
+        argumentId: buecherei-contra1,
+        gewicht: 3,
+        text: "Für die zusätzlichen Stunden braucht man eine Aufsicht, und die fehlt.",
+        warum: "Ohne Aufsicht kann die Bücherei gar nicht offen sein, und die Schulleiterin sagt es selbst.",
+      }
+    - {
+        id: buecherei-contra1-e,
+        typ: beleg,
+        seite: contra,
+        argumentId: buecherei-contra1,
+        text: "Die Schulleiterin sagt: Für den Nachmittag gibt es im Moment keine freie Lehrkraft.",
+      }
+    - {
+        id: buecherei-contra2-b,
+        typ: begruendung,
+        seite: contra,
+        argumentId: buecherei-contra2,
+        gewicht: 1,
+        text: "Nachmittags fahren die meisten Kinder gleich nach Hause.",
+        warum: "Gezeigt wird nur ein einziger Nachmittag.",
+      }
+    - {
+        id: buecherei-contra2-e,
+        typ: beispiel,
+        seite: contra,
+        argumentId: buecherei-contra2,
+        text: "Gestern saß nach der sechsten Stunde nur noch Pia im Lesezimmer.",
+      }
+    - {
+        id: buecherei-z-pro,
+        typ: stoerer,
+        seite: pro,
+        argumentId: keins,
+        art: zirkel,
+        text: "Längere Öffnungszeiten sind einfach besser.",
+      }
+    - {
+        id: buecherei-z-contra,
+        typ: stoerer,
+        seite: contra,
+        argumentId: keins,
+        art: zirkel,
+        text: "Länger öffnen ist einfach unnötig.",
+      }
+- id: handy
+  frage: "Soll es in der Pause ein Handyverbot geben?"
+  pro: "In der Pause soll es ein Handyverbot geben."
+  contra: "In der Pause soll es kein Handyverbot geben."
+  bausteine:
+    - {
+        id: handy-pro1-b,
+        typ: begruendung,
+        seite: pro,
+        argumentId: handy-pro1,
+        gewicht: 3,
+        text: "Ohne Handy reden und spielen die Kinder wieder mehr miteinander.",
+        warum: "Es betrifft die ganze Schule, und eine Zählung belegt es.",
+      }
+    - {
+        id: handy-pro1-e,
+        typ: beleg,
+        seite: pro,
+        argumentId: handy-pro1,
+        text: "Die Pausenaufsicht hat gezählt: In den handyfreien Wochen spielten doppelt so viele Kinder draußen.",
+      }
+    - {
+        id: handy-pro2-b,
+        typ: begruendung,
+        seite: pro,
+        argumentId: handy-pro2,
+        gewicht: 2,
+        text: "Niemand kann heimlich gefilmt werden.",
+        warum: "Ein heimliches Video kann jemanden sehr verletzen, gezeigt wird ein Fall.",
+      }
+    - {
+        id: handy-pro2-e,
+        typ: beispiel,
+        seite: pro,
+        argumentId: handy-pro2,
+        text: "Letzte Woche hielt jemand sein Handy auf Noah, während er sein Brot fallen ließ.",
+      }
+    - {
+        id: handy-contra1-b,
+        typ: begruendung,
+        seite: contra,
+        argumentId: handy-contra1,
+        gewicht: 2,
+        text: "Mit dem Handy kann man bei Stundenausfall zu Hause Bescheid sagen.",
+        warum: "Es hilft in einer wichtigen Lage, gezeigt wird ein Fall.",
+      }
+    - {
+        id: handy-contra1-e,
+        typ: beispiel,
+        seite: contra,
+        argumentId: handy-contra1,
+        text: "Als am Dienstag die sechste Stunde ausfiel, erreichte Ida so ihren Vater.",
+      }
+    - {
+        id: handy-contra2-b,
+        typ: begruendung,
+        seite: contra,
+        argumentId: handy-contra2,
+        gewicht: 1,
+        text: "Ein Verbot lässt sich kaum kontrollieren.",
+        warum: "Es ist nur ein Problem der Aufsicht.",
+      }
+    - {
+        id: handy-contra2-e,
+        typ: beleg,
+        seite: contra,
+        argumentId: handy-contra2,
+        text: "Hausmeister Kaya sagt: Der Hof hat fünf Ecken, die von keinem Fenster zu sehen sind.",
+      }
+    - {
+        id: handy-z-pro,
+        typ: stoerer,
+        seite: pro,
+        argumentId: keins,
+        art: zirkel,
+        text: "Handys gehören einfach nicht in die Pause.",
+      }
+    - {
+        id: handy-z-contra,
+        typ: stoerer,
+        seite: contra,
+        argumentId: keins,
+        art: zirkel,
+        text: "Handys in der Pause sind einfach in Ordnung.",
+      }
+- id: radweg
+  frage: "Soll die Stadt vor unserer Schule einen Radweg bauen?"
+  pro: "Die Stadt soll vor unserer Schule einen Radweg bauen."
+  contra: "Die Stadt soll vor unserer Schule keinen Radweg bauen."
+  bausteine:
+    - {
+        id: radweg-pro1-b,
+        typ: begruendung,
+        seite: pro,
+        argumentId: radweg-pro1,
+        gewicht: 3,
+        text: "Auf einem eigenen Weg sind Kinder auf dem Rad sicherer vor Autos.",
+        warum: "Es geht um die Gesundheit vieler Kinder, und ein Bericht belegt es.",
+      }
+    - {
+        id: radweg-pro1-e,
+        typ: beleg,
+        seite: pro,
+        argumentId: radweg-pro1,
+        text: "Die Verkehrswacht schreibt in ihrem Bericht über unsere Straße: Hier überholen Autos Räder oft zu eng.",
+      }
+    - {
+        id: radweg-pro2-b,
+        typ: begruendung,
+        seite: pro,
+        argumentId: radweg-pro2,
+        gewicht: 2,
+        text: "Mit einem Radweg fahren mehr Kinder selbst zur Schule.",
+        warum: "Es ist nützlich, gezeigt wird aber nur ein Kind.",
+      }
+    - {
+        id: radweg-pro2-e,
+        typ: beispiel,
+        seite: pro,
+        argumentId: radweg-pro2,
+        text: "Seit es in der Gartenstraße einen Radweg gibt, fährt Mila jeden Morgen allein.",
+      }
+    - {
+        id: radweg-contra1-b,
+        typ: begruendung,
+        seite: contra,
+        argumentId: radweg-contra1,
+        gewicht: 2,
+        text: "Für den Radweg fallen Parkplätze vor den Läden weg.",
+        warum: "Es trifft die Läden, und der Plan belegt es.",
+      }
+    - {
+        id: radweg-contra1-e,
+        typ: beleg,
+        seite: contra,
+        argumentId: radweg-contra1,
+        text: "Im Plan der Stadt steht: Für den Weg werden zwanzig Parkplätze gestrichen.",
+      }
+    - {
+        id: radweg-contra2-b,
+        typ: begruendung,
+        seite: contra,
+        argumentId: radweg-contra2,
+        gewicht: 1,
+        text: "Während der Bauzeit kommt man schlechter zur Schule.",
+        warum: "Es ist nur vorübergehend und an einem Fall gezeigt.",
+      }
+    - {
+        id: radweg-contra2-e,
+        typ: beispiel,
+        seite: contra,
+        argumentId: radweg-contra2,
+        text: "Bei der Baustelle am Markt musste Tims Bus eine Woche lang einen Umweg fahren.",
+      }
+    - {
+        id: radweg-z-pro,
+        typ: stoerer,
+        seite: pro,
+        argumentId: keins,
+        art: zirkel,
+        text: "Ein Radweg muss einfach her.",
+      }
+    - {
+        id: radweg-z-contra,
+        typ: stoerer,
+        seite: contra,
+        argumentId: keins,
+        art: zirkel,
+        text: "Ein Radweg braucht man hier einfach nicht.",
+      }
+- id: start
+  frage: "Soll die Schule später beginnen?"
+  pro: "Die Schule soll später beginnen."
+  contra: "Die Schule soll nicht später beginnen."
+  bausteine:
+    - {
+        id: start-pro1-b,
+        typ: begruendung,
+        seite: pro,
+        argumentId: start-pro1,
+        gewicht: 3,
+        text: "Ausgeschlafene Kinder passen in der ersten Stunde besser auf.",
+        warum: "Es geht um das Lernen der ganzen Klasse, und Notizen über Wochen belegen es.",
+      }
+    - {
+        id: start-pro1-e,
+        typ: beleg,
+        seite: pro,
+        argumentId: start-pro1,
+        text: "Lehrer Demir hat vier Wochen notiert: In der zweiten Stunde melden sich viel mehr Kinder als in der ersten.",
+      }
+    - {
+        id: start-pro2-b,
+        typ: begruendung,
+        seite: pro,
+        argumentId: start-pro2,
+        gewicht: 1,
+        text: "Mehr Zeit am Morgen bedeutet ein richtiges Frühstück.",
+        warum: "Ein gutes Frühstück hilft, gezeigt wird nur ein Morgen.",
+      }
+    - {
+        id: start-pro2-e,
+        typ: beispiel,
+        seite: pro,
+        argumentId: start-pro2,
+        text: "Am Wandertag, als es später losging, aß Ben zum ersten Mal seit Langem ein Müsli.",
+      }
+    - {
+        id: start-contra1-b,
+        typ: begruendung,
+        seite: contra,
+        argumentId: start-contra1,
+        gewicht: 2,
+        text: "Dann endet der Unterricht später, und am Nachmittag bleibt weniger Zeit.",
+        warum: "Freizeit ist wichtig, gezeigt wird ein Fall.",
+      }
+    - {
+        id: start-contra1-e,
+        typ: beispiel,
+        seite: contra,
+        argumentId: start-contra1,
+        text: "Wenn Sara erst um halb fünf zu Hause ist, verpasst sie ihr Training.",
+      }
+    - {
+        id: start-contra2-b,
+        typ: begruendung,
+        seite: contra,
+        argumentId: start-contra2,
+        gewicht: 3,
+        text: "Viele Eltern müssen früh zur Arbeit und können kleine Kinder nicht allein lassen.",
+        warum: "Es betrifft viele Familien, und eine Zahl belegt es.",
+      }
+    - {
+        id: start-contra2-e,
+        typ: beleg,
+        seite: contra,
+        argumentId: start-contra2,
+        text: "Im Elternrat sagten 14 von 20 Eltern, dass sie um halb acht aus dem Haus müssen.",
+      }
+    - {
+        id: start-z-pro,
+        typ: stoerer,
+        seite: pro,
+        argumentId: keins,
+        art: zirkel,
+        text: "Später anfangen ist einfach besser.",
+      }
+    - {
+        id: start-z-contra,
+        typ: stoerer,
+        seite: contra,
+        argumentId: keins,
+        art: zirkel,
+        text: "Früh anfangen ist einfach richtig.",
+      }
+- id: garten
+  frage: "Soll unsere Klasse ein Beet im Schulgarten pflegen?"
+  pro: "Unsere Klasse soll ein Beet im Schulgarten pflegen."
+  contra: "Unsere Klasse soll kein Beet im Schulgarten pflegen."
+  bausteine:
+    - {
+        id: garten-pro1-b,
+        typ: begruendung,
+        seite: pro,
+        argumentId: garten-pro1,
+        gewicht: 2,
+        text: "Beim Gärtnern sehen wir selbst, wie Pflanzen wachsen.",
+        warum: "Man lernt dabei viel, gezeigt wird ein Fall.",
+      }
+    - {
+        id: garten-pro1-e,
+        typ: beispiel,
+        seite: pro,
+        argumentId: garten-pro1,
+        text: "In der Grundschule hat Ole aus einem Kern eine Sonnenblume gezogen und jede Woche gemessen.",
+      }
+    - {
+        id: garten-pro2-b,
+        typ: begruendung,
+        seite: pro,
+        argumentId: garten-pro2,
+        gewicht: 2,
+        text: "Blühende Beete bieten Insekten Futter.",
+        warum: "Es hilft Tieren, und eine Fachperson sagt es.",
+      }
+    - {
+        id: garten-pro2-e,
+        typ: beleg,
+        seite: pro,
+        argumentId: garten-pro2,
+        text: "Frau Roth vom Imkerverein sagt: Auf dem Lavendel im Schulgarten sitzen im Juni sehr viele Bienen.",
+      }
+    - {
+        id: garten-contra1-b,
+        typ: begruendung,
+        seite: contra,
+        argumentId: garten-contra1,
+        gewicht: 2,
+        text: "In den Sommerferien gießt niemand das Beet.",
+        warum: "Die ganze Arbeit kann verloren gehen, gezeigt wird ein Fall.",
+      }
+    - {
+        id: garten-contra1-e,
+        typ: beispiel,
+        seite: contra,
+        argumentId: garten-contra1,
+        text: "Nach den letzten Ferien waren die Tomaten im Nachbarbeet vertrocknet.",
+      }
+    - {
+        id: garten-contra2-b,
+        typ: begruendung,
+        seite: contra,
+        argumentId: garten-contra2,
+        gewicht: 1,
+        text: "Die Pflege kostet Pausen, die einige zum Erholen brauchen.",
+        warum: "Es trifft wenige Kinder, und der Aufwand ist klein.",
+      }
+    - {
+        id: garten-contra2-e,
+        typ: beleg,
+        seite: contra,
+        argumentId: garten-contra2,
+        text: "Im Gartenplan stehen für jedes Beet drei Pausendienste in der Woche.",
+      }
+    - {
+        id: garten-z-pro,
+        typ: stoerer,
+        seite: pro,
+        argumentId: keins,
+        art: zirkel,
+        text: "Ein Beet ist einfach schön zu haben.",
+      }
+    - {
+        id: garten-z-contra,
+        typ: stoerer,
+        seite: contra,
+        argumentId: keins,
+        art: zirkel,
+        text: "Ein Beet zu pflegen ist einfach keine gute Sache.",
+      }
+- id: pinguine
+  frage: "Soll der Zoo für die Pinguine ein Eiscafé eröffnen?"
+  pro: "Der Zoo soll für die Pinguine ein Eiscafé eröffnen."
+  contra: "Der Zoo soll für die Pinguine kein Eiscafé eröffnen."
+  bausteine:
+    - {
+        id: pinguine-pro1-b,
+        typ: begruendung,
+        seite: pro,
+        argumentId: pinguine-pro1,
+        gewicht: 3,
+        text: "Im Eiscafé ist es für die Pinguine angenehm kühl.",
+        warum: "Es geht darum, wie es allen Pinguinen geht, und eine Fachperson nennt eine Zahl.",
+      }
+    - {
+        id: pinguine-pro1-e,
+        typ: beleg,
+        seite: pro,
+        argumentId: pinguine-pro1,
+        text: "Zooleiterin Frau Frost sagt: Im Eisraum messen wir immer genau null Grad.",
+      }
+    - {
+        id: pinguine-pro2-b,
+        typ: begruendung,
+        seite: pro,
+        argumentId: pinguine-pro2,
+        gewicht: 1,
+        text: "Die Kellner-Pinguine bekommen dort eine Aufgabe und langweilen sich nicht.",
+        warum: "Gezeigt wird nur ein einziger Pinguin.",
+      }
+    - {
+        id: pinguine-pro2-e,
+        typ: beispiel,
+        seite: pro,
+        argumentId: pinguine-pro2,
+        text: "Seit Pinguin Pelle ein Tablett trägt, watschelt er den ganzen Tag fröhlich umher.",
+      }
+    - {
+        id: pinguine-contra1-b,
+        typ: begruendung,
+        seite: contra,
+        argumentId: pinguine-contra1,
+        gewicht: 3,
+        text: "Zu viel Eis schlägt den Pinguinen auf den Magen.",
+        warum: "Es geht um die Gesundheit, und Zahlen belegen es.",
+      }
+    - {
+        id: pinguine-contra1-e,
+        typ: beleg,
+        seite: contra,
+        argumentId: pinguine-contra1,
+        text: "Tierarzt Dr. Kalt hat drei Bauchweh-Fälle nach dem Erdbeerbecher notiert.",
+      }
+    - {
+        id: pinguine-contra2-b,
+        typ: begruendung,
+        seite: contra,
+        argumentId: pinguine-contra2,
+        gewicht: 1,
+        text: "Pinguine zahlen mit Muscheln, und damit kann der Zoo nichts kaufen.",
+        warum: "Es ist nur ein kleines Geldproblem.",
+      }
+    - {
+        id: pinguine-contra2-e,
+        typ: beispiel,
+        seite: contra,
+        argumentId: pinguine-contra2,
+        text: "Gestern legte Pingu fünf Muscheln an die Kasse und wartete auf sein Wechselgeld.",
+      }
+    - {
+        id: pinguine-z-pro,
+        typ: stoerer,
+        seite: pro,
+        argumentId: keins,
+        art: zirkel,
+        text: "Ein Eiscafé für Pinguine ist einfach eine tolle Sache.",
+      }
+    - {
+        id: pinguine-z-contra,
+        typ: stoerer,
+        seite: contra,
+        argumentId: keins,
+        art: zirkel,
+        text: "Ein Eiscafé für Pinguine ist einfach Quatsch.",
+      }
