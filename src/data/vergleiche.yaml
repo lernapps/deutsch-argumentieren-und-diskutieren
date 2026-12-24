@@ -5,7 +5,7 @@
   stufe: leicht
   frage: "Soll vor der Schule eine Ampel stehen?"
   a: "Ohne Ampel können Kinder beim Überqueren angefahren werden."
-  b: "Ohne Ampel haben Kinder beim Warten nichts Buntes zum Anschauen."
+  b: "Ohne Ampel dauert das Warten am Straßenrand manchmal ein wenig länger."
   staerker: a
   entscheidet: folge
 - id: l-pause
@@ -18,7 +18,7 @@
 - id: l-bank
   stufe: leicht
   frage: "Sollen auf dem Hof neue Bänke stehen?"
-  a: "Irgendwer hat erzählt, dass viele Kinder in der Pause keinen Sitzplatz finden."
+  a: "Ein Kind vermutet, dass viele in der Pause keinen Sitzplatz finden."
   b: "Die Klassensprecher haben gezählt: In der Pause finden viele Kinder keinen Sitzplatz."
   staerker: b
   entscheidet: belegt
@@ -32,15 +32,15 @@
 - id: s-wege
   stufe: stark
   frage: "Soll der Schulweg sicherer werden?"
-  a: "Die Verkehrswacht meldet: An der Kreuzung gab es drei Unfälle, bei denen Kinder verletzt wurden."
-  b: "Die Verkehrswacht meldet: An der Kreuzung parken oft Autos, sodass Kinder später in die Schule kommen."
+  a: "Die Verkehrswacht meldet drei Unfälle an der Kreuzung, bei denen Kinder verletzt wurden."
+  b: "Weil an der Kreuzung oft Autos parken, kommen viele Kinder später in der Schule an, meldet die Verkehrswacht."
   staerker: a
   entscheidet: folge
 - id: s-laerm
   stufe: stark
   frage: "Soll es in der Mensa leiser werden?"
   a: "Eine Messung der Umwelt-AG ergab: In der Mensa ist es so laut, dass alle 600 Kinder schreien müssen."
-  b: "Eine Messung der Umwelt-AG ergab: In der Ecke am Fenster ist es so laut, dass ein Tisch mit sechs Kindern schreien muss."
+  b: "In der Ecke am Fenster muss ein Tisch mit sechs Kindern schreien, um sich zu verstehen. Das hat die Umwelt-AG gemessen."
   staerker: a
   entscheidet: betrifft
 - id: s-rucksack
@@ -53,35 +53,35 @@
 - id: s-wasser
   stufe: stark
   frage: "Soll es mehr Trinkwasser geben?"
-  a: "Die Schulärztin sagt: Wer zu wenig trinkt, bekommt oft Kopfweh, und das trifft Kinder in jeder Klasse."
-  b: "Die Schulärztin sagt: Wer zu wenig trinkt, bekommt oft trockene Lippen, und das trifft Kinder in jeder Klasse."
+  a: "Wer zu wenig trinkt, bekommt oft Kopfweh und lernt schlechter. Das trifft laut Schulärztin Kinder in jeder Klasse."
+  b: "Die Schulärztin sagt, dass in jeder Klasse Kinder zu wenig trinken und dann trockene Lippen haben."
   staerker: a
   entscheidet: folge
 - id: s-licht
   stufe: stark
   frage: "Sollen in den Klassenräumen neue Lampen hängen?"
-  a: "Laut Gutachten des Bauamts flackern die Lampen in zwei Räumen so stark, dass Kinder dort Kopfweh bekommen."
-  b: "Laut Gutachten des Bauamts flackern die Lampen in allen Räumen so stark, dass Kinder dort Kopfweh bekommen."
+  a: "In zwei Räumen flackern die Lampen so stark, dass Kinder Kopfweh bekommen, steht im Gutachten des Bauamts."
+  b: "Laut Gutachten des Bauamts bekommen Kinder in jedem Klassenraum Kopfweh, weil dort die Lampen flackern."
   staerker: b
   entscheidet: betrifft
 - id: s-hof
   stufe: stark
   frage: "Soll der Hof Schatten bekommen?"
-  a: "Auf unserem Hof wird es im Sommer so heiß, dass Kinder umkippen."
-  b: "Die Sanitäter haben notiert: Auf unserem Hof wird es im Sommer so heiß, dass Kinder umkippen."
+  a: "Im Sommer heizt sich unser Hof so auf, dass schon Kinder umgekippt sind."
+  b: "Der Schulsanitätsdienst hat aufgeschrieben: An heißen Tagen sind auf dem Hof mehrmals Kinder umgekippt."
   staerker: b
   entscheidet: belegt
 - id: s-bus
   stufe: stark
   frage: "Soll ein zusätzlicher Bus fahren?"
-  a: "Der Fahrplan zeigt: Alle Kinder aus den Dörfern müssen nach der Schule eine Stunde warten."
-  b: "Der Fahrplan zeigt: Zwei Kinder aus dem Dorf Oberfeld müssen nach der Schule eine Stunde warten."
+  a: "Alle Kinder aus den Dörfern warten nach der Schule eine Stunde, so steht es im Fahrplan."
+  b: "Der Fahrplan zeigt: Ida und Tom aus Oberfeld sitzen nach dem Unterricht sechzig Minuten an der Haltestelle."
   staerker: a
   entscheidet: betrifft
 - id: s-glatt
   stufe: stark
   frage: "Soll der Weg zur Turnhalle gestreut werden?"
-  a: "Der Hausmeister hat gezählt: Bei Glatteis sind dort dreimal Kinder gestürzt und haben sich einen Arm gebrochen."
-  b: "Der Hausmeister hat gezählt: Bei Glatteis sind dort dreimal Kinder gerutscht und haben nasse Schuhe bekommen."
+  a: "Bei Glatteis haben sich dort drei Kinder den Arm gebrochen, hat der Hausmeister notiert."
+  b: "Der Hausmeister hat gezählt: Dreimal sind Kinder auf dem glatten Weg ausgerutscht und kamen mit nassen Schuhen an."
   staerker: a
   entscheidet: folge

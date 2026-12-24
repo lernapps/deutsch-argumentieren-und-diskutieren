@@ -19,12 +19,12 @@ blocks:
           - text: "Ohne Zebrastreifen müssen alle Kinder zwischen parkenden Autos über die Straße."
             correct: true
             info: "Viele sind betroffen, und es geht um die Sicherheit."
-          - text: "Ein Zebrastreifen würde vor unserer Schule richtig ordentlich aussehen."
+          - text: "Mit einem Zebrastreifen hätte unsere Straße so ein Zeichen wie die Nachbarstraße."
             correct: false
             info: "Das ist schön, aber niemand leidet, wenn es fehlt."
-          - text: "Ein Zebrastreifen würde meiner Tante ihren Weg zum Bäcker verkürzen."
+          - text: "Ein Zebrastreifen würde einigen Anwohnern den Weg zum Bäcker verkürzen."
             correct: false
-            info: "Das hilft einer Person. Frag: Wie viele betrifft es?"
+            info: "Das hilft nur wenigen. Frag: Wie viele betrifft es?"
         explanation: Argumente wiegen verschieden schwer. Dafür gibt es drei Fragen.
   - type: section
     id: regel
@@ -88,9 +88,9 @@ blocks:
         id: og-beleg
         text: "Beide Argumente sagen: Im Lesezimmer ist es zu dunkel. Warum wiegt das zweite schwerer? 1: „Ich finde es dort dunkel.“ 2: „Die Messung der Physik-AG zeigt: Dort ist es dunkler als vorgeschrieben.“"
         options:
-          - text: "Weil es viel länger ist und mehr Wörter über das Licht macht."
+          - text: "Weil es genauer sagt, wie dunkel man den Raum empfindet."
             correct: false
-            info: "Länge macht kein Gewicht. Frag die drei Fragen."
+            info: "Ein Empfinden belegt nichts. Frag die drei Fragen."
           - text: "Weil es eine Messung nennt, die man nachprüfen kann."
             correct: true
             info: "Die Antwort auf „Ist es belegt?“ ist beim zweiten ja."
@@ -98,27 +98,16 @@ blocks:
             correct: false
             info: "Die AG hat gemessen; entscheidend ist die Messung selbst, nicht, wie viele Kinder dabei standen."
         explanation: Ein Beleg zählt, weil er nachprüfbar ist, nicht wegen der Länge oder der Zahl der Sprechenden.
-      - type: vue-component
-        id: og-waage
-        component: Argumentbaukasten
-        props:
-          modus: waage
-          streitfragen: { data: streitfragen }
-          texte: { data: baukasten-texte }
-        examples:
-          accepted: [{ "seed": 1, "answer": { "start-pro1": "pro", "start-contra2": "contra", "start-pro2": "pro" } }]
-          rejected:
-            [{ "seed": 1, "answer": { "start-pro1": "contra", "start-contra2": "contra", "start-pro2": "pro" } }]
       - type: matching
         id: og-schwach
         text: "Thema: Trinkbrunnen. Jedes dieser Argumente wiegt aus einem anderen Grund wenig. Ordne zu."
         pairs:
-          - left: Es betrifft nur sehr wenige.
-            right: "Die Zählung zeigt: Ein einziges Kind mag nur Wasser aus einem Brunnen."
-          - left: Die Folge ist klein.
-            right: "Alle müssten sich beim Vorbeigehen an einen neuen Anblick gewöhnen."
-          - left: Niemand hat es belegt.
-            right: "Angeblich werden alle mit Brunnen in jedem Fach viel besser."
+          - left: "Die Zählung zeigt: Ein einziges Kind mag nur Wasser aus einem Brunnen."
+            right: "Betrifft wenige"
+          - left: "Alle müssten sich beim Vorbeigehen an einen neuen Anblick gewöhnen."
+            right: "Kleine Folge"
+          - left: "Angeblich werden alle mit Brunnen in jedem Fach viel besser."
+            right: "Nicht belegt"
         explanation: "Die drei Fragen heißen: Wie viele betrifft es? Wie schwer wiegt die Folge? Ist es belegt?"
       - type: open-task
         id: og-urteil

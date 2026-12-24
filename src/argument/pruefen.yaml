@@ -123,14 +123,14 @@ blocks:
         id: ap-fehlerarten
         text: Jedes dieser Argumente hat einen anderen Fehler. Ordne zu.
         pairs:
-          - left: Die Begründung wiederholt nur die These.
-            right: "Die Schule braucht Bänke, weil Bänke an die Schule gehören. Gestern saßen zwölf Kinder am Boden."
-          - left: Der Beleg stützt eine andere Begründung.
-            right: "Ein Schulgarten hilft in Biologie, weil man Pflanzen wachsen sieht. Laut Kassenbuch kostet Erde wenig."
-          - left: Die Begründung passt zur Gegenseite.
-            right: "Die Pause soll länger werden, weil dann der Unterricht später endet. Mira verpasste dadurch den Bus."
-          - left: Statt eines Grundes steht da eine Drohung.
-            right: "Ihr solltet für den Ausflug stimmen, sonst rede ich nicht mehr mit euch. Letztes Jahr war es so."
+          - left: "Die Schule braucht Bänke, weil Bänke an die Schule gehören. Gestern saßen zwölf Kinder am Boden."
+            right: "Dreht sich im Kreis"
+          - left: "Ein Schulgarten hilft in Biologie, weil man Pflanzen wachsen sieht. Laut Kassenbuch kostet Erde wenig."
+            right: "Beleg passt nicht"
+          - left: "Die Pause soll länger werden, weil dann der Unterricht später endet. Mira verpasste dadurch den Bus."
+            right: "Für die Gegenseite"
+          - left: "Ihr solltet für den Ausflug stimmen, sonst rede ich nicht mehr mit euch. Letztes Jahr war er schön."
+            right: "Drohung"
         explanation: Prüfe bei jedem Argument, ob Begründung und Beleg wirklich zu genau dieser These gehören.
       - type: open-task
         id: ap-eigenes

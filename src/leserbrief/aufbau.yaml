@@ -30,6 +30,9 @@ blocks:
     id: regel
     title: Vier Teile im Text
     blocks:
+      - type: definition
+        term: Bezug
+        explanation: "Titel, Zeitung und Datum des Artikels, auf den du antwortest."
       - type: text
         text: Nach Betreff und Anrede („Sehr geehrte Redaktion,“) kommen vier Teile. Am Ende stehen Grußformel und Name.
       - type: table
@@ -62,14 +65,14 @@ blocks:
         id: la-teile
         text: Zu welchem Teil gehört jeder Satz?
         pairs:
-          - left: Position
-            right: "Ich halte diesen Plan für falsch."
-          - left: Bezug
-            right: "Zu Ihrem Bericht „Neue Ampel“ im Anzeiger vom 12. März möchte ich etwas sagen."
-          - left: Argument
-            right: "Außerdem wären die Kinder dann viel früher zu Hause."
-          - left: Schluss
-            right: "Ich fordere die Stadt auf, den Plan noch einmal zu prüfen."
+          - left: "Ich halte diesen Plan für falsch."
+            right: "Position"
+          - left: "Zu Ihrem Bericht „Neue Ampel“ im Anzeiger vom 12. März möchte ich etwas sagen."
+            right: "Bezug"
+          - left: "Außerdem müssten viele Kinder dann einen Umweg gehen."
+            right: "Argument"
+          - left: "Ich fordere die Stadt auf, den Plan noch einmal zu prüfen."
+            right: "Schluss"
         explanation: Der Bezug nennt den Artikel, die Position die Meinung, ein Argument begründet, der Schluss fordert.
       - type: single-choice
         id: la-bezugssatz
@@ -90,11 +93,11 @@ blocks:
         text: Bring die Teile eines Leserbriefs in die richtige Reihenfolge.
         items:
           - "Sehr geehrte Redaktion,"
-          - "in Ihrem Artikel „Neue Ampel“ im Anzeiger vom 12. März schreiben Sie, …"
-          - "Ich bin dafür, dass die Ampel gebaut wird."
-          - "Sie macht den Weg für alle Kinder sicherer."
-          - "Die Stadt sollte die Ampel noch in diesem Jahr bauen."
-          - "Mit freundlichen Grüßen"
+          - "Ihr Artikel „Ampel“ (12. März) …"
+          - "Ich bin für die Ampel."
+          - "Sie schützt Kinder."
+          - "Die Stadt soll sie bauen."
+          - "Viele Grüße"
         explanation: Anrede, Bezug, Position, Argument, Forderung und Grußformel folgen in dieser Reihenfolge.
       - type: single-choice
         id: la-appell

@@ -71,8 +71,8 @@
         seite: contra,
         argumentId: ordnen-handy-3,
         gewicht: 1,
-        text: "Ich kann mein Lieblingslied dann in der Pause hören.",
-        warum: "Es geht nur um eine Person und etwas Angenehmes.",
+        text: "Wer gern Musik hört, hätte in der Pause etwas Abwechslung.",
+        warum: "Es ist nur angenehm, und wenige brauchen es.",
       }
     - {
         id: ordnen-handy-4,
@@ -80,8 +80,8 @@
         seite: contra,
         argumentId: ordnen-handy-4,
         gewicht: 1,
-        text: "Mein Freund Jo schickt mir gern lustige Bilder.",
-        warum: "Es geht nur um zwei Personen und etwas Lustiges.",
+        text: "Einige könnten sich in der Pause lustige Bilder zeigen.",
+        warum: "Es betrifft nur einige und hat keine große Folge.",
       }
 - id: ordnen-garten
   frage: "Soll die Schule einen Garten anlegen?"
@@ -121,8 +121,8 @@
         seite: pro,
         argumentId: ordnen-garten-4,
         gewicht: 1,
-        text: "Ich finde Radieschen lecker.",
-        warum: "Es ist nur der Geschmack einer Person.",
+        text: "Ein paar Blumen aus dem Garten könnten das Lehrerzimmer schmücken.",
+        warum: "Es nützt wenigen und hat keine große Folge.",
       }
 - id: ordnen-start
   frage: "Soll die Schule später beginnen?"
@@ -153,8 +153,8 @@
         seite: contra,
         argumentId: ordnen-start-3,
         gewicht: 1,
-        text: "Mein Frühstücksfernsehen endet dann erst, wenn die Schule beginnt.",
-        warum: "Es geht nur um eine Person und eine Sendung.",
+        text: "Einzelne Eltern müssten ihr Frühstück etwas verschieben.",
+        warum: "Es betrifft wenige, und die Folge ist klein.",
       }
     - {
         id: ordnen-start-4,
@@ -194,8 +194,8 @@
         seite: pro,
         argumentId: ordnen-ranzen-3,
         gewicht: 1,
-        text: "Ole möchte sein Plakat dort lassen.",
-        warum: "Es geht nur um eine Person.",
+        text: "Die Räume sähen mit Schränken vielleicht aufgeräumter aus.",
+        warum: "Es ist nicht belegt und keine schwere Folge.",
       }
     - {
         id: ordnen-ranzen-4,
@@ -285,6 +285,6 @@
         seite: contra,
         argumentId: ordnen-radweg-4,
         gewicht: 1,
-        text: "Ich mag den Geruch von frischem Asphalt nicht.",
-        warum: "Es geht nur um eine Person.",
+        text: "Einige Leute finden frischen Asphalt nicht schön.",
+        warum: "Es ist nicht belegt und keine schwere Folge.",
       }

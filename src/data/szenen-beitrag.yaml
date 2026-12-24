@@ -6,45 +6,45 @@
   zeilen: []
   saetze:
     - "Die Schlange, klar. Zwei Spender teilen sie, und so trinken auch mehr Kinder."
-    - "Ich verstehe dich, aber ein Wasserspender ist einfach eine richtig tolle Sache für uns alle, und ich will ihn unbedingt haben."
-    - "Du stellst dich doch sowieso nie an, Ben, also kann dir die Schlange ganz egal sein."
+    - "Du bist echt ungeduldig, Ben. Außerdem ist Wasser gesund, deshalb sollten wir den Spender haben."
+    - "Außerdem trinken mit einem Spender mehr Kinder genug, und das hilft ihnen beim Lernen."
   gruende:
     - "Er löst das Problem mit der Schlange und bringt einen neuen Grund."
-    - "Er fängt freundlich an und bleibt beim Wasserspender."
-    - "Er zeigt Ben deutlich, was man selbst möchte."
+    - "Er bringt ein weiteres Argument und bleibt beim Thema."
+    - "Er gibt dem Gegenargument recht und bleibt höflich."
 - id: handy
   frage: "Uwe sagt: „Ohne Handy kann niemand bei Stundenausfall zu Hause anrufen.“ Du bist für das Verbot."
   hinweis: "Frag: Was macht der Beitrag mit dem Anruf?"
   zeilen: []
   saetze:
     - "Ich finde ein Verbot trotzdem gut, ich finde es richtig gut, und ich bleibe dabei, egal was du jetzt dazu noch sagst."
-    - "Für Anrufe reicht eine Handyecke am Eingang. So reden in der Pause alle wieder miteinander."
-    - "Danke, das ist ein Punkt. Dann reden wir doch lieber über die neuen Bänke auf dem Hof."
+    - "Außerdem sind in der Pause viele Handys im Weg, und man spielt dann weniger miteinander."
+    - "Stimmt, anrufen muss man können. Dann lassen wir das mit dem Verbot lieber ganz sein."
   gruende:
     - "Er beantwortet die Sorge um den Anruf und sagt, was man gewinnt."
-    - "Er bleibt bei der Meinung und gibt nicht so schnell nach."
-    - "Er bedankt sich und vermeidet damit jeden Streit."
+    - "Er bringt ein weiteres Argument und bleibt beim Thema."
+    - "Er gibt dem Gegenargument recht und bleibt höflich."
 - id: garten
   frage: "Pia sagt: „In den Ferien vertrocknet der Schulgarten.“ Du bist für den Garten."
   hinweis: "Frag: Löst der Beitrag das Problem der Ferien?"
   zeilen: []
   saetze:
     - "Du hast wohl keine Lust zu gießen, Pia, sonst wäre dir sicher längst etwas eingefallen."
-    - "Ein Garten ist schön, und schöne Dinge braucht jede Schule, das weiß doch wirklich jedes Kind hier."
-    - "Für die Ferien kann die Betreuung gießen. Und im Herbst ernten wir fürs Schulfest."
+    - "Außerdem lernt man im Garten viel über Pflanzen, und das hilft uns im Biologieunterricht."
+    - "Stimmt, in den Ferien ist niemand da. Dann wird das mit dem Schulgarten wohl nichts."
   gruende:
     - "Er nennt jemanden für die Ferien und fügt einen Nutzen hinzu."
-    - "Er sagt, dass der Garten schön ist und zur Schule passt."
-    - "Er bringt Pia dazu, über ihren eigenen Fleiß nachzudenken."
+    - "Er bringt ein weiteres Argument und bleibt beim Thema."
+    - "Er gibt dem Gegenargument recht und bleibt höflich."
 - id: radweg
   frage: "Ivo sagt: „Für den Radweg fallen Parkplätze weg.“ Du bist für den Radweg."
   hinweis: "Frag: Vergleicht oder löst der Beitrag etwas?"
   zeilen: []
   saetze:
     - "Die Parkplätze wiegen wenig gegen den sicheren Schulweg. Außerdem kommen dann mehr Kinder mit dem Rad."
-    - "Ich bin für den Radweg, weil ich für den Radweg bin und Radwege richtig finde."
-    - "Gut, dann reden wir nicht mehr über Parkplätze, sondern über den Sportplatz."
+    - "Außerdem ist Radfahren gesund, und wer mit dem Rad kommt, ist morgens schon richtig wach."
+    - "Stimmt, Parkplätze sind wichtig. Dann bauen wir den Radweg besser irgendwann später."
   gruende:
     - "Er wiegt Parkplätze gegen Sicherheit und bringt ein neues Argument."
-    - "Er sagt ganz klar, auf welcher Seite man steht."
-    - "Er beendet das schwierige Thema und geht zum nächsten."
+    - "Er bringt ein weiteres Argument und bleibt beim Thema."
+    - "Er gibt dem Gegenargument recht und bleibt höflich."

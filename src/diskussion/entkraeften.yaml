@@ -21,7 +21,7 @@ blocks:
           - text: "Jedes Wochenende nimmt eine andere Familie das Tier mit nach Hause."
             correct: true
             info: "Die Antwort löst genau das Problem, das genannt wurde."
-          - text: "In der Schule ist es montags bis freitags sehr lebendig und hell."
+          - text: "In der Schule füttern es unter der Woche viele Kinder sehr gern."
             correct: false
             info: "Das sagt nichts über Samstag und Sonntag."
         explanation: Eine Entkräftung antwortet auf genau das, was die Gegenseite sagt.
@@ -29,17 +29,16 @@ blocks:
     id: regel
     title: Drei Wege
     blocks:
+      - type: definition
+        term: Entkräften
+        explanation: "Auf ein Gegenargument antworten: Es stimmt nicht, wiegt weniger oder lässt sich lösen."
       - type: table
         caption: Drei Wege, ein Gegenargument zu entkräften
-        header: [Weg, Gegenargument, Antwort]
+        header: [Weg, Beispiel]
         rows:
-          - ["Es stimmt nicht", "„Niemand will draußen lernen.“", "„In der Umfrage waren 19 von 26 dafür.“"]
-          - [
-              "Es wiegt weniger",
-              "„Man muss Stühle tragen.“",
-              "„Das ist wenig gegen eine ganze Stunde an der frischen Luft.“",
-            ]
-          - ["Es gibt einen Ausweg", "„Bei Regen fällt alles aus.“", "„Dann nehmen wir den Pavillon.“"]
+          - ["Es stimmt nicht", "„Niemand will draußen lernen.“ – „In der Umfrage waren 19 von 26 dafür.“"]
+          - ["Es wiegt weniger", "„Man muss Stühle tragen.“ – „Das ist wenig gegen eine Stunde an der Luft.“"]
+          - ["Es gibt einen Ausweg", "„Bei Regen fällt alles aus.“ – „Dann nehmen wir den Pavillon.“"]
       - type: text
         text: Erst entkräften, dann mit einem **eigenen Argument** weitermachen. So bleibt dein Grund im Gespräch.
       - type: note

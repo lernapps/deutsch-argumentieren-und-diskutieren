@@ -122,6 +122,7 @@ const props = defineProps<{
     zirkel: string;
     waehlen: string;
     unbeantwortet: string;
+    unbeantwortetOrdnen: string;
     falschTyp: string;
     falschStoerer: string;
     falschSeite: string;

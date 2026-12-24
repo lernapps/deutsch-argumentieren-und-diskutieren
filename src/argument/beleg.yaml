@@ -32,6 +32,12 @@ blocks:
     id: regel
     title: Beispiel und Beleg
     blocks:
+      - type: definition
+        term: Begründung
+        explanation: "Der Grund für die These. Sie antwortet auf: Warum?"
+      - type: definition
+        term: These
+        explanation: "Deine Meinung in einem Satz. Sie antwortet auf: Was meine ich?"
       - type: text
         text: |
           Ein Argument hat drei Teile: die **These** (deine Meinung: Was meine ich?), die **Begründung** (Warum?) und
@@ -115,7 +121,7 @@ blocks:
         id: be-zahl
         text: "Tom schreibt: „Handys lenken ab. Beleg: Ich habe gestern beim Lernen dreimal draufgeschaut.“ Was stimmt nicht?"
         options:
-          - text: "Drei ist zu wenig. Ab zehn Mal wäre der Satz ein Beleg."
+          - text: "Drei ist zu wenig. Erst mit einer größeren Zahl wäre es ein Beleg."
             correct: false
             info: "Auf die Größe der Zahl kommt es nicht an. Auch „zwanzigmal“ wäre nur Toms eigener Abend."
           - text: "Der Satz erzählt nur einen Fall. Er ist ein Beispiel."

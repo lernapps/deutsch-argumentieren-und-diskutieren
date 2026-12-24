@@ -15,9 +15,9 @@ blocks:
         id: lp-ton
         text: "Welcher Satz passt in einen Leserbrief über eine gestrichene Buslinie?"
         options:
-          - text: "Die Leute vom Rathaus haben echt null Ahnung vom Busfahren."
+          - text: "Im Rathaus hat beim Bus offenbar wieder niemand nachgedacht."
             correct: false
-            info: "Ein Vorwurf in Umgangssprache. Damit hört niemand auf die Argumente."
+            info: "Ein Vorwurf ohne Grund. Damit hört niemand auf die Argumente."
           - text: "Ohne die Linie 4 müssen viele Kinder eine halbe Stunde länger laufen."
             correct: true
             info: "Eine Tatsache, ruhig formuliert, mit der Folge für viele."
@@ -81,9 +81,9 @@ blocks:
           - text: "Die Argumente: Sie steigern sich nicht, das schwächste steht zuletzt."
             correct: true
             info: "Die lauten Bagger wiegen weniger als die Verspätungen und gehören an den Anfang."
-          - text: "Die Anrede: Mika spricht niemanden an."
+          - text: "Die Begründung: Mika sagt nicht, warum die Baustelle stört."
             correct: false
-            info: "„Sehr geehrte Redaktion“ steht da."
+            info: "Mika nennt einen Grund: Die Busse fahren Umwege."
         explanation: Bezug, Ton, Reihenfolge und Schluss müssen verbessert werden.
       - type: ordering
         id: lp-reihenfolge
@@ -91,8 +91,8 @@ blocks:
           So könnte Mikas Brief überarbeitet aussehen. Bring die Sätze in die richtige Reihenfolge. Die Argumente
           sollen sich steigern.
         items:
-          - "zu „Baustelle am Markt“ (Stadtbote, 4. September) schreibe ich Ihnen."
-          - "Die Baustelle ist so ein Problem."
+          - "Ich schreibe zu „Baustelle am Markt“ (Stadtbote, 4. September)."
+          - "Diese Baustelle lehne ich ab."
           - "Die Bagger sind laut."
           - "Viele Kinder kommen zu spät."
           - "Die Stadt sollte für frühere Busse sorgen."

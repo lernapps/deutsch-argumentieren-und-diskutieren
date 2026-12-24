@@ -19,8 +19,8 @@
   seiteGegen: "Das Argument soll dagegen sein: „{frage}“"
   waagePro: Pro
   waageContra: Contra
-  waageGleich: "{pro}, {contra}: Die Waage steht gerade."
-  waageNeigt: "{pro}, {contra}: Die Waage neigt sich zu {seite}."
+  waageGleich: "Die Waage steht gerade."
+  waageNeigt: "Die Waage neigt sich zu {seite}. Schwere Gründe zählen mehr."
   typThese: These
   typBegruendung: Begründung
   typBeispiel: Beispiel
@@ -29,12 +29,13 @@
   zirkel: "Der Satz dreht sich im Kreis. Er sagt die These nur mit anderen Wörtern."
   waehlen: "{slot} passt nicht"
   unbeantwortet: "Wähle erst alles aus. Dann kannst du prüfen."
-  falschTyp: "Feld {slot}: Frag dich „{frage}“. Der Satz „{text}“ beantwortet das nicht. Er ist ein anderer Baustein."
+  unbeantwortetOrdnen: "Verschiebe zuerst die Argumente. Dann kannst du prüfen."
+  falschTyp: "Feld {slot}: Frag dich „{frage}“. Der Satz „{text}“ beantwortet das nicht. Er gehört zu: {typ}."
   falschStoerer: "Das ist kein Grund und kein Beispiel: {art}"
   falschSeite: "Feld {slot}: „{text}“ spricht für die andere Seite. Frag: Passt der Satz zu dem, was du meinst?"
   falschPaar: "Feld {slot}: „{text}“ zeigt etwas anderes als deine Begründung. Frag: Sieht man daran, dass genau diese Begründung stimmt?"
   falschWaage: "Lies noch einmal: „{text}“ Frag: Macht dieser Grund Lust, dafür zu stimmen, oder dagegen?"
-  falschPruefen: "Prüf der Reihe nach: Ist die These eine Meinung? Passt die Begründung zu ihr und antwortet auf „Warum?“ Erst danach: Zeigt das Beispiel genau diese Begründung?"
+  falschPruefen: "Prüf der Reihe nach: Ist die These eine Meinung? Passt die Begründung zu ihr und antwortet auf „Warum?“ Erst danach: Zeigt das Beispiel oder der Beleg genau diese Begründung?"
   falschSortierenDruck: "Schau dir „{text}“ noch einmal an. Frag: Nennt der Satz einen Grund, oder macht er nur Druck?"
   falschSortieren: "So viele Sätze passen noch nicht: {anzahl}. Schau zuerst auf „{text}“. These: Was meine ich? Begründung: Warum, ganz allgemein? Beispiel: ein erzählter Fall. Beleg: Er sagt, woher man es weiß."
   drohung: Der Satz droht. Er sagt nicht, warum.
@@ -48,7 +49,7 @@
   fragebetrifft: Wie viele betrifft es?
   fragefolge: Wie schwer wiegt die Folge?
   fragebelegt: Ist es belegt?
-  falschStaerker: "Stell beiden Sätzen die drei Fragen nacheinander: Wie viele betrifft es? Wie schwer wiegt die Folge? Ist es belegt?"
+  falschStaerker: "Der Satz, den du gewählt hast, ist nicht der stärkere. Stell beiden Sätzen die drei Fragen nacheinander: Wie viele betrifft es? Wie schwer wiegt die Folge? Ist es belegt?"
   falschFrage: "Bei dieser Frage unterscheiden sich die beiden kaum. Vergleich sie Frage für Frage."
   aufgabeOrdnen: "These: „{these}“ Ordne die Argumente so, dass das stärkste zuletzt kommt."
   hoch: nach oben

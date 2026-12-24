@@ -64,13 +64,13 @@ blocks:
         text: "Thema: Ein Schulgarten. Zu welchem Gegenargument passt welche Antwort?"
         pairs:
           - left: "In den Ferien vertrocknet alles."
-            right: "Die Ferienbetreuung ist im Haus und gießt."
+            right: "Betreuung gießt"
           - left: "Ein Garten kostet Geld."
-            right: "Saatgut bekommt die Klasse von der Gärtnerei geschenkt."
+            right: "Saatgut geschenkt"
           - left: "Dafür fehlt im Stundenplan die Zeit."
-            right: "Eine AG trifft sich am Nachmittag."
+            right: "AG am Nachmittag"
           - left: "Am Ende arbeiten immer dieselben."
-            right: "Ein Plan legt fest, wer in welcher Woche dran ist."
+            right: "Fester Dienstplan"
         explanation: Jede Antwort greift genau das auf, was das Gegenargument befürchtet.
       - type: open-task
         id: vb-zettel

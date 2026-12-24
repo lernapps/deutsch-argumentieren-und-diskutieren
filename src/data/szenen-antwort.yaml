@@ -9,7 +9,7 @@
     - { wer: Ada, text: "Ein Wasserspender ist eine gute Idee." }
     - { wer: Ben, text: "Aber davor gäbe es in jeder Pause eine lange Schlange." }
     - { wer: Cem, text: "Dann stellen wir zwei auf, an jedem Ende des Flurs einen." }
-    - { wer: Dana, text: "Ich trinke mein Wasser am liebsten richtig kalt." }
+    - { wer: Dana, text: "Außerdem schmeckt Wasser aus dem Spender vielen besser." }
 - id: bus
   frage: "Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie."
   zeile: 2
@@ -17,7 +17,7 @@
   hinweis: "Such zuerst das Gegenargument. Welche Sprechblase sagt etwas genau dazu?"
   zeilen:
     - { wer: Eli, text: "Später anfangen geht nicht, weil dann kein Bus mehr fährt." }
-    - { wer: Fin, text: "Doch, im Fahrplan steht noch eine Fahrt um Viertel nach acht." }
+    - { wer: Fin, text: "Laut Fahrplan fährt noch ein Bus um Viertel nach acht." }
     - { wer: Gül, text: "Ich bin morgens immer furchtbar müde." }
     - { wer: Eli, text: "Ich bleibe dabei, ich bin dagegen." }
 - id: parkplatz
@@ -28,8 +28,8 @@
   zeilen:
     - { wer: Hana, text: "Der Radweg nimmt dem Bäcker einen Parkplatz weg." }
     - { wer: Ivo, text: "Das finden seine Kunden sicher ärgerlich." }
-    - { wer: Jule, text: "Ich fahre übrigens sehr gern Rad." }
-    - { wer: Kim, text: "Ein Parkplatz zählt weniger als der sichere Weg von 300 Kindern." }
+    - { wer: Jule, text: "Beim Bäcker gibt es übrigens die besten Brötchen." }
+    - { wer: Kim, text: "Der sichere Schulweg von 300 Kindern ist doch mehr wert als ein Parkplatz." }
 - id: zaehlung
   frage: "Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie."
   zeile: 3
@@ -47,8 +47,8 @@
   hinweis: "Such zuerst das Gegenargument. Welche Sprechblase sagt etwas genau dazu?"
   zeilen:
     - { wer: Pia, text: "Der Schulgarten vertrocknet in den Sommerferien." }
-    - { wer: Rui, text: "Dann soll die Ferienbetreuung gießen, sie ist jeden Tag im Haus." }
-    - { wer: Sam, text: "Tomaten esse ich besonders gern." }
+    - { wer: Rui, text: "Die Ferienbetreuung ist jeden Tag im Haus und kann gießen." }
+    - { wer: Sam, text: "Ein Garten wäre auch gut für die Bienen." }
     - { wer: Pia, text: "Also wird aus dem Garten sowieso nichts." }
 - id: wetter
   frage: "Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie."
@@ -59,4 +59,4 @@
     - { wer: Tara, text: "Ohne Handy kann man in der Pause nicht das Wetter nachsehen." }
     - { wer: Uwe, text: "Das nervt wirklich." }
     - { wer: Vera, text: "Das ist ein kleiner Nachteil. Dass wieder alle miteinander reden, zählt viel mehr." }
-    - { wer: Tara, text: "Mein Handy hat eine grüne Hülle." }
+    - { wer: Tara, text: "Ich finde Handys in der Pause eben praktisch." }

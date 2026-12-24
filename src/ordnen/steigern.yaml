@@ -93,7 +93,7 @@ blocks:
             ]
       - type: single-choice
         id: os-ueberleitung
-        text: "„Ich bin für längere Pausen. … können wir in Ruhe essen. … lernen wir danach besser, das hat unsere Lehrerin in der Testwoche notiert.“ Welche Wörter passen?"
+        text: "„Ich bin für längere Pausen. … können wir in Ruhe essen. … lernen wir danach besser, das hat unsere Lehrerin in der Testwoche notiert.“ Welche Wörter zeigen, dass das stärkere Argument zuletzt kommt?"
         options:
           - text: "Vor allem aber … / Zunächst …"
             correct: false

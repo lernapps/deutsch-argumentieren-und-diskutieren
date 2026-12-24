@@ -118,6 +118,7 @@ export interface Texte {
   /** Beim Prüfen: diesen Teil wählen. {slot} */
   waehlen: string;
   unbeantwortet: string;
+  unbeantwortetOrdnen: string;
   falschTyp: string;
   falschStoerer: string;
   falschSeite: string;
@@ -552,13 +553,19 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   }
   const fehler = steckFehler(task, answer);
   if (fehler === undefined) return undefined;
-  const werte = { slot: slotName(t, fehler.slot), frage: slotFrage(t, fehler.slot), text: fehler.b.text };
+  const werte = {
+    slot: slotName(t, fehler.slot),
+    frage: slotFrage(t, fehler.slot),
+    text: fehler.b.text,
+    typ: typName(t, fehler.b.typ),
+  };
   if (fehler.grund === "stoerer") return fuellen(t.falschStoerer, { ...werte, art: artText(t, fehler.b.art) });
   return fuellen(fehler.grund === "typ" ? t.falschTyp : fehler.grund === "seite" ? t.falschSeite : t.falschPaar, werte);
 }
 
 export function unanswered(props: Props, _lang?: string): string {
-  return textVon(props).unbeantwortet;
+  const t = textVon(props);
+  return props.modus === "ordnen" ? t.unbeantwortetOrdnen : t.unbeantwortet;
 }
 
 export function aufgabenText(task: Task, props: Props): string {
