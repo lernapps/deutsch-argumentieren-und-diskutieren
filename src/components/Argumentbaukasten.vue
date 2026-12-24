@@ -1,23 +1,43 @@
 <script setup lang="ts">
 // K-10 Argumentationsbaukasten. Kopie aus lernapps/deutsch-miteinander-sprechen-und-ueberzeugen (work, d0c5522),
-// hier um Beleg und Zirkel erweitert; zuerst gebaut in jener App (siehe
+// hier um Beleg, Zirkel, vergleichen, ordnen und entkraeften erweitert; zuerst gebaut in jener App (siehe
 // Argumentbaukasten.ts). Stecken: Baustein antippen, dann den Slot. Waage, Prüfen und Sortieren: Knöpfe je Zeile.
 import { computed, nextTick, ref, watch } from "vue";
 import {
   aufgabenText,
+  ENT_SLOTS,
+  FRAGEN,
   generate,
   slotFrage,
   slotName,
   SLOTS,
   typName,
   type Answer,
+  type EntSlot,
   type Slot,
 } from "./Argumentbaukasten.ts";
 import { fuellen } from "./Zufall.ts";
 
 const props = defineProps<{
   /** @verbatim */
-  modus: "stecken" | "waage" | "pruefen" | "sortieren";
+  modus: "stecken" | "waage" | "pruefen" | "sortieren" | "vergleichen" | "ordnen" | "entkraeften";
+  /** vergleichen: Paare (Daten). */
+  paare?: {
+    /** @verbatim */
+    id: string;
+    /** @verbatim */
+    stufe: string;
+    frage: string;
+    a: string;
+    b: string;
+    /** @verbatim */
+    staerker: string;
+    /** @verbatim */
+    entscheidet: string;
+  }[];
+  /** @verbatim */
+  stufe?: string;
+  anzahl?: number;
   /** Streitfragen mit Bausteinen (Daten). */
   streitfragen: {
     /** @verbatim */
@@ -76,6 +96,29 @@ const props = defineProps<{
     typBeispiel: string;
     typStoerer: string;
     typBeleg: string;
+    aufgabeVergleichen: string;
+    schwerer: string;
+    welcheFrage: string;
+    fragebetrifft: string;
+    fragefolge: string;
+    fragebelegt: string;
+    falschStaerker: string;
+    falschFrage: string;
+    aufgabeOrdnen: string;
+    hoch: string;
+    runter: string;
+    zuletzt: string;
+    falschOrdnen: string;
+    aufgabeEntkraeften: string;
+    gegenargument: string;
+    slotEntkraeftung: string;
+    frageEntkraeftung: string;
+    slotEigenes: string;
+    frageEigenes: string;
+    falschAnderesGegen: string;
+    falschWiederholt: string;
+    falschGegenseite: string;
+    falschKeinEigenes: string;
     zirkel: string;
     waehlen: string;
     unbeantwortet: string;
@@ -104,25 +147,64 @@ const titel = computed(() => aufgabenText(task.value, props));
 
 const wahl = ref<Answer>({});
 const gewaehlt = ref<string | undefined>(undefined);
+/** ordnen: die Reihenfolge der Karten, wie das Kind sie gerade hat. */
+const reihe = ref<string[]>([]);
 watch(
   () => props.seed,
   () => {
     wahl.value = {};
     gewaehlt.value = undefined;
+    reihe.value = [];
   },
 );
+
+const geordnet = computed(() => {
+  const ids = reihe.value.length > 0 ? reihe.value : task.value.karten.map((b) => b.id);
+  return ids.map((id) => task.value.karten.find((b) => b.id === id)!);
+});
+
+const wurzel = ref<HTMLElement | null>(null);
+
+function schieben(i: number, um: number): void {
+  const ids = geordnet.value.map((b) => b.id);
+  [ids[i], ids[i + um]] = [ids[i + um]!, ids[i]!];
+  reihe.value = ids;
+  emit("answer", Object.fromEntries(ids.map((id, k) => [String(k + 1), id])));
+  // der Fokus bleibt bei der verschobenen Karte, auch wenn sie am Rand ankommt
+  void nextTick(() => {
+    const knoepfe = wurzel.value?.querySelectorAll<HTMLButtonElement>(`[data-karte="${ids[i + um]}"]`);
+    const passend = [...(knoepfe ?? [])].find((k) => !k.disabled && k.dataset["um"] === String(um));
+    (passend ?? [...(knoepfe ?? [])].find((k) => !k.disabled))?.focus();
+  });
+}
 
 function setzen(neu: Answer): void {
   wahl.value = neu;
   const x = task.value;
-  const n = x.modus === "stecken" ? SLOTS.length : x.modus === "pruefen" ? 1 : x.karten.length;
+  const n =
+    x.modus === "stecken"
+      ? SLOTS.length
+      : x.modus === "pruefen"
+        ? 1
+        : x.modus === "vergleichen" || x.modus === "entkraeften"
+          ? 2
+          : x.karten.length;
   emit("answer", Object.keys(neu).length === n ? { ...neu } : undefined);
 }
 
+const slots = computed(() =>
+  task.value.modus === "entkraeften"
+    ? ENT_SLOTS.map((s) => ({
+        id: s as Slot | EntSlot,
+        name: s === "entkraeftung" ? t.value.slotEntkraeftung : t.value.slotEigenes,
+        frage: s === "entkraeftung" ? t.value.frageEntkraeftung : t.value.frageEigenes,
+      }))
+    : SLOTS.map((s) => ({ id: s as Slot | EntSlot, name: slotName(t.value, s), frage: slotFrage(t.value, s) })),
+);
 const textVon = (id: string | undefined) => task.value.karten.find((b) => b.id === id)?.text;
 const frei = computed(() => task.value.karten.filter((b) => !Object.values(wahl.value).includes(b.id)));
 
-function slotTippen(slot: Slot): void {
+function slotTippen(slot: Slot | EntSlot): void {
   const neu = { ...wahl.value };
   if (gewaehlt.value !== undefined) {
     neu[slot] = gewaehlt.value;
@@ -131,10 +213,8 @@ function slotTippen(slot: Slot): void {
   setzen(neu);
 }
 
-const wurzel = ref<HTMLElement | null>(null);
-
 /** Ablegen über die Knöpfe unter der Karte: Der Fokus geht zum nächsten Baustein, sonst fiele er auf die Seite. */
-function ablegenDirekt(slot: Slot): void {
+function ablegenDirekt(slot: Slot | EntSlot): void {
   slotTippen(slot);
   void nextTick(() => wurzel.value?.querySelector<HTMLElement>("button.karte")?.focus());
 }
@@ -158,15 +238,19 @@ const winkel = computed(() => Math.max(-9, Math.min(9, (summe("contra") - summe(
   <div ref="wurzel" class="baukasten" @keydown.escape="gewaehlt = undefined">
     <p>{{ titel }}</p>
 
-    <div v-if="task.modus === 'stecken'" class="bau">
+    <p v-if="task.modus === 'entkraeften'" class="gegen">
+      <strong>{{ t.gegenargument }}</strong> {{ task.gegen?.text }}
+    </p>
+
+    <div v-if="task.modus === 'stecken' || task.modus === 'entkraeften'" class="bau">
       <div role="group" :aria-label="t.argument">
         <p class="kopf">{{ t.argument }}</p>
         <ul>
-          <li v-for="s in SLOTS" :key="s">
-            <button type="button" class="slot" :class="{ belegt: wahl[s] !== undefined }" @click="slotTippen(s)">
-              <strong>{{ slotName(t, s) }}</strong>
-              <span class="leise">{{ slotFrage(t, s) }}</span>
-              <span>{{ textVon(wahl[s]) ?? t.leer }}</span>
+          <li v-for="s in slots" :key="s.id">
+            <button type="button" class="slot" :class="{ belegt: wahl[s.id] !== undefined }" @click="slotTippen(s.id)">
+              <strong>{{ s.name }}</strong>
+              <span class="leise">{{ s.frage }}</span>
+              <span>{{ textVon(wahl[s.id]) ?? t.leer }}</span>
             </button>
           </li>
         </ul>
@@ -185,13 +269,82 @@ const winkel = computed(() => Math.max(-9, Math.min(9, (summe("contra") - summe(
             </button>
             <!-- die Plätze gleich unter der Karte: am Handy muss man nicht hochscrollen -->
             <span v-if="gewaehlt === b.id" class="knoepfe direkt">
-              <button v-for="s in SLOTS" :key="s" type="button" class="wahl" @click="ablegenDirekt(s)">
-                {{ slotName(t, s) }}
+              <button v-for="s in slots" :key="s.id" type="button" class="wahl" @click="ablegenDirekt(s.id)">
+                {{ s.name }}
               </button>
             </span>
           </li>
         </ul>
       </div>
+    </div>
+
+    <div v-else-if="task.modus === 'vergleichen'">
+      <ul>
+        <li v-for="b in task.karten" :key="b.id" class="zeile">
+          <span>{{ b.text }}</span>
+          <button
+            type="button"
+            class="wahl"
+            :aria-pressed="wahl['staerker'] === b.id"
+            :aria-label="`${t.schwerer}: ${b.text}`"
+            @click="setzen({ ...wahl, staerker: b.id })"
+          >
+            <span v-if="wahl['staerker'] === b.id" aria-hidden="true">➜ </span>{{ t.schwerer }}
+          </button>
+        </li>
+      </ul>
+      <div role="group" :aria-label="t.welcheFrage">
+        <p class="kopf">{{ t.welcheFrage }}</p>
+        <span class="knoepfe">
+          <button
+            v-for="f in FRAGEN"
+            :key="f"
+            type="button"
+            class="wahl"
+            :aria-pressed="wahl['frage'] === f"
+            @click="setzen({ ...wahl, frage: f })"
+          >
+            <span v-if="wahl['frage'] === f" aria-hidden="true">➜ </span>{{ t[`frage${f}`] }}
+          </button>
+        </span>
+      </div>
+    </div>
+
+    <div v-else-if="task.modus === 'ordnen'">
+      <ol class="reihe">
+        <li v-for="(b, i) in geordnet" :key="b.id" class="zeile">
+          <span>{{ i + 1 }}. {{ b.text }}</span>
+          <span class="knoepfe">
+            <button
+              type="button"
+              class="wahl"
+              :data-karte="b.id"
+              data-um="-1"
+              :disabled="i === 0"
+              :aria-label="`${t.hoch}: ${b.text}`"
+              @click="schieben(i, -1)"
+              @keydown.up.prevent="i > 0 && schieben(i, -1)"
+              @keydown.down.prevent="i < geordnet.length - 1 && schieben(i, 1)"
+            >
+              ↑ {{ t.hoch }}
+            </button>
+            <button
+              type="button"
+              class="wahl"
+              :data-karte="b.id"
+              data-um="1"
+              :disabled="i === geordnet.length - 1"
+              :aria-label="`${t.runter}: ${b.text}`"
+              @click="schieben(i, 1)"
+              @keydown.up.prevent="i > 0 && schieben(i, -1)"
+              @keydown.down.prevent="i < geordnet.length - 1 && schieben(i, 1)"
+            >
+              ↓ {{ t.runter }}
+            </button>
+          </span>
+        </li>
+      </ol>
+      <p class="leise">{{ t.zuletzt }}</p>
     </div>
 
     <ul v-else-if="task.modus === 'waage'">
@@ -280,6 +433,24 @@ const winkel = computed(() => Math.max(-9, Math.min(9, (summe("contra") - summe(
   .schalen {
     grid-template-columns: 1fr 1fr;
   }
+}
+
+.reihe {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.gegen {
+  border: 2px solid var(--page-border);
+  border-radius: 0.4rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--page-surface);
+}
+
+.wahl:disabled {
+  opacity: 0.4;
+  cursor: default;
 }
 
 .kopf {

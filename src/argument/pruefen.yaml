@@ -1,0 +1,140 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Passt das zusammen?
+description: Ein Argument prüfen, ob Begründung und Beleg wirklich zur These passen, und selbst eines schreiben.
+competencies: [argument-aufbauen]
+scope: |
+  Ein Argument prüft man der Reihe nach: Antwortet die Begründung auf „Warum?“ oder sagt sie die These nur mit
+  anderen Wörtern (Zirkel)? Passt sie zur Seite der These (dafür oder dagegen)? Zeigt das Beispiel oder der Beleg
+  genau das, was die Begründung sagt, nicht nur dasselbe Thema? Ein Argument kann man für beide Seiten einer Frage
+  bauen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Da stimmt etwas nicht
+    blocks:
+      - type: single-choice
+        id: ap-raten
+        text: "„Hausaufgaben sind schlecht, weil sie nicht gut sind.“ Was fehlt diesem Argument?"
+        options:
+          - text: Ein Beispiel, das an einem Fall zeigt, dass es so ist.
+            correct: false
+            info: Ein Beispiel stützt eine Begründung. Hier gibt es aber noch gar keine, die es stützen könnte.
+          - text: Eine These, denn der Satz sagt nicht, was gemeint ist.
+            correct: false
+            info: "Die These ist da: „Hausaufgaben sind schlecht.“"
+          - text: Eine Begründung, denn „nicht gut“ heißt dasselbe wie „schlecht“.
+            correct: true
+            info: "Nach dem „weil“ steht die These noch einmal. Auf „Warum?“ antwortet der Satz nicht."
+        explanation: Ein „weil“ macht noch keine Begründung.
+  - type: section
+    id: regel
+    title: Drei Fragen zum Prüfen
+    blocks:
+      - type: text
+        text: Geh ein Argument der Reihe nach durch. Jede Frage findet einen anderen Fehler.
+      - type: table
+        caption: So prüfst du ein Argument
+        header: [Frage, "Fehler, so klingt er"]
+        rows:
+          - ["Antwortet die Begründung auf „Warum?“", "Zirkel: „Sport tut gut, weil Sport einfach gesund macht.“"]
+          - ["Spricht sie für dieselbe Seite wie die These?", "These dafür, Begründung dagegen."]
+          - [
+              "Zeigt Beispiel oder Beleg genau diese Begründung?",
+              "Begründung: Der Weg ist sicherer. Beleg: Er kostet 2000 Euro.",
+            ]
+      - type: definition
+        term: Zirkel
+        explanation: "Eine Begründung, die die These nur mit anderen Wörtern wiederholt. Sie dreht sich im Kreis."
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Dasselbe **Thema** reicht nicht. Ein Beleg über Radwege kann trotzdem zur falschen Begründung gehören. Frag:
+              Sieht man daran, dass **genau diese** Begründung stimmt?
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: ap-zirkel
+        text: "These: „Die Schulmensa soll länger offen sein.“ Welche Begründung dreht sich im Kreis?"
+        options:
+          - text: "„Viele haben spät Unterricht und sonst keine Zeit zum Essen.“"
+            correct: false
+            info: Sie sagt, wem die längere Öffnung hilft und warum. Das ist eine echte Begründung.
+          - text: "„Längere Öffnungszeiten wären für die Mensa viel besser.“"
+            correct: true
+            info: "„Viel besser“ sagt nur noch einmal, dass man länger öffnen sollte."
+          - text: "„Die Schlange verteilt sich, und niemand verpasst den Bus.“"
+            correct: false
+            info: Sie nennt zwei Folgen, die man nachprüfen kann. Das ist eine echte Begründung.
+        explanation: "Frag nach der Begründung noch einmal „Warum?“: Beim Zirkel kommt wieder die These heraus."
+      - type: vue-component
+        id: ap-pruefen
+        component: Argumentbaukasten
+        props:
+          modus: pruefen
+          mitStoerer: true
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted: [{ "seed": 1, "answer": { "slot": "beispiel" } }]
+          rejected: [{ "seed": 1, "answer": { "slot": "these" } }]
+      - type: single-choice
+        id: ap-thema
+        text: "These: „Wir sollten ein Klassentier haben.“ Begründung: „Beim Füttern lernt man Verantwortung.“ Beleg: „Eine Tierärztin sagt: Ein Hamster schläft am Tag.“ Was ist falsch?"
+        options:
+          - text: "Der Beleg handelt von Hamstern, zeigt aber nichts über Verantwortung."
+            correct: true
+            info: "Gleiches Thema, falsche Stelle: Dass Hamster tagsüber schlafen, sagt nichts darüber, ob man Verantwortung lernt."
+          - text: "Eine Tierärztin ist keine Fachperson für Fragen rund um Tiere."
+            correct: false
+            info: "Doch, eine Tierärztin kennt sich mit Tieren aus. Das Problem liegt woanders."
+          - text: "Die Begründung sagt nur mit anderen Worten, was schon die These sagt."
+            correct: false
+            info: "Die These will ein Klassentier, die Begründung nennt, was man dabei lernt. Das ist etwas Neues."
+        explanation: Ein Beleg muss die Begründung stützen, nicht nur zum Thema passen.
+      - type: vue-component
+        id: ap-stecken
+        component: Argumentbaukasten
+        props:
+          modus: stecken
+          mitStoerer: true
+          seiteVorgeben: true
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            [
+              {
+                "seed": 1,
+                "answer": { "these": "these-pro", "begruendung": "start-pro1-b", "beispiel": "start-pro1-e" },
+              },
+            ]
+          rejected:
+            [
+              {
+                "seed": 1,
+                "answer": { "these": "these-pro", "begruendung": "start-pro1-e", "beispiel": "start-pro1-b" },
+              },
+            ]
+      - type: open-task
+        id: ap-eigenes
+        task: |
+          Frage aus der Schule: „Soll es vor der ersten Stunde eine stille Lesezeit geben?“ Such dir eine Seite aus und
+          schreib ein vollständiges Argument. Dann schreib eine Begründung für die **andere** Seite.
+        points:
+          - text: Meine These sagt klar, ob ich dafür oder dagegen bin.
+            source: /argument/beleg/#regel
+          - text: Meine Begründung antwortet auf „Warum?“ und wiederholt die These nicht.
+            source: /argument/pruefen/#regel
+          - text: Mein Beispiel oder Beleg zeigt genau diese Begründung.
+            source: /argument/pruefen/#regel
+          - text: Die Begründung für die andere Seite spricht wirklich gegen meine These.
+            source: /argument/pruefen/#regel
+        solution: |
+          Dafür: „Es soll eine Lesezeit geben, weil man dann ruhig in den Tag startet. Frau Sander hat notiert: In
+          der Testwoche musste sie in der ersten Stunde nur halb so oft um Ruhe bitten.“
+
+          Andere Seite: „Wer früh liest, muss früher da sein und schläft weniger.“

@@ -7,11 +7,32 @@
 //
 // Modi: stecken (ein Argument bauen), waage (Argumente auf Pro und Contra legen), pruefen (den fehlerhaften Slot
 // finden); Erweiterung sortieren (je Baustein den Typ wählen). Alle Texte für Kinder kommen aus den Props.
-// Hier erweitert: sortieren unterscheidet den Beleg vom Beispiel, wenn `typen` ihn nennt; Störer-Art `zirkel`.
+// Hier erweitert: sortieren unterscheidet den Beleg vom Beispiel, wenn `typen` ihn nennt; Störer-Art `zirkel`;
+// Modi vergleichen (welches von zwei Argumenten wiegt schwerer, welche Frage entscheidet), ordnen (steigernd, nach
+// `gewicht`) und entkraeften (Entkräftung zum Gegenargument und ein eigenes Argument).
 
 import { fuellen, mischen, zufall } from "./Zufall.ts";
 
-export type Modus = "stecken" | "waage" | "pruefen" | "sortieren";
+export type Modus = "stecken" | "waage" | "pruefen" | "sortieren" | "vergleichen" | "ordnen" | "entkraeften";
+
+/** Ein Paar Argumente zum Vergleichen; `staerker` wiegt schwerer, `entscheidet` ist die Frage, die den Unterschied macht. */
+export interface Paar {
+  /** @verbatim */
+  id: string;
+  /** leicht: eines ist deutlich schwach; stark: beide sind stark. @verbatim */
+  stufe: string;
+  frage: string;
+  a: string;
+  b: string;
+  /** a oder b @verbatim */
+  staerker: string;
+  /** betrifft, folge oder belegt @verbatim */
+  entscheidet: string;
+}
+
+export const FRAGEN = ["betrifft", "folge", "belegt"] as const;
+export const ENT_SLOTS = ["entkraeftung", "eigenes"] as const;
+export type EntSlot = (typeof ENT_SLOTS)[number];
 
 export interface Baustein {
   /** @verbatim */
@@ -70,6 +91,29 @@ export interface Texte {
   typBeispiel: string;
   typStoerer: string;
   typBeleg: string;
+  aufgabeVergleichen: string;
+  schwerer: string;
+  welcheFrage: string;
+  fragebetrifft: string;
+  fragefolge: string;
+  fragebelegt: string;
+  falschStaerker: string;
+  falschFrage: string;
+  aufgabeOrdnen: string;
+  hoch: string;
+  runter: string;
+  zuletzt: string;
+  falschOrdnen: string;
+  aufgabeEntkraeften: string;
+  gegenargument: string;
+  slotEntkraeftung: string;
+  frageEntkraeftung: string;
+  slotEigenes: string;
+  frageEigenes: string;
+  falschAnderesGegen: string;
+  falschWiederholt: string;
+  falschGegenseite: string;
+  falschKeinEigenes: string;
   zirkel: string;
   /** Beim Prüfen: diesen Teil wählen. {slot} */
   waehlen: string;
@@ -102,6 +146,12 @@ export interface Props {
   /** sortieren: die Typen zur Wahl, durch Komma getrennt. @verbatim */
   typen?: string | undefined;
   texte: Texte[];
+  /** vergleichen */
+  paare?: Paar[] | undefined;
+  /** vergleichen: nur Paare dieser Stufe. @verbatim */
+  stufe?: string | undefined;
+  /** ordnen: so viele Argumente. */
+  anzahl?: number | undefined;
 }
 
 export type Slot = "these" | "begruendung" | "beispiel";
@@ -120,9 +170,15 @@ export interface Task {
   fehler?: Slot;
   /** sortieren: die Typen zur Wahl. */
   typen?: string[];
+  /** vergleichen: die Lösung. */
+  staerker?: string;
+  entscheidet?: string;
+  /** entkraeften: das Gegenargument. */
+  gegen?: Baustein;
 }
 
-/** stecken: je Slot eine Baustein-ID. waage: je argumentId die Seite. pruefen: {slot}. sortieren: je Baustein der Typ. */
+/** vergleichen: {staerker: a|b, frage}. ordnen: {1: argumentId, 2: …}. entkraeften: {entkraeftung, eigenes}.
+ * stecken: je Slot eine Baustein-ID. waage: je argumentId die Seite. pruefen: {slot}. sortieren: je Baustein der Typ. */
 export type Answer = Record<string, string>;
 
 const these = (f: Streitfrage, seite: string): Baustein => ({
@@ -167,11 +223,62 @@ const PRUEF_FEHLER = [
   "beispiel-stoerer",
 ];
 
+function vergleichTask(seed: number, props: Props): Task {
+  const paare = (props.paare ?? []).filter((p) => props.stufe === undefined || p.stufe === props.stufe);
+  // ein seed läuft alle Paare in gemischter Reihenfolge durch, bevor sich eins wiederholt
+  const n = paare.length;
+  const reihe = mischen(paare, zufall(Math.floor((seed - 1) / n) + 3));
+  const p = reihe[(seed - 1) % n] as Paar;
+  const next = zufall(seed);
+  const karte = (id: "a" | "b"): Baustein => ({ id, text: p[id], typ: "begruendung", seite: "pro", argumentId: id });
+  const karten = next() < 0.5 ? [karte("a"), karte("b")] : [karte("b"), karte("a")];
+  return { modus: "vergleichen", frage: p.id, karten, staerker: p.staerker, entscheidet: p.entscheidet };
+}
+
+/** Steigend: Das Gewicht fällt nirgends. */
+export const steigt = (karten: readonly Baustein[]) =>
+  karten.every((b, i) => i === 0 || (karten[i - 1]!.gewicht ?? 1) <= (b.gewicht ?? 1));
+
+function ordnenTask(props: Props, f: Streitfrage, next: () => number): Task {
+  const seite = f.bausteine[0]!.seite;
+  const alle = mischen(
+    f.bausteine.filter((b) => b.typ === "begruendung"),
+    next,
+  );
+  const anzahl = props.anzahl ?? 3;
+  // erst jedes Gewicht einmal, dann auffüllen: So hat jede Aufgabe eine Richtung
+  const erste = [1, 2, 3].map((g) => alle.find((b) => b.gewicht === g)).filter((b) => b !== undefined);
+  const karten = mischen([...erste, ...alle.filter((b) => !erste.includes(b))].slice(0, anzahl), next);
+  if (steigt(karten)) karten.reverse();
+  return { modus: "ordnen", frage: f.id, seite, karten };
+}
+
+function entkraeftenTask(f: Streitfrage, next: () => number): Task {
+  const gegenueber = f.bausteine.filter((b) => b.typ === "entkraeftung");
+  const richtig = waehle(gegenueber, next);
+  const gegen = f.bausteine.find((b) => b.typ === "begruendung" && b.argumentId === richtig.argumentId)!;
+  const eigen = richtig.seite;
+  const andereEnt = waehle(
+    gegenueber.filter((b) => b.seite === eigen && b.argumentId !== richtig.argumentId),
+    next,
+  );
+  const eigene = f.bausteine.filter((b) => b.typ === "begruendung" && b.seite === eigen);
+  const zweitesGegen = f.bausteine.find(
+    (b) => b.typ === "begruendung" && b.seite === gegen.seite && b.id !== gegen.id,
+  )!;
+  const karten = mischen([richtig, andereEnt, ...eigene, zweitesGegen], next);
+  return { modus: "entkraeften", frage: f.id, seite: eigen, karten, gegen };
+}
+
 export function generate(seed: number, props: Props): Task {
+  if (props.modus === "vergleichen") return vergleichTask(seed, props);
   const next = zufall(seed);
   const f = (props.frage === undefined ? undefined : frageVon(props, props.frage)) ?? waehle(props.streitfragen, next);
   const stoerer = f.bausteine.filter((b) => b.typ === "stoerer");
   const seite = next() < 0.5 ? "pro" : "contra";
+
+  if (props.modus === "ordnen") return ordnenTask(props, f, next);
+  if (props.modus === "entkraeften") return entkraeftenTask(f, next);
 
   if (props.modus === "waage") {
     const begr = mischen(
@@ -276,6 +383,9 @@ function steckFehler(
 }
 
 const vollstaendig = (task: Task, answer: Answer): boolean => {
+  if (task.modus === "vergleichen") return answer["staerker"] !== undefined && answer["frage"] !== undefined;
+  if (task.modus === "ordnen") return task.karten.every((_, i) => karte(task, answer[String(i + 1)]) !== undefined);
+  if (task.modus === "entkraeften") return ENT_SLOTS.every((s) => karte(task, answer[s]) !== undefined);
   if (task.modus === "stecken") return SLOTS.every((s) => karte(task, answer[s]) !== undefined);
   if (task.modus === "waage") return task.karten.every((b) => answer[b.argumentId] !== undefined);
   if (task.modus === "pruefen") return answer["slot"] !== undefined;
@@ -284,13 +394,53 @@ const vollstaendig = (task: Task, answer: Answer): boolean => {
 
 export function check(task: Task, answer: Answer | undefined): boolean {
   if (answer === undefined || answer === null || !vollstaendig(task, answer)) return false;
+  if (task.modus === "vergleichen") return answer["staerker"] === task.staerker && answer["frage"] === task.entscheidet;
+  if (task.modus === "ordnen") {
+    const reihe = reihung(task, answer);
+    return new Set(reihe).size === task.karten.length && steigt(reihe);
+  }
+  if (task.modus === "entkraeften") return entFehler(task, answer) === undefined;
   if (task.modus === "stecken") return steckFehler(task, answer) === undefined;
   if (task.modus === "waage") return task.karten.every((b) => answer[b.argumentId] === b.seite);
   if (task.modus === "pruefen") return answer["slot"] === task.fehler;
   return task.karten.every((b) => answer[b.id] === sortenVon(task.typen, b.typ));
 }
 
+/** ordnen: die Karten in der Reihenfolge der Antwort. */
+export const reihung = (task: Task, answer: Answer) =>
+  task.karten.map((_, i) => karte(task, answer[String(i + 1)]) as Baustein);
+
+const alsReihe = (karten: readonly Baustein[]): Answer =>
+  Object.fromEntries(karten.map((b, i) => [String(i + 1), b.id]));
+
+/** entkraeften: der erste Slot, der nicht passt, mit dem Schlüssel der Meldung. */
+function entFehler(task: Task, answer: Answer) {
+  const ent = karte(task, answer["entkraeftung"]);
+  const eigen = karte(task, answer["eigenes"]);
+  if (ent === undefined || eigen === undefined) return undefined;
+  const meldung = (
+    b: Baustein,
+    grund: "falschAnderesGegen" | "falschWiederholt" | "falschGegenseite" | "falschKeinEigenes",
+  ) => ({
+    b,
+    grund,
+  });
+  if (ent.typ === "entkraeftung") {
+    if (ent.argumentId !== task.gegen!.argumentId) return meldung(ent, "falschAnderesGegen");
+  } else return meldung(ent, ent.seite === task.seite ? "falschWiederholt" : "falschGegenseite");
+  if (eigen.typ === "entkraeftung") return meldung(eigen, "falschKeinEigenes");
+  if (eigen.seite !== task.seite) return meldung(eigen, "falschGegenseite");
+  return undefined;
+}
+
 export function solution(task: Task): Answer {
+  if (task.modus === "vergleichen") return { staerker: task.staerker!, frage: task.entscheidet! };
+  if (task.modus === "ordnen") return alsReihe([...task.karten].sort((x, y) => (x.gewicht ?? 1) - (y.gewicht ?? 1)));
+  if (task.modus === "entkraeften") {
+    const ent = task.karten.find((b) => b.typ === "entkraeftung" && b.argumentId === task.gegen!.argumentId)!;
+    const eigen = task.karten.find((b) => b.typ === "begruendung" && b.seite === task.seite)!;
+    return { entkraeftung: ent.id, eigenes: eigen.id };
+  }
   if (task.modus === "waage") return Object.fromEntries(task.karten.map((b) => [b.argumentId, b.seite]));
   if (task.modus === "pruefen") return { slot: task.fehler ?? "begruendung" };
   if (task.modus === "sortieren")
@@ -303,7 +453,13 @@ export function solution(task: Task): Answer {
 
 export function wrong(task: Task): Answer {
   const antwort = solution(task);
-  if (task.modus === "waage") {
+  if (task.modus === "vergleichen") {
+    antwort["staerker"] = task.staerker === "a" ? "b" : "a";
+  } else if (task.modus === "ordnen") {
+    return alsReihe([...task.karten].sort((x, y) => (y.gewicht ?? 1) - (x.gewicht ?? 1)));
+  } else if (task.modus === "entkraeften") {
+    [antwort["entkraeftung"], antwort["eigenes"]] = [antwort["eigenes"] ?? "", antwort["entkraeftung"] ?? ""];
+  } else if (task.modus === "waage") {
     const b = task.karten[0] as Baustein;
     antwort[b.argumentId] = andere(b.seite);
   } else if (task.modus === "pruefen") {
@@ -350,6 +506,28 @@ const textVon = (props: Props): Texte => props.texte[0] as Texte;
 export function reason(task: Task, answer: Answer | undefined, props: Props, _lang?: string): string | undefined {
   if (answer === undefined || answer === null || !vollstaendig(task, answer)) return undefined;
   const t = textVon(props);
+  if (task.modus === "vergleichen") {
+    if (answer["staerker"] !== task.staerker) return t.falschStaerker;
+    return answer["frage"] !== task.entscheidet ? t.falschFrage : undefined;
+  }
+  if (task.modus === "ordnen") {
+    const reihe = reihung(task, answer);
+    const i = reihe.findIndex((b, k) => k > 0 && (reihe[k - 1]!.gewicht ?? 1) > (b.gewicht ?? 1));
+    if (i < 0) return undefined;
+    const schwer = reihe[i - 1]!;
+    const leicht = reihe[i]!;
+    return fuellen(t.falschOrdnen, {
+      schwer: schwer.text,
+      gs: String(schwer.gewicht ?? 1),
+      leicht: leicht.text,
+      gl: String(leicht.gewicht ?? 1),
+      warum: schwer.warum ?? "",
+    });
+  }
+  if (task.modus === "entkraeften") {
+    const fehler = entFehler(task, answer);
+    return fehler === undefined ? undefined : fuellen(t[fehler.grund], { text: fehler.b.text });
+  }
   if (task.modus === "waage") {
     const b = task.karten.find((x) => answer[x.argumentId] !== x.seite);
     return b === undefined ? undefined : fuellen(t.falschWaage, { text: b.text });
@@ -383,22 +561,33 @@ export function unanswered(props: Props, _lang?: string): string {
 
 export function aufgabenText(task: Task, props: Props): string {
   const t = textVon(props);
-  const frage = frageVon(props, task.frage)?.frage ?? "";
+  const frage =
+    task.modus === "vergleichen"
+      ? (props.paare?.find((p) => p.id === task.frage)?.frage ?? "")
+      : (frageVon(props, task.frage)?.frage ?? "");
+  const these = frageVon(props, task.frage);
   const vorlage =
-    task.modus === "waage"
-      ? t.aufgabeWaage
-      : task.modus === "pruefen"
-        ? task.seite === "pro"
-          ? `${t.seiteFuer} ${t.aufgabePruefen}`
-          : `${t.seiteGegen} ${t.aufgabePruefen}`
-        : task.modus === "sortieren"
-          ? t.aufgabeSortieren
-          : task.seite === "pro"
-            ? t.aufgabeSteckenPro
-            : task.seite === "contra"
-              ? t.aufgabeSteckenContra
-              : t.aufgabeStecken;
-  return fuellen(vorlage, { frage });
+    task.modus === "vergleichen"
+      ? t.aufgabeVergleichen
+      : task.modus === "ordnen"
+        ? t.aufgabeOrdnen
+        : task.modus === "entkraeften"
+          ? t.aufgabeEntkraeften
+          : task.modus === "waage"
+            ? t.aufgabeWaage
+            : task.modus === "pruefen"
+              ? task.seite === "pro"
+                ? `${t.seiteFuer} ${t.aufgabePruefen}`
+                : `${t.seiteGegen} ${t.aufgabePruefen}`
+              : task.modus === "sortieren"
+                ? t.aufgabeSortieren
+                : task.seite === "pro"
+                  ? t.aufgabeSteckenPro
+                  : task.seite === "contra"
+                    ? t.aufgabeSteckenContra
+                    : t.aufgabeStecken;
+  const these_ = (task.seite === "contra" ? these?.contra : these?.pro) ?? "";
+  return fuellen(vorlage, { frage, these: these_, gegen: task.gegen?.text ?? "" });
 }
 
 export function describe(task: Task, props: Props, _lang?: string): { task: string; solution: string } {
@@ -406,7 +595,16 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
   const loesung = solution(task);
   const zeilen = task.karten.map((b) => `- „${b.text}“`);
   let sol: string[];
-  if (task.modus === "waage") {
+  if (task.modus === "vergleichen") {
+    sol = [`„${karte(task, task.staerker)?.text}“: ${t[`frage${task.entscheidet as (typeof FRAGEN)[number]}`]}`];
+  } else if (task.modus === "ordnen") {
+    sol = reihung(task, loesung).map((b) => `- „${b.text}“`);
+  } else if (task.modus === "entkraeften") {
+    sol = [
+      `- ${t.slotEntkraeftung}: „${karte(task, loesung["entkraeftung"])?.text}“`,
+      `- ${t.slotEigenes}: „${karte(task, loesung["eigenes"])?.text}“`,
+    ];
+  } else if (task.modus === "waage") {
     sol = task.karten.map((b) => `- „${b.text}“ → ${b.seite === "pro" ? t.waagePro : t.waageContra}`);
   } else if (task.modus === "sortieren") {
     sol = task.karten.map((b) => `- „${b.text}“ → ${typName(t, sortenVon(task.typen, b.typ))}`);

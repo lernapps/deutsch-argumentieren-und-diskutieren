@@ -42,3 +42,26 @@
   versprechen: Der Satz verspricht eine Belohnung. Er sagt nicht, warum.
   alleMachenDas: "„Alle machen das“ ist kein Grund. Es sagt nicht, warum es gut ist."
   behauptungOhneGrund: Der Satz wiederholt nur die Meinung. Er nennt keinen Grund.
+  aufgabeVergleichen: "Frage: „{frage}“ Welches Argument wiegt schwerer, und welche der drei Fragen macht den Unterschied?"
+  schwerer: wiegt schwerer
+  welcheFrage: Welche Frage entscheidet?
+  fragebetrifft: Wie viele betrifft es?
+  fragefolge: Wie schwer wiegt die Folge?
+  fragebelegt: Ist es belegt?
+  falschStaerker: "Stell beiden Sätzen die drei Fragen nacheinander: Wie viele betrifft es? Wie schwer wiegt die Folge? Ist es belegt?"
+  falschFrage: "Bei dieser Frage unterscheiden sich die beiden kaum. Vergleich sie Frage für Frage."
+  aufgabeOrdnen: "These: „{these}“ Ordne die Argumente so, dass das stärkste zuletzt kommt."
+  hoch: nach oben
+  runter: nach unten
+  zuletzt: Oben steht, was du zuerst sagst. Ganz unten steht dein stärkstes Argument.
+  falschOrdnen: "„{schwer}“ (Gewicht {gs}) wiegt schwerer als „{leicht}“ (Gewicht {gl}). {warum} Das stärkste Argument kommt zuletzt."
+  aufgabeEntkraeften: "Frage: „{frage}“ Deine These: „{these}“ Die Gegenseite widerspricht. Steck eine Entkräftung und dann ein eigenes Argument."
+  gegenargument: "Die Gegenseite sagt:"
+  slotEntkraeftung: Entkräftung
+  frageEntkraeftung: "Warum trägt das nicht oder wiegt weniger?"
+  slotEigenes: Eigenes Argument
+  frageEigenes: "Was spricht außerdem für dich?"
+  falschAnderesGegen: "„{text}“ antwortet auf ein anderes Gegenargument. Lies noch einmal, was die Gegenseite gerade gesagt hat."
+  falschWiederholt: "„{text}“ wiederholt nur dein eigenes Argument. Eine Entkräftung zeigt, warum das Gegenargument nicht trägt oder weniger wiegt."
+  falschGegenseite: "„{text}“ hilft der Gegenseite, nicht dir."
+  falschKeinEigenes: "„{text}“ antwortet nur auf ein Gegenargument. Ein eigenes Argument bringt etwas Neues für deine These."
