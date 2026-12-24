@@ -105,24 +105,24 @@ blocks:
         id: og-drei
         text: "Frage: Soll die Bücherei länger öffnen? Ordne jedem Argument sein Gewicht zu."
         pairs:
-          - left: "Die Bücherei hat gezählt: Jede Woche stehen etwa zwölf Kinder vor der geschlossenen Tür."
+          - left: "Die Bücherei hat gezählt: Buskinder stehen nachmittags vor der Tür und warten im Kalten."
             right: "mittel"
-          - left: "Die Lehrerin sagt: Ein einziger Schüler würde dort nachmittags gern Comics lesen."
+          - left: "Eine Befragung zeigt: Fast alle finden die neuen Sitzsäcke dort besonders gemütlich."
             right: "leicht"
-          - left: "Eine Umfrage zeigt: Fast die Hälfte aller Kinder hat daheim keinen ruhigen Platz zum Lernen."
+          - left: "Eine Umfrage zeigt: Viele haben daheim keinen ruhigen Platz und schaffen ihre Aufgaben nicht."
             right: "schwer"
         explanation: |
-          Alle drei sind belegt. Deshalb entscheiden die beiden anderen Fragen: Wie viele betrifft es, und wie schwer
-          wiegt die Folge?
+          Alle drei sind belegt. „Fast alle“ allein macht noch kein Gewicht: Sitzsäcke sind angenehm, mehr nicht. Schwer
+          wiegt, was viele trifft und beim Lernen schadet.
       - type: matching
         id: og-schwach
         text: "Thema: Trinkbrunnen. Jedes dieser Argumente wiegt aus einem anderen Grund wenig. Ordne zu."
         pairs:
-          - left: "Die Zählung zeigt: Ein einziges Kind mag nur Wasser aus einem Brunnen."
+          - left: "Die Zählung zeigt: Tim aus der Schach-AG mag sein Wasser nur aus einem Brunnen."
             right: "Betrifft wenige"
-          - left: "Alle müssten sich beim Vorbeigehen an einen neuen Anblick gewöhnen."
+          - left: "Der Flur sieht mit Brunnen anders aus, daran muss man sich beim Vorbeigehen gewöhnen."
             right: "Kleine Folge"
-          - left: "Angeblich werden alle mit Brunnen in jedem Fach viel besser."
+          - left: "Mit Brunnen schreibt jeder in jedem Fach bessere Noten, das weiß man einfach."
             right: "Nicht belegt"
         explanation: "Die drei Fragen heißen: Wie viele betrifft es? Wie schwer wiegt die Folge? Ist es belegt?"
       - type: open-task

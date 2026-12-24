@@ -93,12 +93,15 @@ blocks:
         text: Bring die Teile eines Leserbriefs in die richtige Reihenfolge.
         items:
           - "Sehr geehrte Redaktion,"
-          - "Ihr Artikel „Ampel“ (Anzeiger, 12. März) …"
+          - "ich las „Ampel“ (Anzeiger, 12.3.)."
           - "Ich bin für die Ampel."
-          - "Sie schützt Kinder."
+          - "Sie verkürzt das Warten."
+          - "Sie schützt vor Unfällen."
           - "Die Stadt soll sie bauen."
-          - "Mit freundlichen Grüßen"
-        explanation: Anrede, Bezug, Position, Argument, Forderung und Grußformel folgen in dieser Reihenfolge.
+          - "Viele Grüße"
+        explanation: |
+          Anrede, Bezug, Position, dann die Argumente steigernd: Schutz vor Unfällen wiegt schwerer als kürzeres Warten.
+          Danach Forderung und Gruß.
       - type: single-choice
         id: la-appell
         text: "Welcher Schluss ist ein Appell an die Lesenden?"

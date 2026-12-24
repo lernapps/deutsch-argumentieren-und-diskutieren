@@ -77,7 +77,7 @@
   hinweis: "Frag bei jeder Sprechblase: Geht sie auf das ein, was davor gesagt wurde, und kommt etwas Neues dazu?"
   zeilen:
     - { wer: Ali, text: "Gegen den Garten spricht, dass in den Ferien niemand gießt." }
-    - { wer: Bea, text: "Du sagst, der Garten macht Probleme. Aber Samen bekommen wir doch geschenkt." }
+    - { wer: Bea, text: "Du sagst, der Garten macht Probleme. Aber unser Sportplatz macht noch viel größere." }
     - { wer: Can, text: "Wer von uns ist in den Ferien überhaupt da?" }
     - { wer: Dora, text: "Vielleicht die Ferienbetreuung, ich frage dort nach." }
 - id: telefon

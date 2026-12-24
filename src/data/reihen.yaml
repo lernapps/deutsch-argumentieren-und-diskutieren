@@ -30,7 +30,7 @@
         seite: pro,
         argumentId: ordnen-wege-3,
         gewicht: 1,
-        text: "Die Bäckerin gegenüber sagt, dass sie ihre Kundschaft dann ein wenig besser verstehen kann.",
+        text: "Die Bäckerin gegenüber sagt, dass sie ihre Kundschaft dann besser verstehen kann.",
         warum: "Es betrifft wenige, und die Folge ist klein.",
       }
     - {
@@ -39,7 +39,7 @@
         seite: pro,
         argumentId: ordnen-wege-4,
         gewicht: 1,
-        text: "Auf dem Gehweg könnten sich einige beim Heimgehen etwas angenehmer miteinander unterhalten.",
+        text: "Wer heimgeht, kann sich auf dem Gehweg angenehmer mit den anderen unterhalten.",
         warum: "Es ist angenehm für einige, aber keine große Folge.",
       }
 - id: ordnen-handy
@@ -62,7 +62,7 @@
         seite: contra,
         argumentId: ordnen-handy-2,
         gewicht: 2,
-        text: "Einige ältere Kinder üben vermutlich in der Pause mit dem Handy ab und zu ihre Vokabeln.",
+        text: "Ältere Kinder aus der Theatergruppe üben in der Pause mit dem Handy ihre Texte.",
         warum: "Es hilft beim Lernen, aber nur einigen, und ein Beleg fehlt.",
       }
     - {
@@ -80,7 +80,7 @@
         seite: contra,
         argumentId: ordnen-handy-4,
         gewicht: 1,
-        text: "Manche könnten sich in der Pause gegenseitig die lustigen Bilder auf ihren Handys zeigen.",
+        text: "In der Pause zeigen sich Kinder gern gegenseitig die lustigen Bilder auf ihren Handys.",
         warum: "Es ist nett, hat aber keine große Folge.",
       }
 - id: ordnen-garten
@@ -121,7 +121,7 @@
         seite: pro,
         argumentId: ordnen-garten-4,
         gewicht: 1,
-        text: "An warmen Tagen könnte es am Zaun neben den Beeten für einige ein wenig netter aussehen.",
+        text: "Neben den Beeten sieht der graue Zaun an warmen Tagen deutlich netter aus.",
         warum: "Es ist nur schön für einige.",
       }
 - id: ordnen-start
@@ -162,7 +162,7 @@
         seite: contra,
         argumentId: ordnen-start-4,
         gewicht: 1,
-        text: "Einzelne Eltern müssten ihr gemeinsames Frühstück verschieben und sich daran gewöhnen.",
+        text: "Zwei Familien müssten ihr gemeinsames Frühstück verschieben und sich daran gewöhnen.",
         warum: "Es betrifft wenige, und die Folge ist klein.",
       }
 - id: ordnen-ranzen
@@ -203,8 +203,8 @@
         seite: pro,
         argumentId: ordnen-ranzen-4,
         gewicht: 1,
-        text: "Die Klassenräume sähen mit neuen Schränken an der Wand vielleicht etwas aufgeräumter aus.",
-        warum: "Es ist nur eine Frage des Aussehens und nicht sicher.",
+        text: "Die Klassenräume sehen mit neuen Schränken an der Wand aufgeräumter aus als jetzt.",
+        warum: "Es ist nur eine Frage des Aussehens.",
       }
 - id: ordnen-wolke
   frage: "Soll die Wolke Wanda Schulpflicht bekommen?"
@@ -244,8 +244,8 @@
         seite: pro,
         argumentId: ordnen-wolke-4,
         gewicht: 1,
-        text: "Wanda würde vielleicht eine nette Sitznachbarin finden und hätte jemanden zum Plaudern.",
-        warum: "Es nützt nur wenigen und ist nicht sicher.",
+        text: "Wanda findet dort eine nette Sitznachbarin und hat endlich jemanden zum Plaudern.",
+        warum: "Es nützt nur wenigen.",
       }
 - id: ordnen-radweg
   frage: "Soll die Stadt vor der Schule einen Radweg bauen?"
@@ -308,7 +308,7 @@
         seite: pro,
         argumentId: ordnen-radweg-pro-2,
         gewicht: 2,
-        text: "Mit einem Radweg kämen wohl mehr Kinder mit dem Rad und wären morgens im Unterricht wacher.",
+        text: "Mit einem Radweg kommen mehr Kinder mit dem Rad und sind morgens im Unterricht wacher.",
         warum: "Es nützt vielen, aber niemand hat es geprüft.",
       }
     - {
@@ -317,7 +317,7 @@
         seite: pro,
         argumentId: ordnen-radweg-pro-3,
         gewicht: 1,
-        text: "Der Fahrradladen an der Ecke sagt, dass er dann vielleicht ein paar Klingeln mehr verkauft.",
+        text: "Der Fahrradladen an der Ecke sagt, dass er dann mehr Klingeln verkaufen wird.",
         warum: "Es nützt nur einem Laden.",
       }
     - {
@@ -326,6 +326,6 @@
         seite: pro,
         argumentId: ordnen-radweg-pro-4,
         gewicht: 1,
-        text: "Die rote Farbe auf dem neuen Weg könnte für einige fröhlicher aussehen als grauer Asphalt.",
+        text: "Die rote Farbe auf dem neuen Weg sieht viel fröhlicher aus als der graue Asphalt.",
         warum: "Es ist nur eine Frage des Aussehens.",
       }

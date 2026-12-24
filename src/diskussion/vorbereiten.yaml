@@ -59,19 +59,6 @@ blocks:
           accepted: [{ "seed": 1, "answer": { "start-pro1": "pro", "start-contra2": "contra", "start-pro2": "pro" } }]
           rejected:
             [{ "seed": 1, "answer": { "start-pro1": "contra", "start-contra2": "contra", "start-pro2": "pro" } }]
-      - type: matching
-        id: vb-passt
-        text: "Thema: Ein Schulgarten. Zu welchem Gegenargument passt welche Antwort?"
-        pairs:
-          - left: "In den Ferien vertrocknet alles."
-            right: "Betreuung gießt"
-          - left: "Ein Garten kostet Geld."
-            right: "Saatgut geschenkt"
-          - left: "Dafür fehlt im Stundenplan die Zeit."
-            right: "AG am Nachmittag"
-          - left: "Am Ende arbeiten immer dieselben."
-            right: "Fester Dienstplan"
-        explanation: Jede Antwort greift genau das auf, was das Gegenargument befürchtet.
       - type: single-choice
         id: vb-nutzlos
         text: "Jemand sagt: „Ein Schulgarten kostet Geld.“ Welche Antwort geht wirklich auf die Kosten ein?"
@@ -86,6 +73,23 @@ blocks:
             correct: true
             info: "Die Antwort senkt genau die Kosten."
         explanation: "Eine Antwort muss das Gegenargument selbst treffen."
+      - type: multiple-choice
+        id: vb-dieselben
+        text: "Jemand sagt: „Im Schulgarten arbeiten am Ende immer dieselben.“ Welche Antworten lösen das?"
+        options:
+          - text: "Auch ohne Plan wird in einem Garten immer irgendjemand gern arbeiten."
+            correct: false
+            info: "Das hofft nur. Wer gießt und jätet, bleibt offen."
+          - text: "Ein Plan legt fest, welche Gruppe in welcher Woche dran ist."
+            correct: true
+            info: "Die Antwort verteilt die Arbeit auf alle."
+          - text: "Die Arbeit im Garten ist an der frischen Luft und gut für alle."
+            correct: false
+            info: "Das ist ein neuer Grund. Dass immer dieselben arbeiten, bleibt."
+          - text: "Jede Klasse übernimmt das Beet für einen Monat und gibt es dann weiter."
+            correct: true
+            info: "So wechseln die Zuständigen von selbst."
+        explanation: Frag bei jeder Antwort, ob sich danach am Problem etwas ändert.
       - type: open-task
         id: vb-zettel
         task: |

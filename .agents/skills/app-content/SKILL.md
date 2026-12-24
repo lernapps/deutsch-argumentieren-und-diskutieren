@@ -45,6 +45,16 @@ Gegenargument, Entkräftung. Überredung wird nur wiederholt (E08).
 - Fragen der Runtime (single-choice usw.): die richtige Option wechselt den Platz; Ablenker aus demselben Satz.
 - `open-task`: eigene Sätze und Texte.
 
+## Rules for exercise data
+
+- `szenen-beitrag.yaml`: Die Komponente wertet immer den ersten Satz und den ersten Grund als richtig. Der Test
+  `Gespraechsszene.test.ts` hat je Szene ein Kernwort des richtigen Satzes; neue Szene → Kernwort eintragen.
+  Alle drei Gründe sind gleich gebaut.
+- `reihen.yaml`: Alle Argumente einer Reihe sind ähnlich lang; auch leichte nennen manchmal eine Quelle; keine
+  Abschwächwörter („vielleicht“, „ein wenig“) nur bei den leichten.
+- Gewichten: `vergleichen` (zwei) und `og-drei` (drei). Die Waage des Baukastens steht nur auf
+  diskussion/vorbereiten (Pro oder Contra).
+
 ## Figures
 
 Keine Bilder; Tabellen für Regeln.
@@ -64,4 +74,5 @@ und Fachleute sind erfunden und so formuliert, dass sie keine Tatsachen über di
 
 ## Rules learned from mistakes
 
-None yet.
+- Der richtige Eintrag einer Datenliste stand nicht an erster Stelle: Nach jeder Änderung jede Szene einzeln lesen.
+- Neue Datenzeilen verschieben, welche Aufgabe seed 1 zeigt: `examples` neu berechnen.

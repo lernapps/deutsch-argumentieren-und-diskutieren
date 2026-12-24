@@ -14,6 +14,7 @@
   frage: "Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie."
   zeile: 2
   regel: stimmtnicht
+  auch: ausweg
   hinweis: "Such zuerst das Gegenargument. Welche Sprechblase sagt etwas genau dazu?"
   zeilen:
     - { wer: Eli, text: "Später anfangen geht nicht, weil dann kein Bus mehr fährt." }
