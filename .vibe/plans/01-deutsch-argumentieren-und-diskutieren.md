@@ -218,7 +218,7 @@ page, which a link. -->
 - [x] leserbrief: Wiederholung, aufbau, pruefen, eigener-brief
 - [x] diskussion: Modus entkraeften, Wiederholung, vorbereiten, entkraeften, beitrag
 - [x] Selbsteinschätzung je Kapitel
-- [ ] Zwei Prüfer (Kind, fachlich), dann Fable-Prüfer, Funde beheben, beide Prüfer nachprüfen
+- [x] Zwei Prüfer (Kind, fachlich), dann Fable-Prüfer, Funde beheben, beide Prüfer nachprüfen
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
