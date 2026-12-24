@@ -247,8 +247,9 @@ page, which a link. -->
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
+      Creator: Alles darf nach den letzten Überarbeitungen nach Fable Review Live gehen
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
 - [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
@@ -274,10 +275,21 @@ page, which a link. -->
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
+Commit; vom Creator freigegeben und nach `main` gemergt (PR #1). Zum Zeitpunkt dieser Rückschau wartet der
+Veröffentlichungslauf noch auf einen Runner. Checkpoints Recherche, Plan, Musterseite und Veröffentlichen passiert.
+
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
+Eine, über den Orchestrator weitergegeben: Freigabe zum Veröffentlichen. Die übrigen Checkpoints hat der
+Orchestrator beantwortet.
+
 ### Where I had to guess
 
 <!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+
+- Keine durchlaufende Geschichte; jede Übung nennt Anlass und Gegenüber.
+- Die Briefe für die Prüfer selbst formuliert statt aus `lernapps-learner-check` übernommen.
+- Rückmeldungen beim Prüfen als Prüffragen, damit sie die Lösung nicht verraten.
+- Die CI erst am Ende geprüft; sie war seit mehreren Commits rot, obwohl die lokalen Prüfungen bestanden meldeten.
