@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "argument/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/schriftlich-stellung-nehmen"
+    },
+    {
+      "path": "argument/beleg/",
+      "title": "Beispiel oder Beleg",
+      "competencies": [
+        "argument-aufbauen"
+      ]
+    }
+  ]
+}
