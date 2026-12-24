@@ -38,7 +38,7 @@ blocks:
           - ["Argument 1", "in Ruhe essen"]
           - ["Argument 2, stärker", "danach besser aufpassen, Testwoche"]
           - ["Gegenargument", "Bus wird verpasst"]
-          - ["Meine Antwort", "erste Stunde fünf Minuten früher"]
+          - ["Meine Antwort", "erste Stunde zehn Minuten früher"]
       - type: note
         title: Typischer Fehler
         blocks:

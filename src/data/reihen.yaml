@@ -276,7 +276,7 @@
         seite: contra,
         argumentId: ordnen-radweg-3,
         gewicht: 1,
-        text: "Der Bäcker gegenüber verliert vielleicht einen Parkplatz.",
+        text: "Der Bäcker gegenüber verliert den Parkplatz direkt vor seiner Tür.",
         warum: "Es betrifft nur einen Laden, und es ist nicht sicher.",
       }
     - {

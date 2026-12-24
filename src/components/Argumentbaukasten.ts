@@ -325,7 +325,8 @@ export function generate(seed: number, props: Props): Task {
       belegt.begruendung = gBsp;
     } else if (art === "beispiel-fremd") {
       fehler = "beispiel";
-      belegt.beispiel = gBsp;
+      // meist gleiches Thema, falsche Stelle: der Fall gehört zur anderen Begründung derselben Seite
+      belegt.beispiel = waehle([zBsp, zBsp, gBsp], next);
     } else {
       fehler = "beispiel";
       belegt.beispiel = waehle(stoerer, next);
@@ -373,7 +374,8 @@ function steckFehler(
     grund: x.typ === "stoerer" ? ("stoerer" as const) : grund,
   });
   if (t === undefined || b === undefined || e === undefined) return undefined;
-  if (t.typ !== "these") return falsch("these", t, "typ");
+  // ein Zirkelsatz ist die Meinung in anderen Worten, also eine brauchbare These
+  if (t.typ !== "these" && !(t.typ === "stoerer" && t.art === "zirkel")) return falsch("these", t, "typ");
   if (task.seite !== undefined && t.seite !== task.seite) return falsch("these", t, "seite");
   if (b.typ !== "begruendung") return falsch("begruendung", b, "typ");
   if (b.seite !== t.seite) return falsch("begruendung", b, "seite");

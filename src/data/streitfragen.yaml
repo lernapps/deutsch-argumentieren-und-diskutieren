@@ -89,7 +89,7 @@
         typ: entkraeftung,
         seite: contra,
         argumentId: wasser-pro1,
-        text: "Zum Trinken reicht auch der Wasserhahn, dafür braucht man keinen Spender.",
+        text: "Für die Konzentration braucht man keinen Spender, ein Glas Wasser vor der Stunde reicht auch.",
       }
     - {
         id: wasser-pro2-x,
@@ -294,7 +294,7 @@
         typ: beleg,
         seite: contra,
         argumentId: handy-contra2,
-        text: "Hausmeister Kaya sagt: Der Hof hat fünf Ecken, die von keinem Fenster zu sehen sind.",
+        text: "Hausmeister Kaya sagt: Der Hof hat fünf Ecken, die man von keinem Fenster aus sieht.",
       }
     - {
         id: handy-contra1-x,
@@ -451,7 +451,7 @@
         seite: contra,
         argumentId: keins,
         art: zirkel,
-        text: "Ein Radweg braucht man hier einfach nicht.",
+        text: "Einen Radweg braucht man hier einfach nicht.",
       }
 - id: start
   frage: "Soll die Schule später beginnen?"
@@ -534,7 +534,7 @@
         typ: entkraeftung,
         seite: pro,
         argumentId: start-contra2,
-        text: "Eine Frühbetreuung ab sieben Uhr kann die Kinder auffangen, deren Eltern früh los müssen.",
+        text: "Eine Frühbetreuung ab sieben Uhr kann die Kinder auffangen, deren Eltern früh losmüssen.",
       }
     - {
         id: start-pro1-x,

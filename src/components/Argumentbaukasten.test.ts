@@ -158,7 +158,7 @@ test("ordnen: nie schon richtig vorgelegt, jedes steigende Ordnen gilt, gleiche 
       const loesung = solution(task);
       expect(check(task, loesung)).toBe(true);
       expect(check(task, wrong(task))).toBe(false);
-      expect(reason(task, wrong(task), p)).toContain("Gewicht");
+      expect(reason(task, wrong(task), p)).toContain("wiegt schwerer");
       expect(describe(task, p).task).not.toContain("{");
       const reihe = reihung(task, loesung);
       reihe.forEach((b, i) => {

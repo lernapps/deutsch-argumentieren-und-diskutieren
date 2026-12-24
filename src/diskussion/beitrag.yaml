@@ -14,7 +14,7 @@ blocks:
         id: bt-raten
         text: "Nach „Ein Trinkbrunnen kostet viel.“ sagt Noor: „Ein Trinkbrunnen wäre aber schön.“ Was fehlt?"
         options:
-          - text: "Noor sagt nicht, ob sie oder er für den Brunnen ist."
+          - text: "Noor sagt nicht, ob Noor für den Brunnen ist."
             correct: false
             info: "Dass Noor dafür ist, hört man an „wäre schön“."
           - text: "Noor geht nicht auf die Kosten ein."
@@ -47,7 +47,7 @@ blocks:
     blocks:
       - type: ordering
         id: bt-reihenfolge
-        text: "Bring diesen Beitrag in die Reihenfolge aufgreifen, antworten, eigenes Argument."
+        text: "Zur Schach-AG sagt jemand: „Nachmittags hat niemand Zeit.“ Ordne deinen Beitrag: aufgreifen, antworten, eigenes Argument."
         items:
           - "Du meinst: keine Zeit."
           - "Die AG kann mittags sein."

@@ -1,5 +1,5 @@
 # Texte des Argumentationsbaukastens (K-10). Ein Datensatz.
-- aufgabeStecken: "Steck ein Argument zur Frage „{frage}“. Such dir dafür oder dagegen aus. Tippe einen Baustein an, dann ein Feld. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
+- aufgabeStecken: "Steck ein Argument zur Frage „{frage}“. Entscheide dich: dafür oder dagegen. Tippe einen Baustein an, dann ein Feld. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
   aufgabeSteckenPro: "Frage: „{frage}“ Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
   aufgabeSteckenContra: "Frage: „{frage}“ Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
   aufgabeWaage: "Frage: „{frage}“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)?"
@@ -54,7 +54,7 @@
   hoch: nach oben
   runter: nach unten
   zuletzt: Oben steht, was du zuerst sagst. Ganz unten steht dein stärkstes Argument.
-  falschOrdnen: "„{schwer}“ (Gewicht {gs}) wiegt schwerer als „{leicht}“ (Gewicht {gl}). {warum} Das stärkste Argument kommt zuletzt."
+  falschOrdnen: "Dieses Argument wiegt schwerer und gehört weiter nach unten: „{schwer}“ {warum} Das stärkste Argument kommt zuletzt."
   aufgabeEntkraeften: "Frage: „{frage}“ Deine These: „{these}“ Die Gegenseite widerspricht. Steck eine Entkräftung und dann ein eigenes Argument."
   gegenargument: "Die Gegenseite sagt:"
   slotEntkraeftung: Entkräftung
@@ -62,6 +62,6 @@
   slotEigenes: Eigenes Argument
   frageEigenes: "Was spricht außerdem für dich?"
   falschAnderesGegen: "„{text}“ antwortet auf ein anderes Gegenargument. Lies noch einmal, was die Gegenseite gerade gesagt hat."
-  falschWiederholt: "„{text}“ wiederholt nur dein eigenes Argument. Eine Entkräftung zeigt, warum das Gegenargument nicht trägt oder weniger wiegt."
+  falschWiederholt: "„{text}“ spricht zwar für deine Seite, antwortet aber nicht auf das Gegenargument. Eine Entkräftung zeigt, warum es nicht trägt oder weniger wiegt."
   falschGegenseite: "„{text}“ hilft der Gegenseite, nicht dir."
   falschKeinEigenes: "„{text}“ antwortet nur auf ein Gegenargument. Ein eigenes Argument bringt etwas Neues für deine These."

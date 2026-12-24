@@ -38,7 +38,8 @@ blocks:
       - type: text
         text: |
           Erst wählst du deine Position: dafür oder dagegen. Dann baust du Argumente wie in Kapitel 1 und ordnest
-          sie wie in Kapitel 2 steigernd. Die Gegenseite hat auch Argumente. Du übst hier beide Seiten.
+          sie wie in Kapitel 2 steigernd. Die Gegenseite hat auch Argumente. Du übst hier beide Seiten: Beim
+          Ordnen sind es Argumente gegen den Radweg.
   - type: section
     id: uebung
     title: Planen
@@ -105,9 +106,10 @@ blocks:
           Sehr geehrte Redaktion,
 
           in Ihrem Artikel „Radweg vor der Schule geplant“ im Stadtboten vom 14. April berichten Sie über den Plan der
-          Stadt. Ich bin dafür. Zunächst kämen dann mehr Kinder mit dem Rad. Vor allem aber wären sie auf einem eigenen
-          Weg sicherer: Hier überholen Autos Räder oft zu eng. Die Läden haben eine berechtigte Sorge, deshalb sollten
-          Parkplätze hinter dem Supermarkt ausgeschildert werden. Bitte beschließen Sie den Radweg noch vor den Ferien.
+          Stadt. Ich bin dafür. Zunächst kämen dann mehr Kinder mit dem Rad, weil sie nicht mehr zwischen Autos fahren
+          müssten. Vor allem aber wären sie sicherer: Die Verkehrswacht schreibt, dass Autos hier Räder oft zu eng
+          überholen. Die Läden haben eine berechtigte Sorge, deshalb sollten
+          Parkplätze hinter dem Supermarkt ausgeschildert werden. Die Stadt sollte den Radweg noch vor den Ferien beschließen.
 
           Mit freundlichen Grüßen
 

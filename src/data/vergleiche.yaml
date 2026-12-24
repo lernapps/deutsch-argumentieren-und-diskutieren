@@ -39,8 +39,8 @@
 - id: s-laerm
   stufe: stark
   frage: "Soll es in der Mensa leiser werden?"
-  a: "Eine Messung der 9a ergab: In der Mensa ist es so laut, dass alle 600 Kinder schreien müssen."
-  b: "Eine Messung der 9a ergab: In der Ecke am Fenster ist es so laut, dass ein Tisch mit sechs Kindern schreien muss."
+  a: "Eine Messung der Umwelt-AG ergab: In der Mensa ist es so laut, dass alle 600 Kinder schreien müssen."
+  b: "Eine Messung der Umwelt-AG ergab: In der Ecke am Fenster ist es so laut, dass ein Tisch mit sechs Kindern schreien muss."
   staerker: a
   entscheidet: betrifft
 - id: s-rucksack
@@ -81,7 +81,7 @@
 - id: s-glatt
   stufe: stark
   frage: "Soll der Weg zur Turnhalle gestreut werden?"
-  a: "Der Hausmeister hat gezählt: Bei Glatteis sind dort dreimal Kinder gestürzt und haben sich die Arme gebrochen."
+  a: "Der Hausmeister hat gezählt: Bei Glatteis sind dort dreimal Kinder gestürzt und haben sich einen Arm gebrochen."
   b: "Der Hausmeister hat gezählt: Bei Glatteis sind dort dreimal Kinder gerutscht und haben nasse Schuhe bekommen."
   staerker: a
   entscheidet: folge

@@ -43,7 +43,7 @@ blocks:
             ]
           - ["**Position**", "Meine Meinung", "Ich finde, die Stadt muss handeln."]
           - ["**Argumente**", "steigernd geordnet", "Zunächst … Vor allem aber …"]
-          - ["**Schluss**", "Forderung oder Appell", "Bitte stellen Sie noch in diesem Jahr neue Ständer auf."]
+          - ["**Schluss**", "Forderung oder Appell", "Die Stadt sollte noch in diesem Jahr neue Ständer aufstellen."]
       - type: definition
         term: Appell
         explanation: Ein Aufruf an die Lesenden, etwas zu tun.
@@ -93,7 +93,7 @@ blocks:
           - "in Ihrem Artikel „Neue Ampel“ im Anzeiger vom 12. März schreiben Sie, …"
           - "Ich bin dafür, dass die Ampel gebaut wird."
           - "Sie macht den Weg für alle Kinder sicherer."
-          - "Bitte bauen Sie die Ampel noch in diesem Jahr."
+          - "Die Stadt sollte die Ampel noch in diesem Jahr bauen."
           - "Mit freundlichen Grüßen"
         explanation: Anrede, Bezug, Position, Argument, Forderung und Grußformel folgen in dieser Reihenfolge.
       - type: single-choice

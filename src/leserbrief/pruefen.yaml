@@ -78,18 +78,24 @@ blocks:
           - text: "Der Schluss: Eine Forderung oder ein Appell fehlt."
             correct: true
             info: "Der Brief hört mit einem Argument auf. Was soll geschehen?"
-        explanation: Bezug, Ton und Schluss müssen verbessert werden.
+          - text: "Die Argumente: Sie steigern sich nicht, das schwächste steht zuletzt."
+            correct: true
+            info: "Die lauten Bagger wiegen weniger als die Verspätungen und gehören an den Anfang."
+          - text: "Die Anrede: Mika spricht niemanden an."
+            correct: false
+            info: "„Sehr geehrte Redaktion“ steht da."
+        explanation: Bezug, Ton, Reihenfolge und Schluss müssen verbessert werden.
       - type: ordering
         id: lp-reihenfolge
         text: |
           So könnte Mikas Brief überarbeitet aussehen. Bring die Sätze in die richtige Reihenfolge. Die Argumente
           sollen sich steigern.
         items:
-          - "zu Ihrem Artikel „Baustelle“ vom 4. September:"
-          - "Der Plan ist schlecht."
+          - "zu „Baustelle am Markt“ (Stadtbote, 4. September) schreibe ich Ihnen."
+          - "Die Baustelle ist so ein Problem."
           - "Die Bagger sind laut."
           - "Viele Kinder kommen zu spät."
-          - "Bitte: Busse früher fahren!"
+          - "Die Stadt sollte für frühere Busse sorgen."
         explanation: |
           Erst Bezug, dann Position. Der Lärm stört nur manche, die Verspätungen treffen viele und das Lernen. Deshalb
           stehen sie zuletzt vor der Forderung.
@@ -103,7 +109,7 @@ blocks:
           - text: "Ich finde, dass Baustellen allgemein etwas Unangenehmes sind."
             correct: false
             info: "Eine Meinung über Baustellen. Sie fordert nichts und passt nicht zu den Kindern."
-          - text: "Bitte sorgen Sie dafür, dass die Busse während der Bauzeit früher fahren."
+          - text: "Die Stadt sollte dafür sorgen, dass die Busse in der Bauzeit früher fahren."
             correct: true
             info: "Eine höfliche, klare Forderung, die auf das Problem antwortet."
         explanation: Der Schluss sagt, was geschehen soll.
