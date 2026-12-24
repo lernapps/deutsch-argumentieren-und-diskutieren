@@ -1,0 +1,87 @@
+# Paare zum Vergleichen (Argumentationsbaukasten, Modus vergleichen). Für diese App geschrieben (CC BY 4.0).
+# Alle Personen und Zahlen sind erfunden. leicht: eines ist deutlich schwach. stark: beide sind gut, genau eine der
+# drei Fragen (betrifft, folge, belegt) macht den Unterschied.
+- id: l-ampel
+  stufe: leicht
+  frage: "Soll vor der Schule eine Ampel stehen?"
+  a: "Ohne Ampel können Kinder beim Überqueren angefahren werden."
+  b: "Ohne Ampel haben Kinder beim Warten nichts Buntes zum Anschauen."
+  staerker: a
+  entscheidet: folge
+- id: l-pause
+  stufe: leicht
+  frage: "Soll die große Pause länger werden?"
+  a: "Alle 600 Kinder könnten in Ruhe essen."
+  b: "Ich könnte dann in Ruhe essen."
+  staerker: a
+  entscheidet: betrifft
+- id: l-bank
+  stufe: leicht
+  frage: "Sollen auf dem Hof neue Bänke stehen?"
+  a: "Irgendwer hat erzählt, dass viele Kinder in der Pause keinen Sitzplatz finden."
+  b: "Die Klassensprecher haben gezählt: In der Pause finden viele Kinder keinen Sitzplatz."
+  staerker: b
+  entscheidet: belegt
+- id: l-eis
+  stufe: leicht
+  frage: "Soll es am Kiosk Eis geben?"
+  a: "Mein Bruder könnte sich an heißen Tagen mit Eis abkühlen."
+  b: "Alle Kinder auf dem Hof könnten sich an heißen Tagen mit Eis abkühlen."
+  staerker: b
+  entscheidet: betrifft
+- id: s-wege
+  stufe: stark
+  frage: "Soll der Schulweg sicherer werden?"
+  a: "Die Verkehrswacht meldet: An der Kreuzung gab es drei Unfälle, bei denen Kinder verletzt wurden."
+  b: "Die Verkehrswacht meldet: An der Kreuzung parken oft Autos, sodass Kinder später in die Schule kommen."
+  staerker: a
+  entscheidet: folge
+- id: s-laerm
+  stufe: stark
+  frage: "Soll es in der Mensa leiser werden?"
+  a: "Eine Messung der 9a ergab: In der Mensa ist es so laut, dass alle 600 Kinder schreien müssen."
+  b: "Eine Messung der 9a ergab: In der Ecke am Fenster ist es so laut, dass ein Tisch mit sechs Kindern schreien muss."
+  staerker: a
+  entscheidet: betrifft
+- id: s-rucksack
+  stufe: stark
+  frage: "Sollen Bücher in der Schule bleiben?"
+  a: "Schwere Ranzen machen vielen Kindern Rückenschmerzen."
+  b: "Die Schulärztin Dr. Sommer hat alle Ranzen gewogen: Viele sind so schwer, dass der Rücken leidet."
+  staerker: b
+  entscheidet: belegt
+- id: s-wasser
+  stufe: stark
+  frage: "Soll es mehr Trinkwasser geben?"
+  a: "Die Schulärztin sagt: Wer zu wenig trinkt, bekommt oft Kopfweh, und das trifft Kinder in jeder Klasse."
+  b: "Die Schulärztin sagt: Wer zu wenig trinkt, bekommt oft trockene Lippen, und das trifft Kinder in jeder Klasse."
+  staerker: a
+  entscheidet: folge
+- id: s-licht
+  stufe: stark
+  frage: "Sollen in den Klassenräumen neue Lampen hängen?"
+  a: "Laut Gutachten des Bauamts flackern die Lampen in zwei Räumen so stark, dass Kinder dort Kopfweh bekommen."
+  b: "Laut Gutachten des Bauamts flackern die Lampen in allen Räumen so stark, dass Kinder dort Kopfweh bekommen."
+  staerker: b
+  entscheidet: betrifft
+- id: s-hof
+  stufe: stark
+  frage: "Soll der Hof Schatten bekommen?"
+  a: "Auf unserem Hof wird es im Sommer so heiß, dass Kinder umkippen."
+  b: "Die Sanitäter haben notiert: Auf unserem Hof wird es im Sommer so heiß, dass Kinder umkippen."
+  staerker: b
+  entscheidet: belegt
+- id: s-bus
+  stufe: stark
+  frage: "Soll ein zusätzlicher Bus fahren?"
+  a: "Der Fahrplan zeigt: Alle Kinder aus den Dörfern müssen nach der Schule eine Stunde warten."
+  b: "Der Fahrplan zeigt: Zwei Kinder aus dem Dorf Oberfeld müssen nach der Schule eine Stunde warten."
+  staerker: a
+  entscheidet: betrifft
+- id: s-glatt
+  stufe: stark
+  frage: "Soll der Weg zur Turnhalle gestreut werden?"
+  a: "Der Hausmeister hat gezählt: Bei Glatteis sind dort dreimal Kinder gestürzt und haben sich die Arme gebrochen."
+  b: "Der Hausmeister hat gezählt: Bei Glatteis sind dort dreimal Kinder gerutscht und haben nasse Schuhe bekommen."
+  staerker: a
+  entscheidet: folge

@@ -1,0 +1,249 @@
+# Reihen zum Ordnen (Argumentationsbaukasten, Modus ordnen): alle Argumente einer Reihe stehen auf einer Seite.
+# Für diese App geschrieben (CC BY 4.0); Personen und Zahlen sind erfunden. gewicht 3: viele betroffen, schwere Folge,
+# belegt. gewicht 2: zwei davon oder weniger klar. gewicht 1: wenige, kleine Folge, nicht belegt.
+- id: ordnen-wege
+  frage: "Soll die Stadt vor der Schule Tempo 30 einführen?"
+  pro: "Vor der Schule soll Tempo 30 gelten."
+  contra: "Vor der Schule soll kein Tempo 30 gelten."
+  bausteine:
+    - {
+        id: ordnen-wege-1,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-wege-1,
+        gewicht: 3,
+        text: "Die Polizei hat gemessen: Vor der Schule fahren viele zu schnell, und jedes Kind muss diese Straße überqueren.",
+        warum: "Es trifft alle Kinder, es geht um Unfälle, und die Polizei belegt es.",
+      }
+    - {
+        id: ordnen-wege-2,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-wege-2,
+        gewicht: 2,
+        text: "Bei Tempo 30 halten Autos früher an, sodass Unfälle für Kinder weniger schlimm werden.",
+        warum: "Es geht um die Gesundheit vieler, aber ein Beleg fehlt.",
+      }
+    - {
+        id: ordnen-wege-3,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-wege-3,
+        gewicht: 1,
+        text: "Frau Roth aus dem Eckhaus kann dann ihr Fenster länger offen lassen.",
+        warum: "Es trifft nur eine Person.",
+      }
+    - {
+        id: ordnen-wege-4,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-wege-4,
+        gewicht: 1,
+        text: "Ohne schnelle Autos können alle Kinder auf dem Weg besser miteinander reden.",
+        warum: "Es ist angenehm, aber keine große Folge.",
+      }
+- id: ordnen-handy
+  frage: "Soll es in der Pause ein Handyverbot geben?"
+  pro: "In der Pause soll es ein Handyverbot geben."
+  contra: "In der Pause soll es kein Handyverbot geben."
+  bausteine:
+    - {
+        id: ordnen-handy-1,
+        typ: begruendung,
+        seite: contra,
+        argumentId: ordnen-handy-1,
+        gewicht: 3,
+        text: "Laut Umfrage der Schülervertretung rufen viele Kinder bei Stundenausfall zu Hause an, damit niemand sich Sorgen macht.",
+        warum: "Es betrifft viele, es geht um Sorgen der Familien, und eine Umfrage belegt es.",
+      }
+    - {
+        id: ordnen-handy-2,
+        typ: begruendung,
+        seite: contra,
+        argumentId: ordnen-handy-2,
+        gewicht: 2,
+        text: "Ältere Kinder lernen mit dem Handy auch Vokabeln, wenn sie möchten.",
+        warum: "Es hilft beim Lernen, aber nur manchen, und ein Beleg fehlt.",
+      }
+    - {
+        id: ordnen-handy-3,
+        typ: begruendung,
+        seite: contra,
+        argumentId: ordnen-handy-3,
+        gewicht: 1,
+        text: "Ich kann mein Lieblingslied dann in der Pause hören.",
+        warum: "Es geht nur um eine Person und etwas Angenehmes.",
+      }
+    - {
+        id: ordnen-handy-4,
+        typ: begruendung,
+        seite: contra,
+        argumentId: ordnen-handy-4,
+        gewicht: 1,
+        text: "Mein Freund Jo schickt mir gern lustige Bilder.",
+        warum: "Es geht nur um zwei Personen und etwas Lustiges.",
+      }
+- id: ordnen-garten
+  frage: "Soll die Schule einen Garten anlegen?"
+  pro: "Die Schule soll einen Garten anlegen."
+  contra: "Die Schule soll keinen Garten anlegen."
+  bausteine:
+    - {
+        id: ordnen-garten-1,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-garten-1,
+        gewicht: 3,
+        text: "Der Biolehrer hat in zwei Klassen geprüft: Wer im Garten arbeitet, versteht Pflanzen im Test deutlich besser.",
+        warum: "Es geht um das Lernen ganzer Klassen, und ein Test belegt es.",
+      }
+    - {
+        id: ordnen-garten-2,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-garten-2,
+        gewicht: 2,
+        text: "Ein Garten gibt allen Kindern einen ruhigen Ort für die Pause.",
+        warum: "Es nützt vielen, aber niemand hat es geprüft.",
+      }
+    - {
+        id: ordnen-garten-3,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-garten-3,
+        gewicht: 1,
+        text: "Die Hausmeisterin könnte Blumen für ihren Tisch pflücken.",
+        warum: "Es nützt nur einer Person.",
+      }
+    - {
+        id: ordnen-garten-4,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-garten-4,
+        gewicht: 1,
+        text: "Ich finde Radieschen lecker.",
+        warum: "Es ist nur der Geschmack einer Person.",
+      }
+- id: ordnen-start
+  frage: "Soll die Schule später beginnen?"
+  pro: "Die Schule soll später beginnen."
+  contra: "Die Schule soll nicht später beginnen."
+  bausteine:
+    - {
+        id: ordnen-start-1,
+        typ: begruendung,
+        seite: contra,
+        argumentId: ordnen-start-1,
+        gewicht: 3,
+        text: "Die Busfirma schreibt: Bei späterem Beginn fährt morgens kein Bus mehr, und 200 Kinder kämen gar nicht zur Schule.",
+        warum: "Es betrifft viele Kinder, sie verpassen den Unterricht, und die Busfirma schreibt es.",
+      }
+    - {
+        id: ordnen-start-2,
+        typ: begruendung,
+        seite: contra,
+        argumentId: ordnen-start-2,
+        gewicht: 2,
+        text: "Viele Kinder hätten dann nachmittags keine Zeit mehr für ihren Sport.",
+        warum: "Es betrifft viele, aber ein Beleg fehlt.",
+      }
+    - {
+        id: ordnen-start-3,
+        typ: begruendung,
+        seite: contra,
+        argumentId: ordnen-start-3,
+        gewicht: 1,
+        text: "Mein Frühstücksfernsehen endet dann erst, wenn die Schule beginnt.",
+        warum: "Es geht nur um eine Person und eine Sendung.",
+      }
+    - {
+        id: ordnen-start-4,
+        typ: begruendung,
+        seite: contra,
+        argumentId: ordnen-start-4,
+        gewicht: 1,
+        text: "Der Bäcker an der Ecke müsste seine Brötchen später backen.",
+        warum: "Es betrifft wenige, und die Folge ist klein.",
+      }
+- id: ordnen-ranzen
+  frage: "Soll jede Klasse Schließfächer bekommen?"
+  pro: "Jede Klasse soll Schließfächer bekommen."
+  contra: "Nicht jede Klasse soll Schließfächer bekommen."
+  bausteine:
+    - {
+        id: ordnen-ranzen-1,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-ranzen-1,
+        gewicht: 3,
+        text: "Die Schulärztin hat die Ranzen gewogen: Die meisten sind so schwer, dass Kinder Rückenschmerzen bekommen.",
+        warum: "Es betrifft die meisten, es geht um die Gesundheit, und eine Ärztin belegt es.",
+      }
+    - {
+        id: ordnen-ranzen-2,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-ranzen-2,
+        gewicht: 2,
+        text: "Wenn Bücher in der Schule bleiben, vergessen viele Kinder sie nicht mehr zu Hause.",
+        warum: "Es nützt vielen, ist aber nicht belegt und keine schwere Folge.",
+      }
+    - {
+        id: ordnen-ranzen-3,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-ranzen-3,
+        gewicht: 1,
+        text: "Ole möchte sein Plakat dort lassen.",
+        warum: "Es geht nur um eine Person.",
+      }
+    - {
+        id: ordnen-ranzen-4,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-ranzen-4,
+        gewicht: 1,
+        text: "Die Türen könnten bunt angemalt werden.",
+        warum: "Es ist nur schön, ohne Folge für jemanden.",
+      }
+- id: ordnen-wolke
+  frage: "Soll die Wolke Wanda Schulpflicht bekommen?"
+  pro: "Die Wolke Wanda soll Schulpflicht bekommen."
+  contra: "Die Wolke Wanda soll keine Schulpflicht bekommen."
+  bausteine:
+    - {
+        id: ordnen-wolke-1,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-wolke-1,
+        gewicht: 3,
+        text: "Der Wetterdienst hat notiert: Weil Wanda den Stundenplan nicht kennt, regnet es bei jedem Sportfest, und alle 600 Kinder werden nass.",
+        warum: "Es betrifft alle Kinder und viele Feste, und der Wetterdienst belegt es.",
+      }
+    - {
+        id: ordnen-wolke-2,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-wolke-2,
+        gewicht: 2,
+        text: "In der Schule lernt Wanda, wann die Felder Regen brauchen.",
+        warum: "Es nützt vielen Bauern, aber niemand hat es geprüft.",
+      }
+    - {
+        id: ordnen-wolke-3,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-wolke-3,
+        gewicht: 1,
+        text: "Wanda findet dort eine Sitznachbarin.",
+        warum: "Es nützt nur einer Wolke.",
+      }
+    - {
+        id: ordnen-wolke-4,
+        typ: begruendung,
+        seite: pro,
+        argumentId: ordnen-wolke-4,
+        gewicht: 1,
+        text: "Wandas Tante findet Schulranzen chic.",
+        warum: "Es ist nur ein Geschmack.",
+      }

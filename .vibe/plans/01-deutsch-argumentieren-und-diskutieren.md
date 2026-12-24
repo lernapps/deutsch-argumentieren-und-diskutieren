@@ -213,7 +213,7 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die anderen Seiten folgen diesem Muster. Gegenseite in jedem Kapitel üben; Fehlerzahl erst nach dem ersten Prüfen.
-- [ ] argument: Wiederholung und Seite pruefen mit offener Aufgabe
+- [x] argument: Wiederholung und Seite pruefen mit offener Aufgabe
 - [ ] ordnen: Modi vergleichen und ordnen, Seiten gewicht und steigern
 - [ ] leserbrief: Wiederholung, aufbau, pruefen, eigener-brief
 - [ ] diskussion: Modus entkraeften, Wiederholung, vorbereiten, entkraeften, beitrag

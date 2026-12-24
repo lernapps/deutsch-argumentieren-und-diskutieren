@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Argumente ordnen
+summary: Manche Argumente wiegen schwerer. Du vergleichst sie und baust deinen Text so auf, dass das stärkste zuletzt kommt.
+pages: [gewicht, steigern]
+scope: |
+  Argumente gewichten mit drei Fragen und steigernd ordnen.
