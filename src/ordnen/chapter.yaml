@@ -4,3 +4,11 @@ summary: Manche Argumente wiegen schwerer. Du vergleichst sie und baust deinen T
 pages: [gewicht, steigern]
 scope: |
   Argumente gewichten mit drei Fragen und steigernd ordnen.
+selfAssessment:
+  pages:
+    - exercises:
+        - /ordnen/gewicht/#og-leicht
+        - /ordnen/gewicht/#og-stark
+    - exercises:
+        - /ordnen/steigern/#os-ordnen3
+        - /ordnen/steigern/#os-ordnen4

@@ -109,6 +109,17 @@ blocks:
           accepted: [{ "seed": 1, "answer": { "start-pro1": "pro", "start-contra2": "contra", "start-pro2": "pro" } }]
           rejected:
             [{ "seed": 1, "answer": { "start-pro1": "contra", "start-contra2": "contra", "start-pro2": "pro" } }]
+      - type: matching
+        id: og-schwach
+        text: "Thema: Trinkbrunnen. Jedes dieser Argumente wiegt aus einem anderen Grund wenig. Ordne zu."
+        pairs:
+          - left: Es betrifft nur sehr wenige.
+            right: "Die Zählung zeigt: Ein einziges Kind mag nur Wasser aus einem Brunnen."
+          - left: Die Folge ist klein.
+            right: "Alle müssten sich beim Vorbeigehen an einen neuen Anblick gewöhnen."
+          - left: Niemand hat es belegt.
+            right: "Angeblich werden alle mit Brunnen in jedem Fach viel besser."
+        explanation: Die drei Fragen heißen Wie viele betrifft es, wie groß ist die Folge, woher weiß man es?
       - type: open-task
         id: og-urteil
         task: |

@@ -4,3 +4,11 @@ summary: Du antwortest auf einen Zeitungsartikel, mit Bezug, Meinung, Argumenten
 pages: [das-brauchst-du, aufbau, pruefen, eigener-brief]
 scope: |
   Der Leserbrief antwortet auf einen Zeitungsartikel.
+selfAssessment:
+  pages:
+    - exercises:
+        - /leserbrief/aufbau/#la-teile
+        - /leserbrief/aufbau/#la-reihenfolge
+    - exercises:
+        - /leserbrief/pruefen/#lp-maengel
+        - /leserbrief/pruefen/#lp-reihenfolge

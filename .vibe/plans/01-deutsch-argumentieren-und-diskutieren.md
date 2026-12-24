@@ -216,7 +216,7 @@ page, which a link. -->
 - [x] argument: Wiederholung und Seite pruefen mit offener Aufgabe
 - [x] ordnen: Modi vergleichen und ordnen, Seiten gewicht und steigern
 - [x] leserbrief: Wiederholung, aufbau, pruefen, eigener-brief
-- [ ] diskussion: Modus entkraeften, Wiederholung, vorbereiten, entkraeften, beitrag
+- [x] diskussion: Modus entkraeften, Wiederholung, vorbereiten, entkraeften, beitrag
 - [ ] Selbsteinschätzung je Kapitel
 - [ ] Zwei Prüfer (Kind, fachlich), dann Fable-Prüfer, Funde beheben, beide Prüfer nachprüfen
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->

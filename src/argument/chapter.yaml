@@ -4,3 +4,11 @@ summary: These, Begründung und Beispiel oder Beleg. Und du prüfst, ob die Teil
 pages: [das-brauchst-du, beleg, pruefen]
 scope: |
   Ein Argument besteht aus These, Begründung und Beispiel oder Beleg.
+selfAssessment:
+  pages:
+    - exercises:
+        - /argument/beleg/#be-sortieren
+        - /argument/beleg/#be-stecken
+    - exercises:
+        - /argument/pruefen/#ap-pruefen
+        - /argument/pruefen/#ap-stecken

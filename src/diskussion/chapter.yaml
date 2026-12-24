@@ -4,3 +4,14 @@ summary: Du sammelst beide Seiten, entkräftest Gegenargumente und bringst deine
 pages: [das-brauchst-du, vorbereiten, entkraeften, beitrag]
 scope: |
   In einer Diskussion auf Gegenargumente eingehen.
+selfAssessment:
+  pages:
+    - exercises:
+        - /diskussion/vorbereiten/#vb-waage
+        - /diskussion/vorbereiten/#vb-passt
+    - exercises:
+        - /diskussion/entkraeften/#ek-art
+        - /diskussion/entkraeften/#ek-stecken
+    - exercises:
+        - /diskussion/beitrag/#bt-stoert
+        - /diskussion/beitrag/#bt-weiter
