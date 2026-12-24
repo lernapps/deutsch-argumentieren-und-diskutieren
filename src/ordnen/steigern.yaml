@@ -93,12 +93,12 @@ blocks:
         id: os-ueberleitung
         text: "„Ich bin für längere Pausen. … können wir in Ruhe essen. … lernen wir danach besser, das hat unsere Lehrerin in der Testwoche notiert.“ Welche Wörter zeigen, dass das stärkere Argument zuletzt kommt?"
         options:
-          - text: "Vor allem aber … / Zunächst …"
-            correct: false
-            info: "Das stärkste Argument mit Beleg steht hinten. Davor darf „vor allem aber“ nicht stehen."
           - text: "Zunächst … / Vor allem aber …"
             correct: true
             info: "Erst das leichtere, dann das stärkere mit Beleg."
+          - text: "Vor allem aber … / Zunächst …"
+            correct: false
+            info: "Das stärkste Argument mit Beleg steht hinten. Davor darf „vor allem aber“ nicht stehen."
           - text: "Zunächst … / Außerdem …"
             correct: false
             info: "„Außerdem“ fügt nur hinzu und zeigt nicht, dass jetzt das Stärkste kommt."
@@ -110,26 +110,26 @@ blocks:
           - text: "Vor allem aber … / Zunächst …"
             correct: false
             info: "„Vor allem aber“ kündigt das stärkste an. Es steht am Schluss."
-          - text: "Zunächst … / Vor allem aber …"
-            correct: true
-            info: "Das leichte Argument eröffnet, das stärkste wird zuletzt angekündigt."
           - text: "Zunächst … / Außerdem …"
             correct: false
             info: "„Außerdem“ reiht nur an. Es zeigt nicht, dass das Stärkste kommt."
+          - text: "Zunächst … / Vor allem aber …"
+            correct: true
+            info: "Das leichte Argument eröffnet, das stärkste wird zuletzt angekündigt."
         explanation: "Die Überleitungen zeigen, wie die Argumente wiegen."
       - type: single-choice
         id: os-gegen
         text: "Jemand ist gegen die längere Pause. Welche Reihenfolge ist steigernd? A: Die Busfirma schreibt: Dann verpassen viele den Bus. B: Ich finde das Warten langweilig. C: Nachmittags bleibt weniger Zeit."
         options:
-          - text: "B, dann C, dann A"
-            correct: true
-            info: "Eine Person, dann viele ohne Beleg, dann viele mit Beleg."
-          - text: "A, dann C, dann B"
-            correct: false
-            info: "Das ist fallend: Der Schluss ist am schwächsten."
           - text: "C, dann B, dann A"
             correct: false
             info: "Am Anfang steht nicht das leichteste. Welches betrifft nur eine Person?"
+          - text: "A, dann C, dann B"
+            correct: false
+            info: "Das ist fallend: Der Schluss ist am schwächsten."
+          - text: "B, dann C, dann A"
+            correct: true
+            info: "Eine Person, dann viele ohne Beleg, dann viele mit Beleg."
         explanation: Auch bei Argumenten dagegen steigert man von leicht nach schwer.
       - type: open-task
         id: os-text

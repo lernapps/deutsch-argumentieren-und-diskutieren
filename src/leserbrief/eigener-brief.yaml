@@ -24,12 +24,12 @@ blocks:
           - text: Auf den Streit zwischen Läden und Elternrat um die Kundschaft.
             correct: false
             info: "Der Streit kommt im Artikel vor, aber du nimmst zum Plan Stellung, nicht zum Streit der anderen."
-          - text: Auf den Plan der Stadt, vor der Schule einen Radweg zu bauen.
-            correct: true
-            info: "Der Plan ist der Anlass. Zu ihm nimmst du Stellung, dafür oder dagegen."
           - text: Auf die Frage, ob zwanzig Parkplätze überhaupt viel sind.
             correct: false
             info: "Das kann ein Argument werden, ist aber nicht der Anlass."
+          - text: Auf den Plan der Stadt, vor der Schule einen Radweg zu bauen.
+            correct: true
+            info: "Der Plan ist der Anlass. Zu ihm nimmst du Stellung, dafür oder dagegen."
         explanation: Ein Leserbrief nimmt zu einem Anlass Stellung.
   - type: section
     id: regel

@@ -87,15 +87,15 @@ blocks:
         id: ap-thema
         text: "These: „Wir sollten ein Klassentier haben.“ Begründung: „Beim Füttern lernt man Verantwortung.“ Beleg: „Eine Tierärztin sagt: Ein Hamster schläft am Tag.“ Was ist falsch?"
         options:
-          - text: "Der Beleg handelt von Hamstern, zeigt aber nichts über Verantwortung."
-            correct: true
-            info: "Gleiches Thema, falsche Stelle: Dass Hamster tagsüber schlafen, sagt nichts darüber, ob man Verantwortung lernt."
-          - text: "Eine Tierärztin ist keine Fachperson für Fragen rund um Tiere."
-            correct: false
-            info: "Doch, eine Tierärztin kennt sich mit Tieren aus. Das Problem liegt woanders."
           - text: "Die Begründung sagt nur mit anderen Worten, was schon die These sagt."
             correct: false
             info: "Die These will ein Klassentier, die Begründung nennt, was man dabei lernt. Das ist etwas Neues."
+          - text: "Eine Tierärztin ist keine Fachperson für Fragen rund um Tiere."
+            correct: false
+            info: "Doch, eine Tierärztin kennt sich mit Tieren aus. Das Problem liegt woanders."
+          - text: "Der Beleg handelt von Hamstern, zeigt aber nichts über Verantwortung."
+            correct: true
+            info: "Gleiches Thema, falsche Stelle: Dass Hamster tagsüber schlafen, sagt nichts darüber, ob man Verantwortung lernt."
         explanation: Ein Beleg muss die Begründung stützen, nicht nur zum Thema passen.
       - type: vue-component
         id: ap-stecken

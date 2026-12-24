@@ -135,15 +135,15 @@ blocks:
         id: be-passt
         text: "Begründung: „Ein Wasserspender muss oft gereinigt werden, und das kostet Arbeit.“ Welcher Satz ist dafür ein Beleg?"
         options:
-          - text: "Gestern hat Herr Kaya zehn Minuten lang am Spender gewischt."
-            correct: false
-            info: "Er passt zum Thema, erzählt aber einen einzelnen Tag. Das ist ein Beispiel."
-          - text: "Die Schulärztin sagt, dass schon wenig Durst Kinder müde macht."
-            correct: false
-            info: "Das ist ein Beleg, aber für eine andere Begründung: dass Trinken beim Lernen hilft."
           - text: "Im Putzplan der Nachbarschule stehen dafür 15 Minuten am Tag."
             correct: true
             info: "Ein Schriftstück, das für jeden Tag gilt, und es geht genau um die Arbeit."
+          - text: "Die Schulärztin sagt, dass schon wenig Durst Kinder müde macht."
+            correct: false
+            info: "Das ist ein Beleg, aber für eine andere Begründung: dass Trinken beim Lernen hilft."
+          - text: "Gestern hat Herr Kaya zehn Minuten lang am Spender gewischt."
+            correct: false
+            info: "Er passt zum Thema, erzählt aber einen einzelnen Tag. Das ist ein Beispiel."
         explanation: Ein Beleg muss beides leisten. Er sagt, woher man es weiß, und er passt genau zur Begründung.
       - type: vue-component
         id: be-stecken

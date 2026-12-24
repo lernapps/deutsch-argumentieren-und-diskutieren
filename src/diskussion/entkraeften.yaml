@@ -15,12 +15,12 @@ blocks:
         id: ek-raten
         text: "Jemand sagt: „Ein Klassentier geht nicht, weil es am Wochenende allein ist.“ Welche Antwort trifft das?"
         options:
-          - text: "Ein Klassentier ist aber toll, und fast alle wünschen sich eines."
-            correct: false
-            info: "Das Wochenende bleibt ungelöst. Wünsche helfen dem Tier nicht."
           - text: "Jedes Wochenende nimmt eine andere Familie das Tier mit nach Hause."
             correct: true
             info: "Die Antwort löst genau das Problem, das genannt wurde."
+          - text: "Ein Klassentier ist aber toll, und fast alle wünschen sich eines."
+            correct: false
+            info: "Das Wochenende bleibt ungelöst. Wünsche helfen dem Tier nicht."
           - text: "In der Schule füttern es unter der Woche viele Kinder sehr gern."
             correct: false
             info: "Das sagt nichts über Samstag und Sonntag."

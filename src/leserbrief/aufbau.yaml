@@ -16,12 +16,12 @@ blocks:
         id: la-bezug
         text: "Ein Brief an die Zeitung beginnt so: „Das sehe ich anders. Die Bücherei muss länger offen sein.“ Was weiß die Redaktion dann noch nicht?"
         options:
-          - text: "Welche Meinung die Person zur Bücherei hat."
-            correct: false
-            info: "Die Meinung steht da: Die Bücherei muss länger offen sein."
           - text: "Auf welchen Artikel die Person antwortet."
             correct: true
             info: "Die Zeitung hat viele Artikel gedruckt. Ohne Titel und Datum weiß niemand, welcher gemeint ist."
+          - text: "Welche Meinung die Person zur Bücherei hat."
+            correct: false
+            info: "Die Meinung steht da: Die Bücherei muss länger offen sein."
           - text: "Ob die Person höflich oder unhöflich schreibt."
             correct: false
             info: "Der Ton ist zu erkennen. Gefehlt hat etwas anderes."

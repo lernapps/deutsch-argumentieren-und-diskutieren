@@ -66,12 +66,12 @@ blocks:
           - text: "Ein Schulgarten ist jeden Euro wert, den man für ihn ausgibt."
             correct: false
             info: "Das behauptet nur, dass es sich lohnt. An den Kosten ändert es nichts."
-          - text: "Ein Schulgarten sieht schön aus und macht vielen sicher Freude."
-            correct: false
-            info: "Das ist ein neuer Grund. Die Kosten bleiben offen."
           - text: "Die Gärtnerei am Ort schenkt der Klasse Erde und Saatgut."
             correct: true
             info: "Die Antwort senkt genau die Kosten."
+          - text: "Ein Schulgarten sieht schön aus und macht vielen sicher Freude."
+            correct: false
+            info: "Das ist ein neuer Grund. Die Kosten bleiben offen."
         explanation: "Eine Antwort muss das Gegenargument selbst treffen."
       - type: multiple-choice
         id: vb-dieselben

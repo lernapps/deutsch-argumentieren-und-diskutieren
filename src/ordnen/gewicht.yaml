@@ -15,12 +15,12 @@ blocks:
         id: og-raten
         text: "Die Klasse streitet über einen Zebrastreifen. Welches Argument dafür sollte die Bürgermeisterin am meisten beeindrucken?"
         options:
-          - text: "Ohne Zebrastreifen müssen alle Kinder zwischen parkenden Autos über die Straße."
-            correct: true
-            info: "Viele sind betroffen, und es geht um die Sicherheit."
           - text: "Mit einem Zebrastreifen hätte unsere Straße so ein Zeichen wie die Nachbarstraße."
             correct: false
             info: "Ein Zeichen wie nebenan ändert nichts daran, ob jemandem etwas passiert."
+          - text: "Ohne Zebrastreifen müssen alle Kinder zwischen parkenden Autos über die Straße."
+            correct: true
+            info: "Viele sind betroffen, und es geht um die Sicherheit."
           - text: "Ein Zebrastreifen würde einigen Anwohnern den Weg zum Bäcker verkürzen."
             correct: false
             info: "Das hilft nur wenigen. Frag: Wie viele betrifft es?"
@@ -79,12 +79,12 @@ blocks:
         id: og-beleg
         text: "Beide Argumente sagen: Im Lesezimmer ist es zu dunkel. Warum wiegt das zweite schwerer? 1: „Ich finde es dort dunkel.“ 2: „Die Messung der Physik-AG zeigt: Dort ist es dunkler als vorgeschrieben.“"
         options:
-          - text: "Weil es genauer sagt, wie dunkel man den Raum empfindet."
-            correct: false
-            info: "Ein Empfinden belegt nichts. Frag die drei Fragen."
           - text: "Weil es eine Messung nennt, die man nachprüfen kann."
             correct: true
             info: "Die Antwort auf „Ist es belegt?“ ist beim zweiten ja."
+          - text: "Weil es genauer sagt, wie dunkel man den Raum empfindet."
+            correct: false
+            info: "Ein Empfinden belegt nichts. Frag die drei Fragen."
           - text: "Weil es von einer ganzen Klasse kommt und nicht nur von dir."
             correct: false
             info: "Die AG hat gemessen; entscheidend ist die Messung selbst, nicht, wie viele Kinder dabei standen."

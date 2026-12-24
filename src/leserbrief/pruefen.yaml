@@ -103,15 +103,15 @@ blocks:
         id: lp-schluss
         text: "Welcher Schluss passt zu Mikas Brief?"
         options:
-          - text: "Also echt, so eine Baustelle braucht wirklich kein Mensch."
-            correct: false
-            info: "Wieder Umgangssprache, und es wird nichts gefordert."
-          - text: "Ich finde, dass Baustellen allgemein etwas Unangenehmes sind."
-            correct: false
-            info: "Eine Meinung über Baustellen. Sie fordert nichts und passt nicht zu den Kindern."
           - text: "Die Stadt sollte dafür sorgen, dass die Busse in der Bauzeit früher fahren."
             correct: true
             info: "Eine höfliche, klare Forderung, die auf das Problem antwortet."
+          - text: "Ich finde, dass Baustellen allgemein etwas Unangenehmes sind."
+            correct: false
+            info: "Eine Meinung über Baustellen. Sie fordert nichts und passt nicht zu den Kindern."
+          - text: "Also echt, so eine Baustelle braucht wirklich kein Mensch."
+            correct: false
+            info: "Wieder Umgangssprache, und es wird nichts gefordert."
         explanation: Der Schluss sagt, was geschehen soll.
       - type: open-task
         id: lp-verbessern

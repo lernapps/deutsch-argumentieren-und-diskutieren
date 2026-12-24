@@ -14,12 +14,12 @@ blocks:
         id: bt-raten
         text: "Nach „Ein Trinkbrunnen kostet viel.“ sagt Noor: „Ein Trinkbrunnen wäre aber schön.“ Was fehlt?"
         options:
-          - text: "Noor sagt nicht, ob Noor für den Brunnen ist."
-            correct: false
-            info: "Dass Noor dafür ist, hört man an „wäre schön“."
           - text: "Noor geht nicht auf die Kosten ein."
             correct: true
             info: "Das Gegenargument bleibt stehen, als hätte es niemand gesagt."
+          - text: "Noor sagt nicht, ob Noor für den Brunnen ist."
+            correct: false
+            info: "Dass Noor dafür ist, hört man an „wäre schön“."
           - text: "Noor spricht die andere Person nicht mit Namen an."
             correct: false
             info: "Ein Name wäre nett, die Kosten bleiben trotzdem offen."
