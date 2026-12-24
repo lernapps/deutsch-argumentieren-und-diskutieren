@@ -168,6 +168,19 @@ Jede Seite: kurze Frage zum Einstieg, Regel mit Beispiel und Gegenbeispiel, Übu
 Kapitel endet mit einer offenen Aufgabe. Die App prüft keine freien Texte; das macht das Kind mit Checkliste und
 Muster. Absurde Sätze nur in generierten Aufgaben, etwa eine Streitfrage von sieben. Selbsteinschätzung je Kapitel.
 
+Je Seite (Einstieg → Wechsel → Ergebnis; keine durchgehende Geschichte):
+
+- argument/beleg: Zoo-Frage raten → Tabelle, sortieren, stecken → eigenen Beleg benennen.
+- argument/pruefen: kaputtes Argument raten → prüfen, Fragen → eigenes Argument schreiben.
+- ordnen/gewicht: „Was wiegt mehr?“ → drei Fragen, vergleichen, Waage → Urteil begründen.
+- ordnen/steigern: zwei Reihenfolgen vergleichen → ordnen, Überleitungen → kurzer Text aus drei Argumenten.
+- leserbrief/aufbau: Zuschrift ohne Bezug → Teile, Zuordnen → Bauplan im Kopf.
+- leserbrief/pruefen: fremder Brief → Mängel finden → Satz verbessern.
+- leserbrief/eigener-brief: Artikel lesen → Position, stecken, ordnen → eigener Leserbrief.
+- diskussion/vorbereiten: „Was sagt die Gegenseite?“ → Waage, Fragen → Stichwortzettel.
+- diskussion/entkraeften: schwache Antwort raten → entkraeften → eigene Entkräftung.
+- diskussion/beitrag: Szene lesen → finden, drei Schritte → eigener Beitrag.
+
 Neues Kapitel: Ordner mit chapter.yaml, in app.yaml eintragen; neue Streitfragen nur in `streitfragen.yaml`.
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
