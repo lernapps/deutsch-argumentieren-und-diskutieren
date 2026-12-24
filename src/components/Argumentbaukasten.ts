@@ -366,7 +366,8 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     if (task.typen?.includes("stoerer") === true && !task.typen.includes("beispiel")) {
       return fuellen(t.falschSortierenDruck, { text: b.text });
     }
-    const meldung = fuellen(t.falschSortieren, { text: b.text });
+    const anzahl = task.karten.filter((x) => answer[x.id] !== sortenVon(task.typen, x.typ)).length;
+    const meldung = fuellen(t.falschSortieren, { text: b.text, anzahl: String(anzahl) });
     return b.typ === "stoerer" ? `${meldung} ${fuellen(t.falschStoerer, { art: artText(t, b.art) })}` : meldung;
   }
   const fehler = steckFehler(task, answer);

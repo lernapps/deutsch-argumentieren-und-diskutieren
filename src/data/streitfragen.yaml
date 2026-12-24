@@ -1,5 +1,5 @@
 # Streitfragen und Bausteine für den Argumentationsbaukasten (K-10). Für diese App geschrieben (CC BY 4.0).
-# Alle Personen, Zahlen und Fachleute sind erfunden. pro und contra sind die beiden Thesen.
+# Alle Personen, Zahlen und Fachleute sind erfunden. Ein Beleg sagt immer, woher man es weiß. pro und contra sind die beiden Thesen.
 # gewicht (1 bis 3) folgt den Fragen: Wie viele betrifft es? Wie schwer wiegt die Folge? Ist es belegt?
 - id: wasser
   frage: "Soll unsere Schule einen Trinkwasserspender bekommen?"
@@ -68,7 +68,7 @@
         typ: beispiel,
         seite: contra,
         argumentId: wasser-contra2,
-        text: "In Lenas alter Schule stand sie einmal die ganze Pause an und kam nicht zum Essen.",
+        text: "In ihrer alten Schule stand Lena einmal zwölf Minuten an und kam nicht zum Essen.",
       }
     - {
         id: wasser-z-pro,
@@ -137,7 +137,7 @@
         typ: beleg,
         seite: contra,
         argumentId: buecherei-contra1,
-        text: "Die Schulleiterin sagt: Für den Nachmittag gibt es im Moment keine freie Lehrkraft.",
+        text: "Die Schulleiterin sagt: Für den Nachmittag haben wir niemanden, der die Aufsicht übernehmen kann.",
       }
     - {
         id: buecherei-contra2-b,
@@ -198,7 +198,7 @@
         seite: pro,
         argumentId: handy-pro2,
         gewicht: 2,
-        text: "Niemand kann heimlich gefilmt werden.",
+        text: "Heimliches Filmen wird viel schwerer.",
         warum: "Ein heimliches Video kann jemanden sehr verletzen, gezeigt wird ein Fall.",
       }
     - {
@@ -206,7 +206,7 @@
         typ: beispiel,
         seite: pro,
         argumentId: handy-pro2,
-        text: "Letzte Woche hielt jemand sein Handy auf Noah, während er sein Brot fallen ließ.",
+        text: "Letzte Woche hat jemand Noah in der Pause heimlich beim Essen gefilmt.",
       }
     - {
         id: handy-contra1-b,
@@ -222,7 +222,7 @@
         typ: beispiel,
         seite: contra,
         argumentId: handy-contra1,
-        text: "Als am Dienstag die sechste Stunde ausfiel, erreichte Ida so ihren Vater.",
+        text: "Als am Dienstag zwei Stunden ausfielen, sagte Ida am Handy ihrem Vater Bescheid.",
       }
     - {
         id: handy-contra2-b,
@@ -283,7 +283,7 @@
         seite: pro,
         argumentId: radweg-pro2,
         gewicht: 2,
-        text: "Mit einem Radweg fahren mehr Kinder selbst zur Schule.",
+        text: "Mit einem Radweg kommen mehr Kinder mit dem Rad zur Schule.",
         warum: "Es ist nützlich, gezeigt wird aber nur ein Kind.",
       }
     - {
@@ -291,7 +291,7 @@
         typ: beispiel,
         seite: pro,
         argumentId: radweg-pro2,
-        text: "Seit es in der Gartenstraße einen Radweg gibt, fährt Mila jeden Morgen allein.",
+        text: "Seit es in der Gartenstraße einen Radweg gibt, kommt auch Mila mit dem Rad statt im Auto.",
       }
     - {
         id: radweg-contra1-b,
@@ -352,7 +352,7 @@
         seite: pro,
         argumentId: start-pro1,
         gewicht: 3,
-        text: "Ausgeschlafene Kinder passen in der ersten Stunde besser auf.",
+        text: "Wer später beginnt, ist ausgeschlafen und macht in der ersten Stunde besser mit.",
         warum: "Es geht um das Lernen der ganzen Klasse, und Notizen über Wochen belegen es.",
       }
     - {
@@ -360,7 +360,7 @@
         typ: beleg,
         seite: pro,
         argumentId: start-pro1,
-        text: "Lehrer Demir hat vier Wochen notiert: In der zweiten Stunde melden sich viel mehr Kinder als in der ersten.",
+        text: "Lehrer Demir hat notiert: In den vier Wochen mit späterem Beginn meldeten sich morgens viel mehr Kinder als sonst.",
       }
     - {
         id: start-pro2-b,
@@ -392,7 +392,7 @@
         typ: beispiel,
         seite: contra,
         argumentId: start-contra1,
-        text: "Wenn Sara erst um halb fünf zu Hause ist, verpasst sie ihr Training.",
+        text: "Am Montag war Sara erst um halb fünf zu Hause und verpasste ihr Training.",
       }
     - {
         id: start-contra2-b,
@@ -400,7 +400,7 @@
         seite: contra,
         argumentId: start-contra2,
         gewicht: 3,
-        text: "Viele Eltern müssen früh zur Arbeit und können kleine Kinder nicht allein lassen.",
+        text: "Viele Eltern gehen früh zur Arbeit und könnten ihre Kinder dann nicht mehr losschicken.",
         warum: "Es betrifft viele Familien, und eine Zahl belegt es.",
       }
     - {
@@ -578,7 +578,7 @@
         typ: beispiel,
         seite: contra,
         argumentId: pinguine-contra2,
-        text: "Gestern legte Pingu fünf Muscheln an die Kasse und wartete auf sein Wechselgeld.",
+        text: "Gestern zahlte Pingu mit fünf Muscheln, und der Eishändler wollte dem Zoo dafür nichts verkaufen.",
       }
     - {
         id: pinguine-z-pro,

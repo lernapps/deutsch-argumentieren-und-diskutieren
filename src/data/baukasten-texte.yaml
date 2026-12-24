@@ -32,11 +32,11 @@
   falschTyp: "Feld {slot}: Frag dich „{frage}“. Der Satz „{text}“ beantwortet das nicht. Er ist ein anderer Baustein."
   falschStoerer: "Das ist kein Grund und kein Beispiel: {art}"
   falschSeite: "Feld {slot}: „{text}“ spricht für die andere Seite. Frag: Passt der Satz zu dem, was du meinst?"
-  falschPaar: "Feld {slot}: „{text}“ erzählt von etwas anderem als deine Begründung. Frag: Sieht man daran, dass genau diese Begründung stimmt?"
+  falschPaar: "Feld {slot}: „{text}“ zeigt etwas anderes als deine Begründung. Frag: Sieht man daran, dass genau diese Begründung stimmt?"
   falschWaage: "Lies noch einmal: „{text}“ Frag: Macht dieser Grund Lust, dafür zu stimmen, oder dagegen?"
   falschPruefen: "Prüf der Reihe nach: Ist die These eine Meinung? Passt die Begründung zu ihr und antwortet auf „Warum?“ Erst danach: Zeigt das Beispiel genau diese Begründung?"
   falschSortierenDruck: "Schau dir „{text}“ noch einmal an. Frag: Nennt der Satz einen Grund, oder macht er nur Druck?"
-  falschSortieren: "Schau dir „{text}“ noch einmal an. These: Was meine ich? Begründung: Warum? Beispiel: ein erzählter Fall. Beleg: eine Tatsache, eine Zahl oder eine Fachperson."
+  falschSortieren: "So viele Sätze passen noch nicht: {anzahl}. Schau zuerst auf „{text}“. These: Was meine ich? Begründung: Warum, ganz allgemein? Beispiel: ein erzählter Fall. Beleg: Er sagt, woher man es weiß."
   drohung: Der Satz droht. Er sagt nicht, warum.
   schmeichelei: Der Satz schmeichelt. Er sagt nicht, warum.
   versprechen: Der Satz verspricht eine Belohnung. Er sagt nicht, warum.

@@ -28,8 +28,8 @@ Höchstens 350 Wörter Lesetext je Seite.
 
 ## Terminology
 
-„du“. These („Was meine ich?“), Begründung („Warum?“), Beispiel (erzählt einen Fall) oder Beleg (Tatsache, Zahl,
-Fachperson), Argument, Zirkel (die Begründung wiederholt nur die These), Waage, Argumentationsbaukasten,
+„du“. These („Was meine ich?“), Begründung („Warum?“), Beispiel (erzählt einen Fall) oder Beleg (sagt, woher man es
+weiß: Zählung, Befragung, Schriftstück, Fachperson; Begründungen nennen nie eine Quelle), Argument, Zirkel (die Begründung wiederholt nur die These), Waage, Argumentationsbaukasten,
 Gegenargument, Entkräftung. Überredung wird nur wiederholt (E08).
 
 ## Exercise patterns
