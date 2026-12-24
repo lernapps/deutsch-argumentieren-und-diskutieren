@@ -1,0 +1,185 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Beispiel oder Beleg
+description: Ein Argument aus These, Begründung und Beispiel oder Beleg bauen, und Beispiel und Beleg unterscheiden.
+competencies: [argument-aufbauen]
+scope: |
+  Ein Argument hat drei Teile: Die These sagt, was ich meine. Die Begründung beantwortet „Warum?“. Danach zeigt ein
+  Beispiel oder ein Beleg, dass die Begründung stimmt. Ein Beispiel erzählt einen einzelnen Fall, oft mit Name, Zeit
+  oder Ort. Ein Beleg sagt, woher man es weiß (Zählung, Befragung, Schriftstück, Fachperson), und gilt für mehr als einen Fall,
+  deshalb stützt er stärker. Die Begründung erzählt keinen Fall und nennt keine Quelle. Eine Zahl allein macht noch keinen Beleg: Erzählt ein Satz, was einem Menschen einmal passiert
+  ist, ist er ein Beispiel. Beides muss genau zu der Begründung passen, neben der es steht. Man kann ein Argument auch
+  für die Gegenseite bauen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was überzeugt mehr?
+    blocks:
+      - type: single-choice
+        id: be-raten
+        text: "Die Schülervertretung hat 400 Kinder befragt. Lara will, dass die Bücherei länger öffnet, „weil es bei vielen zu Hause zu laut zum Lernen ist“. Welcher Satz zeigt am besten, dass das für viele stimmt?"
+        options:
+          - text: "„Gestern war es bei uns so laut, dass ich auf der Treppe gelernt habe.“"
+            correct: false
+            info: Das ist ein einzelner Fall. Er zeigt, dass es Lara so ging, aber nicht, dass es vielen so geht.
+          - text: "„Ich finde wirklich, dass das ein ganz großes Problem für uns ist.“"
+            correct: false
+            info: Das sagt nur, wie wichtig Lara das findet. Es zeigt nichts.
+          - text: "„In der Befragung sagten 120 Kinder, dass es zu Hause oft laut ist.“"
+            correct: true
+            info: Die Befragung gilt für viele Kinder auf einmal. Und man kann nachfragen, ob die Zahl stimmt.
+        explanation: Ein einzelner Fall zeigt, dass so etwas vorkommt. Eine Befragung zeigt, wie viele es betrifft.
+  - type: section
+    id: regel
+    title: Beispiel und Beleg
+    blocks:
+      - type: definition
+        term: These
+        explanation: "Deine Meinung in einem Satz. Sie antwortet auf: Was meine ich?"
+      - type: definition
+        term: Begründung
+        explanation: "Der Grund für die These. Sie antwortet auf: Warum?"
+      - type: text
+        text: |
+          Ein Argument hat drei Teile: die **These** (deine Meinung: Was meine ich?), die **Begründung** (Warum?) und
+          ein **Beispiel** oder einen **Beleg**, an dem man sieht, dass die Begründung stimmt. Die Begründung gilt
+          allgemein: Sie erzählt keinen Fall und nennt keine Quelle.
+      - type: table
+        caption: "Zwei Wege, die Begründung „In der Pause reichen die Sitzplätze nicht“ zu stützen"
+        header: [Art, So klingt sie]
+        rowHeaders: true
+        rows:
+          - [
+              "**Beispiel**: erzählt einen einzelnen Fall",
+              "Gestern fand Mia keinen Platz und setzte sich auf den Boden.",
+            ]
+          - [
+              "**Beleg**: sagt, woher man es weiß",
+              "Der Hausmeister hat nachgezählt: Auf dem Hof gibt es 40 Sitzplätze für 600 Kinder.",
+            ]
+      - type: definition
+        term: Beleg
+        explanation: "Eine Angabe, die sagt, woher man etwas weiß: eine Zählung oder Befragung, ein Schriftstück oder eine Fachperson, also jemand, der sich damit auskennt."
+      - type: text
+        text: |
+          Ein Beleg stützt meist **stärker** als ein Beispiel, weil er für mehr als einen Fall gilt und man ihn
+          nachprüfen kann. Passt er aber nicht zur Begründung, nützt er nichts.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Eine Zahl macht aus einem Fall noch keinen Beleg. „Ich habe zehn Minuten angestanden“ erzählt, was **einer
+              Person einmal** passiert ist. Das ist ein Beispiel.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: be-sortieren
+        component: Argumentbaukasten
+        props:
+          modus: sortieren
+          typen: these,begruendung,beispiel,beleg
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            [
+              {
+                "seed": 1,
+                "answer":
+                  {
+                    "these-contra": "these",
+                    "start-contra1-e": "beispiel",
+                    "start-pro1-e": "beleg",
+                    "start-pro2-e": "beispiel",
+                    "start-pro1-b": "begruendung",
+                    "these-pro": "these",
+                    "start-contra2-e": "beleg",
+                    "start-contra1-b": "begruendung",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                "seed": 1,
+                "answer":
+                  {
+                    "these-contra": "begruendung",
+                    "start-contra1-e": "beispiel",
+                    "start-pro1-e": "beleg",
+                    "start-pro2-e": "beispiel",
+                    "start-pro1-b": "begruendung",
+                    "these-pro": "these",
+                    "start-contra2-e": "beleg",
+                    "start-contra1-b": "begruendung",
+                  },
+              },
+            ]
+      - type: single-choice
+        id: be-zahl
+        text: "Tom schreibt: „Handys lenken ab. Beleg: Ich habe gestern beim Lernen dreimal draufgeschaut.“ Was stimmt nicht?"
+        options:
+          - text: "Drei ist zu wenig. Erst mit einer größeren Zahl wäre es ein Beleg."
+            correct: false
+            info: "Auf die Größe der Zahl kommt es nicht an. Auch „zwanzigmal“ wäre nur Toms eigener Abend."
+          - text: "Der Satz erzählt nur einen Fall. Er ist ein Beispiel."
+            correct: true
+            info: "Er erzählt, was einer Person an einem Abend passiert ist. Für einen Beleg fehlt, woher man es über viele weiß."
+          - text: "Der Satz wiederholt nur mit anderen Worten die Meinung."
+            correct: false
+            info: "Er sagt etwas Neues, nämlich was Tom erlebt hat. Frag, für wie viele Menschen das gilt."
+        explanation: Ein Beleg reicht über das hinaus, was eine Person einmal erlebt hat.
+      - type: single-choice
+        id: be-passt
+        text: "Begründung: „Ein Wasserspender muss oft gereinigt werden, und das kostet Arbeit.“ Welcher Satz ist dafür ein Beleg?"
+        options:
+          - text: "Im Putzplan der Nachbarschule stehen dafür 15 Minuten am Tag."
+            correct: true
+            info: "Ein Schriftstück, das für jeden Tag gilt, und es geht genau um die Arbeit."
+          - text: "Die Schulärztin sagt, dass schon wenig Durst Kinder müde macht."
+            correct: false
+            info: "Das ist ein Beleg, aber für eine andere Begründung: dass Trinken beim Lernen hilft."
+          - text: "Gestern hat Herr Kaya zehn Minuten lang am Spender gewischt."
+            correct: false
+            info: "Er passt zum Thema, erzählt aber einen einzelnen Tag. Das ist ein Beispiel."
+        explanation: Ein Beleg muss beides leisten. Er sagt, woher man es weiß, und er passt genau zur Begründung.
+      - type: vue-component
+        id: be-stecken
+        component: Argumentbaukasten
+        props:
+          modus: stecken
+          seiteVorgeben: true
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            [
+              {
+                "seed": 1,
+                "answer": { "these": "these-pro", "begruendung": "start-pro1-b", "beispiel": "start-pro1-e" },
+              },
+            ]
+          rejected:
+            [
+              {
+                "seed": 1,
+                "answer": { "these": "these-pro", "begruendung": "start-pro1-e", "beispiel": "start-pro1-b" },
+              },
+            ]
+      - type: open-task
+        id: be-eigener-beleg
+        task: "Jemand begründet: „Wir brauchen mehr Fahrradständer, weil viele Räder keinen Platz haben.“ Schreib ein Beispiel und dazu einen Beleg. Erfinde die Zahlen und Personen, aber sag, woher der Beleg stammen würde."
+        points:
+          - text: Mein Beispiel erzählt einen einzelnen Fall.
+            source: /argument/beleg/#regel
+          - text: Mein Beleg gilt für mehr als einen Fall.
+            source: /argument/beleg/#regel
+          - text: Beide handeln davon, dass der Platz fehlt.
+            source: /argument/beleg/#uebung
+          - text: Ich nenne, woher die Zahl oder die Aussage stammt.
+            source: /argument/beleg/#regel
+        solution: |
+          Beispiel: „Am Freitag lehnte Selins Rad an der Mauer, weil alle Ständer voll waren.“
+          Beleg: „Die Fahrrad-AG hat eine Woche lang jeden Morgen gezählt: 64 Räder stehen dort, aber es gibt nur 40 Ständer.“

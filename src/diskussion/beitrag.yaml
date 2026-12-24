@@ -1,0 +1,118 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Dein Diskussionsbeitrag
+description: "In drei Schritten antworten: aufgreifen, entkräften, eigenes Argument."
+competencies: [diskussion-fuehren]
+scope: |
+  Ein Diskussionsbeitrag geht auf das Gesagte ein: Man greift das Gegenargument auf, antwortet darauf und bringt ein
+  eigenes Argument. Man wiederholt nicht nur, redet nicht am Thema vorbei und greift niemanden an.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was bringt weiter?
+    blocks:
+      - type: single-choice
+        id: bt-raten
+        text: "Nach „Ein Trinkbrunnen kostet viel.“ sagt Noor: „Ein Trinkbrunnen wäre aber schön.“ Was fehlt?"
+        options:
+          - text: "Noor geht nicht auf die Kosten ein."
+            correct: true
+            info: "Das Gegenargument bleibt stehen, als hätte es niemand gesagt."
+          - text: "Noor sagt nicht, ob Noor für den Brunnen ist."
+            correct: false
+            info: "Dass Noor dafür ist, hört man an „wäre schön“."
+          - text: "Noor spricht die andere Person nicht mit Namen an."
+            correct: false
+            info: "Ein Name wäre nett, die Kosten bleiben trotzdem offen."
+        explanation: Erst aufgreifen, dann antworten.
+  - type: section
+    id: regel
+    title: Drei Schritte
+    blocks:
+      - type: table
+        caption: Ein Beitrag in drei Schritten
+        header: [Schritt, Beispiel]
+        rowHeaders: true
+        rows:
+          - ["Aufgreifen", "„Du sagst, der Brunnen kostet viel.“"]
+          - ["Antworten", "„Der Förderverein hat angeboten, ihn zu bezahlen.“"]
+          - ["Eigenes Argument", "„Außerdem braucht man dann weniger Plastikflaschen.“"]
+      - type: table
+        caption: So bringt ein Beitrag nicht weiter
+        header: [Fehler, Beispiel]
+        rowHeaders: true
+        rows:
+          - ["Nur wiederholen", "„Trotzdem ist der Brunnen gut.“"]
+          - ["Über etwas anderes reden", "„Die Bänke sind auch alt.“"]
+          - ["Die Person angreifen", "„Du bist ja immer dagegen.“"]
+      - type: text
+        text: "**Anknüpfen** heißt: Du nimmst einen Gedanken auf, den jemand gesagt hat, und führst ihn weiter."
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: "Mit „Aber du …“ die Person angreifen. Ein Beitrag richtet sich gegen das Argument, nicht gegen den Menschen."
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: ordering
+        id: bt-reihenfolge
+        text: "Zur Schach-AG sagt jemand: „Nachmittags hat niemand Zeit.“ Ordne deinen Beitrag: aufgreifen, antworten, eigenes Argument."
+        items:
+          - "Du meinst: keine Zeit."
+          - "Die AG kann mittags sein."
+          - "Dort lernen auch Jüngere viel."
+        explanation: Erst zeigen, dass du zugehört hast, dann antworten, dann dein Grund.
+      - type: vue-component
+        id: bt-stoert
+        component: Gespraechsszene
+        props:
+          modus: finden
+          szenen: { data: szenen-stoert }
+          regeln: { data: arten-stoert }
+          texte: { data: texte-stoert }
+        examples:
+          accepted: [{ "seed": 1, "answer": { "zeile": 2, "regel": "persoenlich" } }]
+          rejected: [{ "seed": 1, "answer": { "zeile": 1, "regel": "persoenlich" } }]
+      - type: vue-component
+        id: bt-weiter
+        component: Gespraechsszene
+        props:
+          modus: weiter
+          szenen: { data: szenen-beitrag }
+          texte: { data: texte-stoert }
+        examples:
+          accepted: [{ "seed": 1, "answer": { "satz": 0, "grund": 0 } }]
+          rejected: [{ "seed": 1, "answer": { "satz": 1, "grund": 0 } }]
+      - type: single-choice
+        id: bt-anknuepfen
+        text: "Ada sagt: „Am Brunnen könnten alle ihre Flaschen füllen.“ Wer knüpft an?"
+        options:
+          - text: "Ben: „Ein Brunnen ist auf jeden Fall eine sehr gute Idee.“"
+            correct: false
+            info: "Ben lobt nur. Adas Gedanke wird nicht weitergeführt."
+          - text: "Cem: „Wenn alle füllen, sollte er nah beim Schulhof stehen.“"
+            correct: true
+            info: "Cem nimmt das Füllen auf und führt es weiter zum Standort."
+          - text: "Dana: „Die Fenster im Flur müsste man auch mal putzen.“"
+            correct: false
+            info: "Dana wechselt das Thema."
+        explanation: "Anknüpfen führt den Gedanken der anderen Person weiter."
+      - type: open-task
+        id: bt-beitrag
+        task: |
+          Die Klasse diskutiert: „Soll es statt Noten nur noch Rückmeldungen in Worten geben?“ Jemand sagt: „Dann weiß
+          niemand, wie gut man wirklich ist.“ Du bist für die Rückmeldungen. Sag deinen Beitrag laut oder schreib ihn
+          auf, in drei Schritten.
+        points:
+          - text: Ich greife den Satz mit eigenen Worten auf.
+            source: /diskussion/beitrag/#regel
+          - text: Ich antworte genau darauf, auf einem der drei Wege.
+            source: /diskussion/entkraeften/#regel
+          - text: Ich bringe ein neues Argument mit Begründung und Beispiel.
+            source: /argument/beleg/#regel
+          - text: Ich greife niemanden an.
+            source: /diskussion/beitrag/#regel
+        solution: |
+          „Du meinst, ohne Note weiß man seinen Stand nicht. In einer Rückmeldung steht aber genau, was schon klappt
+          und was noch fehlt. Außerdem kann man damit weiterüben, zum Beispiel: Steht dort ‚Deine Gründe fehlen‘, übe ich beim nächsten Text das Begründen.“

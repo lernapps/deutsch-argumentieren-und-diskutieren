@@ -1,0 +1,7 @@
+# Warum ein Beitrag nicht weiterbringt.
+- id: wiederholt
+  name: Sie wiederholt nur.
+- id: anderes
+  name: Sie redet über etwas anderes.
+- id: persoenlich
+  name: Sie greift jemanden persönlich an.

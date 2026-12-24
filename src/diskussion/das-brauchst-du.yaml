@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Gesprächsregeln, Zuhören und eine Meinung mündlich begründen."
+recap: [deutsch/gespraechsregeln, deutsch/aktiv-zuhoeren, deutsch/meinung-begruenden-muendlich]
+scope: |
+  Kurze Wiederholung: ausreden lassen, beim Thema bleiben, niemanden auslachen. Aktiv zuhören heißt, mit eigenen
+  Worten nachzufragen. Eine Meinung begründet man mit „weil“ und einem Beispiel.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? **Gesprächsregeln:** Ich lasse andere ausreden, bleibe beim Thema und greife niemanden an.
+      **Aktives Zuhören:** Ich sage mit eigenen Worten, was ich verstanden habe. **Meinung begründen:** Ich sage, was ich
+      denke, und warum.
+  - type: table
+    caption: Drei Dinge, die du hier brauchst
+    header: [Das kannst du, So klingt es]
+    rows:
+      - ["Ausreden lassen", "„Erzähl zu Ende, dann antworte ich.“"]
+      - ["Aktiv zuhören", "„Du meinst also, dass die Schlange zu lang wird?“"]
+      - ["Meinung begründen", "„Ich finde das gut, weil man dann mehr trinkt.“"]

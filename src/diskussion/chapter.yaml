@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Diskussion
+summary: Du sammelst beide Seiten, entkräftest Gegenargumente und bringst deinen Beitrag ein.
+pages: [das-brauchst-du, vorbereiten, entkraeften, beitrag]
+scope: |
+  In einer Diskussion auf Gegenargumente eingehen.
+selfAssessment:
+  pages:
+    - exercises:
+        - /diskussion/vorbereiten/#vb-waage
+        - /diskussion/vorbereiten/#vb-nutzlos
+    - exercises:
+        - /diskussion/entkraeften/#ek-art
+        - /diskussion/entkraeften/#ek-stecken
+    - exercises:
+        - /diskussion/beitrag/#bt-stoert
+        - /diskussion/beitrag/#bt-weiter

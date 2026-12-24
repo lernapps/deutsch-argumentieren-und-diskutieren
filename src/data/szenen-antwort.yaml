@@ -1,0 +1,64 @@
+# Modus finden: die Entkräftung und ihre Art.
+# Für diese App geschrieben (CC BY 4.0); Personen und Zahlen sind erfunden.
+- id: spender
+  frage: "Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie."
+  zeile: 3
+  regel: ausweg
+  hinweis: "Such zuerst das Gegenargument. Welche Sprechblase sagt etwas genau dazu?"
+  zeilen:
+    - { wer: Ada, text: "Ein Wasserspender ist eine gute Idee." }
+    - { wer: Ben, text: "Aber davor gäbe es in jeder Pause eine lange Schlange." }
+    - { wer: Cem, text: "Dann stellen wir zwei auf, an jedem Ende des Flurs einen." }
+    - { wer: Dana, text: "Außerdem schmeckt Wasser aus dem Spender vielen besser." }
+- id: bus
+  frage: "Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie."
+  zeile: 2
+  regel: stimmtnicht
+  auch: ausweg
+  hinweis: "Such zuerst das Gegenargument. Welche Sprechblase sagt etwas genau dazu?"
+  zeilen:
+    - { wer: Eli, text: "Später anfangen geht nicht, weil dann kein Bus mehr fährt." }
+    - { wer: Fin, text: "Laut Fahrplan fährt noch ein Bus um Viertel nach acht." }
+    - { wer: Gül, text: "Ich bin morgens immer furchtbar müde." }
+    - { wer: Eli, text: "Ich bleibe dabei, ich bin dagegen." }
+- id: parkplatz
+  frage: "Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie."
+  zeile: 4
+  regel: wenigerwichtig
+  hinweis: "Such zuerst das Gegenargument. Welche Sprechblase sagt etwas genau dazu?"
+  zeilen:
+    - { wer: Hana, text: "Der Radweg nimmt dem Bäcker einen Parkplatz weg." }
+    - { wer: Ivo, text: "Das finden seine Kunden sicher ärgerlich." }
+    - { wer: Jule, text: "Beim Bäcker gibt es übrigens die besten Brötchen." }
+    - { wer: Kim, text: "Der sichere Schulweg von 300 Kindern ist doch mehr wert als ein Parkplatz." }
+- id: zaehlung
+  frage: "Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie."
+  zeile: 3
+  regel: stimmtnicht
+  hinweis: "Such zuerst das Gegenargument. Welche Sprechblase sagt etwas genau dazu?"
+  zeilen:
+    - { wer: Lio, text: "Die Bücherei mittags zu öffnen bringt nichts, weil niemand kommt." }
+    - { wer: Mo, text: "Ich bin mittags lieber draußen auf dem Hof." }
+    - { wer: Nia, text: "In der Probewoche wurden jeden Mittag etwa 25 Kinder gezählt." }
+    - { wer: Ole, text: "Neue Bücher sind außerdem ziemlich teuer." }
+- id: ferien
+  frage: "Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie."
+  zeile: 2
+  regel: ausweg
+  auch: stimmtnicht
+  hinweis: "Such zuerst das Gegenargument. Welche Sprechblase sagt etwas genau dazu?"
+  zeilen:
+    - { wer: Pia, text: "Der Schulgarten vertrocknet in den Sommerferien." }
+    - { wer: Rui, text: "Die Ferienbetreuung ist jeden Tag im Haus und kann gießen." }
+    - { wer: Sam, text: "Ein Garten wäre auch gut für die Bienen." }
+    - { wer: Pia, text: "Also wird aus dem Garten sowieso nichts." }
+- id: wetter
+  frage: "Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie."
+  zeile: 3
+  regel: wenigerwichtig
+  hinweis: "Such zuerst das Gegenargument. Welche Sprechblase sagt etwas genau dazu?"
+  zeilen:
+    - { wer: Tara, text: "Ohne Handy kann man in der Pause nicht das Wetter nachsehen." }
+    - { wer: Uwe, text: "Das nervt wirklich." }
+    - { wer: Vera, text: "Das ist ein kleiner Nachteil. Dass wieder alle miteinander reden, zählt viel mehr." }
+    - { wer: Tara, text: "Ich finde Handys in der Pause eben praktisch." }

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: die schriftliche Stellungnahme."
+recap: deutsch/schriftlich-stellung-nehmen
+scope: |
+  Kurze Wiederholung: In einer schriftlichen Stellungnahme nennt man die Frage, sagt seine Meinung, stützt sie mit
+  Argumenten aus Begründung und Beispiel und endet mit einer Zusammenfassung oder einem Wunsch.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? **Schriftliche Stellungnahme:** Ich kann schriftlich zu einer Frage Stellung nehmen und
+      meine Meinung begründen.
+  - type: table
+    caption: So ist eine Stellungnahme aufgebaut
+    header: [Teil, Beispiel]
+    rowHeaders: true
+    rows:
+      - ["Einleitung mit der Frage", "Soll unsere Klasse eine Pflanze bekommen?"]
+      - ["Meinung (These)", "Ich finde: Ja."]
+      - [
+          "Argumente: Begründung (Warum?) und Beispiel",
+          "Denn wir lernen, Verantwortung zu übernehmen. In unserer Klasse gießt jede Woche ein anderes Kind den Farn.",
+        ]
+      - ["Schluss: Zusammenfassung oder Wunsch", "Deshalb wünsche ich mir eine Pflanze."]

@@ -1,0 +1,143 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wie schwer wiegt ein Argument?
+description: Mit drei Fragen prüfen, wie schwer ein Argument wiegt.
+competencies: [argumente-ordnen]
+scope: |
+  Drei Fragen zeigen, wie schwer ein Argument wiegt: Wie viele betrifft es? Wie schwer wiegt die Folge (Gesundheit und
+  Lernen wiegen schwerer als etwas Schönes oder Lustiges)? Ist es belegt? Wie stark ein Argument ist, bleibt eine
+  Abwägung. Nur ein vollständiges Argument mit Begründung bekommt ein Gewicht; Beispiel oder Beleg stützen es.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was wiegt mehr?
+    blocks:
+      - type: single-choice
+        id: og-raten
+        text: "Die Klasse streitet über einen Zebrastreifen. Welches Argument dafür sollte die Bürgermeisterin am meisten beeindrucken?"
+        options:
+          - text: "Mit einem Zebrastreifen hätte unsere Straße so ein Zeichen wie die Nachbarstraße."
+            correct: false
+            info: "Ein Zeichen wie nebenan ändert nichts daran, ob jemandem etwas passiert."
+          - text: "Ohne Zebrastreifen müssen alle Kinder zwischen parkenden Autos über die Straße."
+            correct: true
+            info: "Viele sind betroffen, und es geht um die Sicherheit."
+          - text: "Ein Zebrastreifen würde einigen Anwohnern den Weg zum Bäcker verkürzen."
+            correct: false
+            info: "Das hilft nur wenigen. Frag: Wie viele betrifft es?"
+        explanation: Argumente wiegen verschieden schwer. Dafür gibt es drei Fragen.
+  - type: section
+    id: regel
+    title: Drei Fragen
+    blocks:
+      - type: text
+        text: |
+          Stell an jedes Argument dieselben drei Fragen. Je öfter die Antwort „viele“, „schwer“ oder „ja“ ist, desto
+          mehr wiegt es. Das bleibt eine Abwägung: Manchmal sehen zwei Menschen das Gewicht verschieden.
+      - type: table
+        caption: Drei Fragen an ein Argument
+        header: [Frage, wiegt leicht, wiegt schwer]
+        rowHeaders: true
+        rows:
+          - ["Wie viele betrifft es?", "eine Person", "die ganze Schule"]
+          - ["Wie schwer wiegt die Folge?", "etwas Schönes fehlt", "Gesundheit oder Lernen leiden"]
+          - ["Ist es belegt?", "nur gesagt", "gezählt, befragt, von einer Fachperson"]
+      - type: text
+        text: |
+          Steht im Satz schon, woher man es weiß („Die Polizei hat gemessen: …“), dann sind Begründung und Beleg in
+          einem Satz verbunden.
+      - type: example
+        title: Zwei Argumente für Trinkwasser
+        blocks:
+          - type: text
+            text: |
+              „Ich mag Wasser.“ und „Die Schulärztin sagt: Wer zu wenig trinkt, bekommt Kopfweh.“ Das zweite wiegt
+              schwerer: Es geht um die Gesundheit, und eine Fachperson stützt es.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Nicht das Lustigste oder das, was **dir** am wichtigsten ist, wiegt am schwersten. Denk an die, die
+              entscheiden: Warum sollte sie das überzeugen?
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: og-leicht
+        component: Argumentbaukasten
+        props:
+          modus: vergleichen
+          stufe: leicht
+          paare: { data: vergleiche }
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted: [{ "seed": 1, "answer": { "staerker": "a", "frage": "betrifft" } }]
+          rejected: [{ "seed": 1, "answer": { "staerker": "b", "frage": "betrifft" } }]
+      - type: single-choice
+        id: og-beleg
+        text: "Beide Argumente sagen: Im Lesezimmer ist es zu dunkel. Warum wiegt das zweite schwerer? 1: „Ich finde es dort dunkel.“ 2: „Die Messung der Physik-AG zeigt: Dort ist es dunkler als vorgeschrieben.“"
+        options:
+          - text: "Weil es eine Messung nennt, die man nachprüfen kann."
+            correct: true
+            info: "Die Antwort auf „Ist es belegt?“ ist beim zweiten ja."
+          - text: "Weil es genauer sagt, wie dunkel man den Raum empfindet."
+            correct: false
+            info: "Ein Empfinden belegt nichts. Frag die drei Fragen."
+          - text: "Weil es von einer ganzen Klasse kommt und nicht nur von dir."
+            correct: false
+            info: "Die AG hat gemessen; entscheidend ist die Messung selbst, nicht, wie viele Kinder dabei standen."
+        explanation: Ein Beleg zählt, weil er nachprüfbar ist, nicht wegen der Länge oder der Zahl der Sprechenden.
+      - type: vue-component
+        id: og-stark
+        component: Argumentbaukasten
+        props:
+          modus: vergleichen
+          stufe: stark
+          paare: { data: vergleiche }
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted: [{ "seed": 1, "answer": { "staerker": "a", "frage": "folge" } }]
+          rejected: [{ "seed": 1, "answer": { "staerker": "b", "frage": "folge" } }]
+      - type: matching
+        id: og-drei
+        text: "Frage: Soll die Bücherei länger öffnen? Ordne jedem Argument sein Gewicht zu."
+        pairs:
+          - left: "Die Bücherei hat gezählt: Buskinder stehen nachmittags vor der Tür und warten im Kalten."
+            right: "mittel"
+          - left: "Eine Befragung zeigt: Fast alle finden die neuen Sitzsäcke dort besonders gemütlich."
+            right: "leicht"
+          - left: "Eine Umfrage zeigt: Viele haben daheim keinen ruhigen Platz und schaffen ihre Aufgaben nicht."
+            right: "schwer"
+        explanation: |
+          Alle drei sind belegt. „Fast alle“ allein macht noch kein Gewicht: Sitzsäcke sind angenehm, mehr nicht. Schwer
+          wiegt, was viele trifft und beim Lernen schadet.
+      - type: matching
+        id: og-schwach
+        text: "Thema: Trinkbrunnen. Jedes dieser Argumente wiegt aus einem anderen Grund wenig. Ordne zu."
+        pairs:
+          - left: "Die Zählung zeigt: Tim aus der Schach-AG mag sein Wasser nur aus einem Brunnen."
+            right: "Betrifft wenige"
+          - left: "Der Flur sieht mit Brunnen anders aus, daran muss man sich beim Vorbeigehen gewöhnen."
+            right: "Kleine Folge"
+          - left: "Mit Brunnen schreibt jeder in jedem Fach bessere Noten, das weiß man einfach."
+            right: "Nicht belegt"
+        explanation: "Die drei Fragen heißen: Wie viele betrifft es? Wie schwer wiegt die Folge? Ist es belegt?"
+      - type: open-task
+        id: og-urteil
+        task: |
+          Thema: Fahrradständer. Argument 1: „Viele Räder liegen übereinander und werden beschädigt.“ Argument 2: „Der
+          Hausmeister hat gezählt: In diesem Monat sind zwei Kinder über Räder am Eingang gestolpert.“ Welches wiegt
+          schwerer? Begründe mit den drei Fragen und sag, was dir für ein sicheres Urteil fehlt.
+        points:
+          - text: Ich habe alle drei Fragen an beide Argumente gestellt.
+            source: /ordnen/gewicht/#regel
+          - text: Ich sage, welches schwerer wiegt, und warum.
+            source: /ordnen/gewicht/#regel
+          - text: Ich nenne, was noch nicht belegt ist.
+            source: /ordnen/gewicht/#regel
+        solution: |
+          Argument 2 wiegt wohl schwerer: Es geht um Verletzungen und ist gezählt. Argument 1 betrifft mehr Kinder,
+          aber nur ihre Räder, und niemand hat nachgezählt. Sicherer wäre das Urteil mit einer Zählung der Schäden.

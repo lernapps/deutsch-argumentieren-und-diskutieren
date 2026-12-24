@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Leserbrief
+summary: Du antwortest auf einen Zeitungsartikel, mit Bezug, Meinung, Argumenten und Schluss.
+pages: [das-brauchst-du, aufbau, pruefen, eigener-brief]
+scope: |
+  Der Leserbrief antwortet auf einen Zeitungsartikel.
+selfAssessment:
+  pages:
+    - exercises:
+        - /leserbrief/aufbau/#la-teile
+        - /leserbrief/aufbau/#la-reihenfolge
+    - exercises:
+        - /leserbrief/pruefen/#lp-maengel
+        - /leserbrief/pruefen/#lp-reihenfolge

@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Beide Seiten sammeln
+description: Vor der Diskussion überlegen, was die Gegenseite sagen wird.
+competencies: [diskussion-fuehren]
+scope: |
+  Wer gut diskutiert, kennt die Gegenseite vorher: Man sammelt Argumente für beide Seiten und überlegt, welches
+  Gegenargument kommt und was man darauf antwortet. Ein Stichwortzettel hält fest: meine These, meine zwei Argumente,
+  das stärkste Gegenargument, meine Antwort.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was kommt von drüben?
+    blocks:
+      - type: single-choice
+        id: vb-raten
+        text: "Du bist dafür, dass die Pause zehn Minuten länger wird. Welches Argument wird die Gegenseite wohl bringen?"
+        options:
+          - text: "Eine längere Pause gibt allen mehr Zeit, in Ruhe zu essen."
+            correct: false
+            info: "Das spricht für deine Seite, die Gegenseite würde es nicht nennen."
+          - text: "Dann wäre der Unterricht später zu Ende, und manche verpassen den Bus."
+            correct: true
+            info: "Das spricht gegen deinen Vorschlag. Darauf solltest du eine Antwort haben."
+          - text: "Manche Kinder essen lieber Äpfel als belegte Brote."
+            correct: false
+            info: "Das stimmt vielleicht, hat aber mit der Pausenlänge nichts zu tun."
+        explanation: Wer das Gegenargument kennt, wird davon nicht überrascht.
+  - type: section
+    id: regel
+    title: Der Stichwortzettel
+    blocks:
+      - type: table
+        caption: Stichwortzettel für eine Diskussion über längere Pausen
+        header: [Feld, Stichworte]
+        rowHeaders: true
+        rows:
+          - ["Meine These", "Pause zehn Minuten länger"]
+          - ["Argument 1", "in Ruhe essen"]
+          - ["Argument 2, stärker", "danach besser aufpassen, Testwoche"]
+          - ["Gegenargument", "Bus wird verpasst"]
+          - ["Meine Antwort", "erste Stunde zehn Minuten früher"]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: "Nur die eigene Seite sammeln. Dann steht man beim ersten Gegenargument ohne Antwort da."
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: vb-waage
+        component: Argumentbaukasten
+        props:
+          modus: waage
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted: [{ "seed": 1, "answer": { "start-pro1": "pro", "start-contra2": "contra", "start-pro2": "pro" } }]
+          rejected:
+            [{ "seed": 1, "answer": { "start-pro1": "contra", "start-contra2": "contra", "start-pro2": "pro" } }]
+      - type: single-choice
+        id: vb-nutzlos
+        text: "Jemand sagt: „Ein Schulgarten kostet Geld.“ Welche Antwort geht wirklich auf die Kosten ein?"
+        options:
+          - text: "Ein Schulgarten ist jeden Euro wert, den man für ihn ausgibt."
+            correct: false
+            info: "Das behauptet nur, dass es sich lohnt. An den Kosten ändert es nichts."
+          - text: "Die Gärtnerei am Ort schenkt der Klasse Erde und Saatgut."
+            correct: true
+            info: "Die Antwort senkt genau die Kosten."
+          - text: "Ein Schulgarten sieht schön aus und macht vielen sicher Freude."
+            correct: false
+            info: "Das ist ein neuer Grund. Die Kosten bleiben offen."
+        explanation: "Eine Antwort muss das Gegenargument selbst treffen."
+      - type: multiple-choice
+        id: vb-dieselben
+        text: "Jemand sagt: „Im Schulgarten arbeiten am Ende immer dieselben.“ Welche Antworten lösen das?"
+        options:
+          - text: "Auch ohne Plan wird in einem Garten immer irgendjemand gern arbeiten."
+            correct: false
+            info: "Das hofft nur. Wer gießt und jätet, bleibt offen."
+          - text: "Ein Plan legt fest, welche Gruppe in welcher Woche dran ist."
+            correct: true
+            info: "Die Antwort verteilt die Arbeit auf alle."
+          - text: "Die Arbeit im Garten ist an der frischen Luft und gut für alle."
+            correct: false
+            info: "Das ist ein neuer Grund. Dass immer dieselben arbeiten, bleibt."
+          - text: "Jede Klasse übernimmt das Beet für einen Monat und gibt es dann weiter."
+            correct: true
+            info: "So wechseln die Zuständigen von selbst."
+        explanation: Frag bei jeder Antwort, ob sich danach am Problem etwas ändert.
+      - type: open-task
+        id: vb-zettel
+        task: |
+          Die Frage lautet: „Soll die Klasse einmal im Monat draußen lernen?“ Such dir eine Seite aus und schreib deinen
+          Stichwortzettel: These, zwei Argumente, das stärkste Gegenargument und deine Antwort.
+        points:
+          - text: Meine These sagt klar, wofür ich bin.
+            source: /argument/beleg/#regel
+          - text: Ich habe zwei Argumente, das stärkere steht an zweiter Stelle.
+            source: /ordnen/steigern/#regel
+          - text: Ich habe ein Gegenargument, das wirklich gegen mich spricht.
+            source: /diskussion/vorbereiten/#regel
+          - text: Meine Antwort passt genau zu diesem Gegenargument.
+            source: /diskussion/entkraeften/#regel
+        solution: |
+          These: Einmal im Monat draußen lernen. Argument 1: Die Stunde wird abwechslungsreicher. Argument 2: Pflanzen
+          und Messen versteht man am echten Ding. Gegenargument: Bei Regen fällt die Stunde aus. Antwort: Für Regen gibt
+          es den Plan B im Klassenzimmer.

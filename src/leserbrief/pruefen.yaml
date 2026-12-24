@@ -1,0 +1,130 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Einen fremden Leserbrief prüfen
+description: In einem Leserbrief den Bezug, den Ton und die Reihenfolge prüfen.
+competencies: [leserbrief]
+scope: |
+  Ein guter Leserbrief hat einen vollständigen Bezug, eine klare Position, steigernd geordnete Argumente und einen
+  Schluss mit Forderung oder Appell. Sein Ton ist sachlich: keine Beschimpfungen, keine Vorwürfe, keine
+  Umgangssprache. Man prüft Teil für Teil.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Töne
+    blocks:
+      - type: single-choice
+        id: lp-ton
+        text: "Welcher Satz passt in einen Leserbrief über eine gestrichene Buslinie?"
+        options:
+          - text: "Im Rathaus hat beim Bus offenbar wieder niemand nachgedacht."
+            correct: false
+            info: "Ein Vorwurf ohne Grund. Damit hört niemand auf die Argumente."
+          - text: "Ohne die Linie 4 müssen viele Kinder eine halbe Stunde länger laufen."
+            correct: true
+            info: "Eine Tatsache, ruhig formuliert, mit der Folge für viele."
+          - text: "Wer so etwas beschließt, sollte sich wirklich einmal schämen."
+            correct: false
+            info: "Das greift Personen an und nennt kein Argument."
+        explanation: Im Leserbrief überzeugen Gründe, nicht Beschimpfungen.
+  - type: section
+    id: regel
+    title: Prüfen mit Fragen
+    blocks:
+      - type: text
+        text: Geh den Brief Teil für Teil durch.
+      - type: table
+        caption: Prüffragen für einen Leserbrief
+        header: [Teil, Frage]
+        rowHeaders: true
+        rows:
+          - ["Bezug", "Weiß die Redaktion, auf welchen Artikel er antwortet?"]
+          - ["Position", "Ist die Meinung klar?"]
+          - ["Argumente", "Haben sie Begründungen, steigen sie, passen sie zusammen?"]
+          - ["Schluss", "Steht da eine Forderung oder ein Appell?"]
+          - ["Ton", "Ist er sachlich, höflich und ohne Umgangssprache?"]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: "Nur den Inhalt prüfen und den Ton vergessen. Ein gutes Argument im Schimpfton überzeugt kaum."
+  - type: section
+    id: uebung
+    title: Der Brief von Mika
+    blocks:
+      - type: text
+        text: |
+          **Betreff:** Schulweg
+
+          Sehr geehrte Redaktion,
+
+          ich habe neulich was über den Schulweg gelesen. Das ist doch total doof gelaufen. Ich bin gegen die neue
+          Baustelle am Markt, denn die Busse fahren Umwege und viele kommen zu spät. Außerdem finde ich Bagger laut.
+
+          Mit freundlichen Grüßen
+
+          Mika
+      - type: multiple-choice
+        id: lp-maengel
+        text: Was fehlt oder stimmt nicht in Mikas Brief?
+        options:
+          - text: "Der Bezug: Titel, Zeitung und Datum fehlen."
+            correct: true
+            info: "„Neulich was gelesen“ nennt keinen Artikel."
+          - text: "Der Ton: Manche Wörter sind Umgangssprache."
+            correct: true
+            info: "„Total doof gelaufen“ gehört nicht in einen Leserbrief."
+          - text: "Die Position: Man erfährt nicht, was Mika denkt."
+            correct: false
+            info: "Mika ist klar gegen die Baustelle."
+          - text: "Der Schluss: Eine Forderung oder ein Appell fehlt."
+            correct: true
+            info: "Der Brief hört mit einem Argument auf. Was soll geschehen?"
+          - text: "Die Argumente: Sie steigern sich nicht, das schwächste steht zuletzt."
+            correct: true
+            info: "Die lauten Bagger wiegen weniger als die Verspätungen und gehören an den Anfang."
+          - text: "Die Begründung: Mika sagt nicht, warum die Baustelle stört."
+            correct: false
+            info: "Mika nennt einen Grund: Die Busse fahren Umwege."
+        explanation: Bezug, Ton, Reihenfolge und Schluss müssen verbessert werden.
+      - type: ordering
+        id: lp-reihenfolge
+        text: |
+          So könnte Mikas Brief überarbeitet aussehen. Bring die Sätze in die richtige Reihenfolge. Die Argumente
+          sollen sich steigern.
+        items:
+          - "ich las „Baustelle“ (Stadtbote, 4.9.)."
+          - "Diese Baustelle lehne ich ab."
+          - "Die Bagger sind laut."
+          - "Viele Kinder kommen zu spät."
+          - "Die Stadt sollte für frühere Busse sorgen."
+        explanation: |
+          Erst Bezug, dann Position. Der Lärm stört nur manche, die Verspätungen treffen viele und das Lernen. Deshalb
+          stehen sie zuletzt vor der Forderung.
+      - type: single-choice
+        id: lp-schluss
+        text: "Welcher Schluss passt zu Mikas Brief?"
+        options:
+          - text: "Die Stadt sollte dafür sorgen, dass die Busse in der Bauzeit früher fahren."
+            correct: true
+            info: "Eine höfliche, klare Forderung, die auf das Problem antwortet."
+          - text: "Ich finde, dass Baustellen allgemein etwas Unangenehmes sind."
+            correct: false
+            info: "Eine Meinung über Baustellen. Sie fordert nichts und passt nicht zu den Kindern."
+          - text: "Also echt, so eine Baustelle braucht wirklich kein Mensch."
+            correct: false
+            info: "Wieder Umgangssprache, und es wird nichts gefordert."
+        explanation: Der Schluss sagt, was geschehen soll.
+      - type: open-task
+        id: lp-verbessern
+        task: |
+          Schreib Mikas ersten Satz nach der Anrede neu, mit vollständigem Bezug. Erfinde Titel, Zeitung und Datum.
+          Schreib danach die sachliche Fassung von „Das ist doch total doof gelaufen.“
+        points:
+          - text: Mein Satz nennt Titel, Zeitung und Datum.
+            source: /leserbrief/aufbau/#regel
+          - text: Der Satz beginnt nach dem Komma der Anrede klein.
+            kind: form
+          - text: Die zweite Fassung ist sachlich und ohne Umgangssprache.
+            source: /leserbrief/pruefen/#regel
+        solution: |
+          „in Ihrem Artikel ‚Baustelle am Markt‘ im Stadtboten vom 4. September berichten Sie über die neuen Umwege.
+          Diese Umwege halte ich für ein Problem.“

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+subject: deutsch
+title: Argumentieren und diskutieren
+intro: |
+  Wer recht bekommt, soll nicht die Lautstärke entscheiden, sondern das bessere Argument. Hier übst du, Argumente zu
+  bauen und zu nutzen. Alle Personen, Zahlen und Fachleute in dieser App sind erfunden.
+languages: [de]
+chapters: [argument, ordnen, leserbrief, diskussion]
+sources:
+  - title: Lernlandkarte Deutsch (lernapps.net)
+    url: https://lernapps.net/apps/map/deutsch/
+scope:
+  text: |
+    Die App übt das Argumentieren: ein Argument aus These (Was meine ich?), Begründung (Warum?) und Beispiel oder
+    Beleg bauen, Argumente nach ihrer Stärke ordnen, einen Leserbrief zu einem Zeitungsartikel schreiben und in einer
+    Diskussion auf Gegenargumente eingehen.
+  out:
+    - Erörterung, Gliederung, Kommentar, Debatte und Diskussionsleitung
+    - Überzeugen und Überreden (nur als Wiederholung)
+    - Nachricht und Kommentar in der Zeitung

@@ -1,0 +1,151 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Stärkste kommt zuletzt
+description: Argumente steigernd ordnen und mit Überleitungen verbinden.
+competencies: [argumente-ordnen]
+scope: |
+  Man ordnet Argumente einer Seite steigernd: erst das leichteste, das stärkste zuletzt, weil es am Ende im Kopf bleibt.
+  Gleich schwere Argumente dürfen in beliebiger Reihenfolge stehen. Überleitungen zeigen die Steigerung: „außerdem“
+  fügt hinzu, „noch wichtiger ist“ und „vor allem aber“ kündigen etwas Stärkeres an. „vor allem aber“ steht vor dem
+  stärksten Argument. Ein argumentierender Text nennt die These und dann die Argumente in steigender Reihenfolge.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Reihenfolgen
+    blocks:
+      - type: single-choice
+        id: os-raten
+        text: "Leo will im Klassenrat für neue Bänke sein. Er hat ein schwaches und ein starkes Argument. Wie baut er seinen Beitrag?"
+        options:
+          - text: "Er sagt nur das starke, denn ein schwaches schadet jedem Beitrag."
+            correct: false
+            info: "Auch ein schwächeres Argument kann helfen, wenn es vorangeht."
+          - text: "Er beginnt mit dem starken und hört mit dem schwachen ruhig auf."
+            correct: false
+            info: "Dann klingt der Beitrag am Ende schwächer, als er ist. Was bleibt im Ohr?"
+          - text: "Er beginnt mit dem schwachen und endet mit dem starken."
+            correct: true
+            info: "So wird der Beitrag immer stärker, und das Beste bleibt am Ende im Kopf."
+        explanation: Diese Reihenfolge heißt steigernd.
+  - type: section
+    id: regel
+    title: Steigernd aufbauen
+    blocks:
+      - type: text
+        text: |
+          **These, dann Argumente von leicht nach schwer.** Gleich schwere dürfen die Plätze tauschen. Zwischen den
+          Argumenten stehen Überleitungen, die die Steigerung zeigen.
+      - type: table
+        caption: Überleitungen in der Reihenfolge eines Textes
+        header: [Stelle, Überleitung]
+        rows:
+          - ["erstes, leichtestes Argument", "Zunächst …"]
+          - ["ein weiteres", "Außerdem …"]
+          - ["ein schwereres", "Noch wichtiger ist, dass …"]
+          - ["das stärkste, zuletzt", "Vor allem aber …"]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Vor allem aber“ vor ein leichtes Argument zu setzen. Die Überleitung verspricht dann etwas, das nicht
+              kommt.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: os-ordnen3
+        component: Argumentbaukasten
+        props:
+          modus: ordnen
+          anzahl: 3
+          streitfragen: { data: reihen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted: [{ "seed": 1, "answer": { "1": "ordnen-wolke-4", "2": "ordnen-wolke-2", "3": "ordnen-wolke-1" } }]
+          rejected: [{ "seed": 1, "answer": { "1": "ordnen-wolke-1", "2": "ordnen-wolke-2", "3": "ordnen-wolke-4" } }]
+      - type: vue-component
+        id: os-ordnen4
+        component: Argumentbaukasten
+        props:
+          modus: ordnen
+          anzahl: 4
+          streitfragen: { data: reihen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            [
+              {
+                "seed": 1,
+                "answer":
+                  { "1": "ordnen-wolke-4", "2": "ordnen-wolke-3", "3": "ordnen-wolke-2", "4": "ordnen-wolke-1" },
+              },
+            ]
+          rejected:
+            [
+              {
+                "seed": 1,
+                "answer":
+                  { "1": "ordnen-wolke-1", "2": "ordnen-wolke-2", "3": "ordnen-wolke-4", "4": "ordnen-wolke-3" },
+              },
+            ]
+      - type: single-choice
+        id: os-ueberleitung
+        text: "„Ich bin für längere Pausen. … können wir in Ruhe essen. … lernen wir danach besser, das hat unsere Lehrerin in der Testwoche notiert.“ Welche Wörter zeigen, dass das stärkere Argument zuletzt kommt?"
+        options:
+          - text: "Zunächst … / Vor allem aber …"
+            correct: true
+            info: "Erst das leichtere, dann das stärkere mit Beleg."
+          - text: "Vor allem aber … / Zunächst …"
+            correct: false
+            info: "Das stärkste Argument mit Beleg steht hinten. Davor darf „vor allem aber“ nicht stehen."
+          - text: "Zunächst … / Außerdem …"
+            correct: false
+            info: "„Außerdem“ fügt nur hinzu und zeigt nicht, dass jetzt das Stärkste kommt."
+        explanation: Die Überleitung kündigt an, wie schwer das Folgende wiegt.
+      - type: single-choice
+        id: os-ueberleitung3
+        text: "Drei Argumente stehen schon steigernd: „… gibt es im Garten Blumen. Außerdem haben alle dort einen ruhigen Ort. … lernen ganze Klassen in Biologie mehr, das zeigt ein Test.“ Welche Wörter gehören in die Lücken?"
+        options:
+          - text: "Vor allem aber … / Zunächst …"
+            correct: false
+            info: "„Vor allem aber“ kündigt das stärkste an. Es steht am Schluss."
+          - text: "Zunächst … / Außerdem …"
+            correct: false
+            info: "„Außerdem“ reiht nur an. Es zeigt nicht, dass das Stärkste kommt."
+          - text: "Zunächst … / Vor allem aber …"
+            correct: true
+            info: "Das leichte Argument eröffnet, das stärkste wird zuletzt angekündigt."
+        explanation: "Die Überleitungen zeigen, wie die Argumente wiegen."
+      - type: single-choice
+        id: os-gegen
+        text: "Jemand ist gegen die längere Pause. Welche Reihenfolge ist steigernd? A: Die Busfirma schreibt: Dann verpassen viele den Bus. B: Ich finde das Warten langweilig. C: Nachmittags bleibt weniger Zeit."
+        options:
+          - text: "C, dann B, dann A"
+            correct: false
+            info: "Am Anfang steht nicht das leichteste. Welches betrifft nur eine Person?"
+          - text: "A, dann C, dann B"
+            correct: false
+            info: "Das ist fallend: Der Schluss ist am schwächsten."
+          - text: "B, dann C, dann A"
+            correct: true
+            info: "Eine Person, dann viele ohne Beleg, dann viele mit Beleg."
+        explanation: Auch bei Argumenten dagegen steigert man von leicht nach schwer.
+      - type: open-task
+        id: os-text
+        task: |
+          Schreib einen kurzen Text mit These und drei Argumenten zur Frage „Soll es eine Stunde Sport mehr geben?“.
+          Ordne steigernd und verbinde mit Überleitungen. Zahlen und Personen darfst du erfinden.
+        points:
+          - text: Mein Text beginnt mit einer klaren These.
+            source: /argument/beleg/#regel
+          - text: Die Argumente werden von leicht nach schwer stärker.
+            source: /ordnen/steigern/#regel
+          - text: Überleitungen zeigen die Steigerung, „vor allem aber“ steht vor dem stärksten.
+            source: /ordnen/steigern/#regel
+          - text: Jedes Argument hat eine Begründung.
+            source: /argument/pruefen/#regel
+        solution: |
+          Ich bin für eine Stunde Sport mehr. Zunächst macht Sport vielen Spaß. Außerdem sitzen wir sonst den ganzen
+          Vormittag. Vor allem aber kann sich danach jeder besser konzentrieren: Die Schulärztin sagt, dass Bewegung
+          wach macht.

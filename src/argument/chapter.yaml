@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein Argument bauen
+summary: These, Begründung und Beispiel oder Beleg. Und du prüfst, ob die Teile wirklich zusammenpassen.
+pages: [das-brauchst-du, beleg, pruefen]
+scope: |
+  Ein Argument besteht aus These, Begründung und Beispiel oder Beleg.
+selfAssessment:
+  pages:
+    - exercises:
+        - /argument/beleg/#be-sortieren
+        - /argument/beleg/#be-stecken
+    - exercises:
+        - /argument/pruefen/#ap-pruefen
+        - /argument/pruefen/#ap-stecken
