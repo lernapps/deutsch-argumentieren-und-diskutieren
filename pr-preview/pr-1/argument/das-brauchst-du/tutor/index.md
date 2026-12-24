@@ -50,5 +50,5 @@ So ist eine Stellungnahme aufgebaut:
 - Teil | Beispiel
 - Einleitung mit der Frage | Soll unsere Klasse eine Pflanze bekommen?
 - Meinung (These) | Ich finde: Ja.
-- Argumente: Begründung (Warum?) und Beispiel | Denn wir lernen, Verantwortung zu übernehmen. In der 7a gießt jede Woche ein anderes Kind den Farn.
+- Argumente: Begründung (Warum?) und Beispiel | Denn wir lernen, Verantwortung zu übernehmen. In unserer Klasse gießt jede Woche ein anderes Kind den Farn.
 - Schluss: Zusammenfassung oder Wunsch | Deshalb wünsche ich mir eine Pflanze.
