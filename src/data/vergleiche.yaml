@@ -33,7 +33,7 @@
   stufe: stark
   frage: "Soll der Schulweg sicherer werden?"
   a: "Die Verkehrswacht meldet drei Unfälle an der Kreuzung, bei denen Kinder verletzt wurden."
-  b: "Weil an der Kreuzung oft Autos parken, kommen viele Kinder später in der Schule an, meldet die Verkehrswacht."
+  b: "Weil an der Kreuzung oft Autos parken, kommen einige Kinder später in der Schule an, meldet die Verkehrswacht."
   staerker: a
   entscheidet: folge
 - id: s-laerm

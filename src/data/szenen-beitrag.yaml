@@ -1,50 +1,74 @@
 # Modus weiter: der beste nächste Beitrag (erster Satz und erster Grund sind richtig; die Komponente mischt).
 # Für diese App geschrieben (CC BY 4.0); Personen und Zahlen sind erfunden.
 - id: spender
-  frage: "Ben hat gesagt: „Vor dem Spender gibt es lange Schlangen.“ Du bist für den Spender."
+  frage: "Ben sagt: „Vor dem Spender gibt es dann lange Schlangen.“ Du bist für den Spender."
   hinweis: "Frag: Hörst du im Beitrag, worauf er antwortet?"
   zeilen: []
   saetze:
     - "Die Schlange, klar. Zwei Spender teilen sie, und so trinken auch mehr Kinder."
-    - "Du bist echt ungeduldig, Ben. Außerdem ist Wasser gesund, deshalb sollten wir den Spender haben."
+    - "Du stellst dich doch sowieso nie an, Ben. Außerdem ist Wasser gesund, also brauchen wir ihn."
     - "Außerdem trinken mit einem Spender mehr Kinder genug, und das hilft ihnen beim Lernen."
   gruende:
     - "Er löst das Problem mit der Schlange und bringt einen neuen Grund."
-    - "Er bringt ein weiteres Argument und bleibt beim Thema."
-    - "Er gibt dem Gegenargument recht und bleibt höflich."
+    - "Er zeigt, dass die Schlange Ben gar nicht betrifft."
+    - "Er zeigt, dass Trinken mehr zählt als jede Schlange."
 - id: handy
-  frage: "Uwe sagt: „Ohne Handy kann niemand bei Stundenausfall zu Hause anrufen.“ Du bist für das Verbot."
+  frage: "Uwe sagt: „Mit Handyverbot kann bei Stundenausfall niemand zu Hause anrufen.“ Du bist für das Verbot."
   hinweis: "Frag: Was macht der Beitrag mit dem Anruf?"
   zeilen: []
   saetze:
-    - "Ich finde ein Verbot trotzdem gut, ich finde es richtig gut, und ich bleibe dabei, egal was du jetzt dazu noch sagst."
-    - "Außerdem sind in der Pause viele Handys im Weg, und man spielt dann weniger miteinander."
-    - "Stimmt, anrufen muss man können. Dann lassen wir das mit dem Verbot lieber ganz sein."
+    - "Anrufen muss man können. Das geht im Sekretariat, und in der Pause reden dann wieder alle."
+    - "Ich finde ein Verbot trotzdem gut, sogar richtig gut, und ich bleibe auch bei meiner Meinung."
+    - "Stimmt, anrufen muss man können. Dann lassen wir das mit dem Verbot wohl besser ganz sein."
   gruende:
-    - "Er beantwortet die Sorge um den Anruf und sagt, was man gewinnt."
-    - "Er bringt ein weiteres Argument und bleibt beim Thema."
-    - "Er gibt dem Gegenargument recht und bleibt höflich."
+    - "Er löst die Sorge um den Anruf und sagt, was man gewinnt."
+    - "Er zeigt, dass die eigene Meinung stärker ist als der Anruf."
+    - "Er nimmt die Sorge ernst und findet so einen Ausweg."
 - id: garten
   frage: "Pia sagt: „In den Ferien vertrocknet der Schulgarten.“ Du bist für den Garten."
   hinweis: "Frag: Löst der Beitrag das Problem der Ferien?"
   zeilen: []
   saetze:
+    - "In den Ferien kann die Betreuung gießen. Und im Herbst ernten wir fürs Schulfest."
     - "Du hast wohl keine Lust zu gießen, Pia, sonst wäre dir sicher längst etwas eingefallen."
     - "Außerdem lernt man im Garten viel über Pflanzen, und das hilft uns im Biologieunterricht."
-    - "Stimmt, in den Ferien ist niemand da. Dann wird das mit dem Schulgarten wohl nichts."
   gruende:
-    - "Er nennt jemanden für die Ferien und fügt einen Nutzen hinzu."
-    - "Er bringt ein weiteres Argument und bleibt beim Thema."
-    - "Er gibt dem Gegenargument recht und bleibt höflich."
+    - "Er findet jemanden zum Gießen und nennt einen Nutzen."
+    - "Er zeigt, dass das Gießen eigentlich Pias Aufgabe ist."
+    - "Er zeigt, dass Biologie wichtiger ist als die Ferien."
 - id: radweg
   frage: "Ivo sagt: „Für den Radweg fallen Parkplätze weg.“ Du bist für den Radweg."
   hinweis: "Frag: Vergleicht oder löst der Beitrag etwas?"
   zeilen: []
   saetze:
-    - "Die Parkplätze wiegen wenig gegen den sicheren Schulweg. Außerdem kommen dann mehr Kinder mit dem Rad."
+    - "Die Parkplätze wiegen wenig gegen den sicheren Schulweg. Außerdem kämen mehr mit dem Rad."
     - "Außerdem ist Radfahren gesund, und wer mit dem Rad kommt, ist morgens schon richtig wach."
-    - "Stimmt, Parkplätze sind wichtig. Dann bauen wir den Radweg besser irgendwann später."
+    - "Stimmt, Parkplätze sind für viele wichtig. Dann bauen wir den Radweg besser irgendwann später."
   gruende:
-    - "Er wiegt Parkplätze gegen Sicherheit und bringt ein neues Argument."
-    - "Er bringt ein weiteres Argument und bleibt beim Thema."
-    - "Er gibt dem Gegenargument recht und bleibt höflich."
+    - "Er vergleicht Parkplätze mit Sicherheit und fügt etwas Neues an."
+    - "Er zeigt, dass gar keine Parkplätze wegfallen müssen."
+    - "Er löst den Streit um die Parkplätze, indem man wartet."
+- id: buecherei
+  frage: "Lio sagt: „Für längere Öffnung fehlt eine Aufsicht.“ Du bist für die längere Öffnung."
+  hinweis: "Frag: Wer soll nach diesem Beitrag aufpassen?"
+  zeilen: []
+  saetze:
+    - "Zwei Eltern haben angeboten aufzupassen. So finden auch Buskinder einen ruhigen Platz."
+    - "Außerdem gibt es dort viele Bücher, die man zu Hause nicht hat, auch ganz neue."
+    - "Eine Aufsicht wird sich schon finden, da mache ich mir wirklich überhaupt keine Sorgen."
+  gruende:
+    - "Er nennt eine Aufsicht und zeigt, wem die Öffnung nützt."
+    - "Er zeigt, dass die Bücher die Aufsicht ersetzen können."
+    - "Er nimmt Lio die Sorge, weil er so zuversichtlich klingt."
+- id: draussen
+  frage: "Mo sagt: „Draußen lernen fällt bei Regen sowieso aus.“ Du bist für eine Stunde draußen."
+  hinweis: "Frag: Was geschieht laut Beitrag bei Regen?"
+  zeilen: []
+  saetze:
+    - "Bei Regen gehen wir in den Pavillon. Und im Freien können wir echte Pflanzen untersuchen."
+    - "Du magst einfach keine frische Luft, Mo, deshalb redest du jetzt die ganze Zeit vom Regen."
+    - "Draußen lernen macht aber vielen Spaß, und Spaß ist beim Lernen doch wirklich wichtig."
+  gruende:
+    - "Er hat einen Plan für Regen und einen weiteren Grund."
+    - "Er zeigt, dass Mo den Regen nur vorschiebt."
+    - "Er zeigt, dass Spaß auch den Regen aufhalten kann."

@@ -33,11 +33,11 @@ blocks:
     title: Beispiel und Beleg
     blocks:
       - type: definition
-        term: Begründung
-        explanation: "Der Grund für die These. Sie antwortet auf: Warum?"
-      - type: definition
         term: These
         explanation: "Deine Meinung in einem Satz. Sie antwortet auf: Was meine ich?"
+      - type: definition
+        term: Begründung
+        explanation: "Der Grund für die These. Sie antwortet auf: Warum?"
       - type: text
         text: |
           Ein Argument hat drei Teile: die **These** (deine Meinung: Was meine ich?), die **Begründung** (Warum?) und

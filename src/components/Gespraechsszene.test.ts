@@ -67,3 +67,21 @@ test("weiter: drei Sätze und Gründe, der richtige Satz ist selten der längste
   expect(laengste.length).toBeLessThanOrEqual(szenen.length / 2);
   expect(new Set(szenen.map((s) => s.gruende![0])).size).toBe(szenen.length);
 });
+
+// Die Komponente wertet immer den ersten Satz als richtig: Er muss auf das Gegenargument der Szene eingehen.
+test("weiter: an erster Stelle steht in jeder Szene der Beitrag, der auf das Gegenargument eingeht", () => {
+  const kern: Record<string, string> = {
+    spender: "Zwei Spender",
+    handy: "Sekretariat",
+    garten: "Betreuung gießen",
+    radweg: "wiegen wenig",
+    buecherei: "angeboten aufzupassen",
+    draussen: "Pavillon",
+  };
+  const szenen = parse(weiterYaml) as Szene[];
+  expect(szenen.map((s) => s.id)).toEqual(Object.keys(kern));
+  for (const s of szenen) {
+    expect(s.saetze![0]).toContain(kern[s.id]);
+    for (const x of s.saetze!.slice(1)) expect(x).not.toContain(kern[s.id]);
+  }
+});

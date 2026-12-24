@@ -45,7 +45,7 @@ blocks:
         title: Typischer Fehler
         blocks:
           - type: text
-            text: "Die eigene Meinung lauter wiederholen. Das Gegenargument bleibt dabei unberührt."
+            text: "Die eigene Meinung lauter wiederholen: „Das kostet zu viel.“ – „Ich will es aber trotzdem!“ Die Kosten bleiben unberührt."
   - type: section
     id: uebung
     title: Übungen

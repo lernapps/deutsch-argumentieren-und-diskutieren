@@ -72,6 +72,20 @@ blocks:
           - left: "Am Ende arbeiten immer dieselben."
             right: "Fester Dienstplan"
         explanation: Jede Antwort greift genau das auf, was das Gegenargument befürchtet.
+      - type: single-choice
+        id: vb-nutzlos
+        text: "Jemand sagt: „Ein Schulgarten kostet Geld.“ Welche Antwort geht wirklich auf die Kosten ein?"
+        options:
+          - text: "Ein Schulgarten ist jeden Euro wert, den man für ihn ausgibt."
+            correct: false
+            info: "Das behauptet nur, dass es sich lohnt. An den Kosten ändert es nichts."
+          - text: "Ein Schulgarten sieht schön aus und macht vielen sicher Freude."
+            correct: false
+            info: "Das ist ein neuer Grund. Die Kosten bleiben offen."
+          - text: "Die Gärtnerei am Ort schenkt der Klasse Erde und Saatgut."
+            correct: true
+            info: "Die Antwort senkt genau die Kosten."
+        explanation: "Eine Antwort muss das Gegenargument selbst treffen."
       - type: open-task
         id: vb-zettel
         task: |

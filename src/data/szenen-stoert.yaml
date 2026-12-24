@@ -9,7 +9,7 @@
     - { wer: Ada, text: "Ein Wasserspender wäre gut, weil viele im Sommer zu wenig trinken." }
     - { wer: Ben, text: "Aber die Wartung kostet jedes Jahr Geld, sagt die Hausmeisterin." }
     - { wer: Cem, text: "Die Wartung könnte der Förderverein bezahlen, er sucht gerade ein Projekt." }
-    - { wer: Ada, text: "Ich sage doch: Ein Spender ist gut. Wirklich richtig gut!" }
+    - { wer: Ada, text: "Trotzdem ist so ein Spender eine gute Sache." }
 - id: start
   frage: "Ein Beitrag bringt die Diskussion nicht weiter. Tippe ihn an und sag, was die Person tut."
   zeile: 2
@@ -28,7 +28,7 @@
   zeilen:
     - { wer: Hana, text: "Ein Radweg vor der Schule schützt die Kinder auf dem Rad." }
     - { wer: Ivo, text: "Dafür müssten aber Parkplätze weg, so steht es im Plan der Stadt." }
-    - { wer: Jule, text: "Typisch Ivo, du denkst immer nur an die Autos deiner Eltern." }
+    - { wer: Jule, text: "Du bist ja nur dagegen, weil deine Eltern immer Auto fahren." }
     - { wer: Kim, text: "Wie viele Parkplätze sind es, und gibt es in der Nähe Ersatz?" }
 - id: buecherei
   frage: "Ein Beitrag bringt die Diskussion nicht weiter. Tippe ihn an und sag, was die Person tut."
@@ -38,7 +38,7 @@
   zeilen:
     - { wer: Mo, text: "Ich bin gegen die Mittagsöffnung, weil niemand aufpassen kann." }
     - { wer: Nia, text: "Ältere Schülerinnen könnten aufpassen, drei haben sich schon gemeldet." }
-    - { wer: Mo, text: "Es geht nicht, weil keiner aufpassen kann. Keiner, echt!" }
+    - { wer: Mo, text: "Ich meine eben, dass dafür die Aufsicht fehlt." }
     - { wer: Ole, text: "Dürfen Schülerinnen das allein, oder muss jemand Erwachsenes dabei sein?" }
 - id: garten
   frage: "Ein Beitrag bringt die Diskussion nicht weiter. Tippe ihn an und sag, was die Person tut."
@@ -60,3 +60,33 @@
     - { wer: Uwe, text: "Das sagst du doch nur, weil dein eigenes Handy kaputt ist." }
     - { wer: Vera, text: "Viele rufen aber bei Stundenausfall zu Hause an." }
     - { wer: Tara, text: "Für solche Anrufe könnte es eine Handyecke am Eingang geben." }
+- id: trinken
+  frage: "Ein Beitrag bringt die Diskussion nicht weiter. Tippe ihn an und sag, was die Person tut."
+  zeile: 3
+  regel: wiederholt
+  hinweis: "Frag bei jeder Sprechblase: Geht sie auf das ein, was davor gesagt wurde, und kommt etwas Neues dazu?"
+  zeilen:
+    - { wer: Lena, text: "Ein Wasserspender hilft, weil viele zu wenig trinken." }
+    - { wer: Paul, text: "Die Wartung kostet aber jedes Jahr Geld." }
+    - { wer: Lena, text: "Schon, aber im Schulalltag kommen viele einfach nicht genug zum Trinken." }
+    - { wer: Noor, text: "Wer könnte die Wartung denn bezahlen?" }
+- id: saatgut
+  frage: "Ein Beitrag bringt die Diskussion nicht weiter. Tippe ihn an und sag, was die Person tut."
+  zeile: 2
+  regel: anderes
+  hinweis: "Frag bei jeder Sprechblase: Geht sie auf das ein, was davor gesagt wurde, und kommt etwas Neues dazu?"
+  zeilen:
+    - { wer: Ali, text: "Gegen den Garten spricht, dass in den Ferien niemand gießt." }
+    - { wer: Bea, text: "Du sagst, der Garten macht Probleme. Aber Samen bekommen wir doch geschenkt." }
+    - { wer: Can, text: "Wer von uns ist in den Ferien überhaupt da?" }
+    - { wer: Dora, text: "Vielleicht die Ferienbetreuung, ich frage dort nach." }
+- id: telefon
+  frage: "Ein Beitrag bringt die Diskussion nicht weiter. Tippe ihn an und sag, was die Person tut."
+  zeile: 4
+  regel: persoenlich
+  hinweis: "Frag bei jeder Sprechblase: Geht sie auf das ein, was davor gesagt wurde, und kommt etwas Neues dazu?"
+  zeilen:
+    - { wer: Emil, text: "Ein Handyverbot hilft, weil man dann mehr miteinander redet." }
+    - { wer: Fatma, text: "Dann könnte bei Stundenausfall aber niemand anrufen." }
+    - { wer: Emil, text: "Dafür gibt es das Telefon im Sekretariat." }
+    - { wer: Fatma, text: "Du denkst bei so etwas nie richtig nach, Emil." }

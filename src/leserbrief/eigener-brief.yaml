@@ -15,7 +15,7 @@ blocks:
         text: |
           **Stadtbote, 14. April: „Radweg vor der Schule geplant“**
 
-          Die Stadt will vor der Schule einen Radweg bauen. Dafür fallen zwanzig Parkplätze weg. Die Bauzeit soll
+          Die Stadt will vor der Schule einen Radweg bauen. Dafür fallen zwanzig Parkplätze weg, und die Zufahrt zur Schule wird schmaler. Die Bauzeit soll
           sechs Wochen dauern. Einige Läden sorgen sich um ihre Kundschaft, der Elternrat begrüßt den Plan.
       - type: single-choice
         id: eb-worum
@@ -38,8 +38,13 @@ blocks:
       - type: text
         text: |
           Erst wählst du deine Position: dafür oder dagegen. Dann baust du Argumente wie in Kapitel 1 und ordnest
-          sie wie in Kapitel 2 steigernd. Die Gegenseite hat auch Argumente. Du übst hier beide Seiten: Beim
-          Ordnen sind es Argumente gegen den Radweg.
+          sie wie in Kapitel 2 steigernd. Die Gegenseite hat auch Argumente. Du übst hier beide Seiten: Du ordnest
+          zuerst die Gründe gegen den Radweg, dann die Gründe dafür.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: "Den Artikel nacherzählen, statt zu sagen, was du davon hältst und warum."
   - type: section
     id: uebung
     title: Planen
@@ -50,7 +55,6 @@ blocks:
         props:
           modus: stecken
           frage: radweg
-          seiteVorgeben: true
           streitfragen: { data: streitfragen }
           texte: { data: baukasten-texte }
         examples:
@@ -58,16 +62,14 @@ blocks:
             [
               {
                 "seed": 1,
-                "answer":
-                  { "these": "these-contra", "begruendung": "radweg-contra2-b", "beispiel": "radweg-contra2-e" },
+                "answer": { "these": "these-pro", "begruendung": "radweg-pro2-b", "beispiel": "radweg-pro2-e" },
               },
             ]
           rejected:
             [
               {
                 "seed": 1,
-                "answer":
-                  { "these": "these-contra", "begruendung": "radweg-contra2-e", "beispiel": "radweg-contra2-b" },
+                "answer": { "these": "these-pro", "begruendung": "radweg-pro2-e", "beispiel": "radweg-pro2-b" },
               },
             ]
       - type: vue-component
@@ -84,6 +86,30 @@ blocks:
             [{ "seed": 1, "answer": { "1": "ordnen-radweg-4", "2": "ordnen-radweg-2", "3": "ordnen-radweg-1" } }]
           rejected:
             [{ "seed": 1, "answer": { "1": "ordnen-radweg-1", "2": "ordnen-radweg-2", "3": "ordnen-radweg-4" } }]
+      - type: vue-component
+        id: eb-ordnen-pro
+        component: Argumentbaukasten
+        props:
+          modus: ordnen
+          frage: ordnen-radweg-pro
+          anzahl: 3
+          streitfragen: { data: reihen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            [
+              {
+                "seed": 1,
+                "answer": { "1": "ordnen-radweg-pro-4", "2": "ordnen-radweg-pro-2", "3": "ordnen-radweg-pro-1" },
+              },
+            ]
+          rejected:
+            [
+              {
+                "seed": 1,
+                "answer": { "1": "ordnen-radweg-pro-1", "2": "ordnen-radweg-pro-2", "3": "ordnen-radweg-pro-4" },
+              },
+            ]
       - type: open-task
         id: eb-brief
         task: |

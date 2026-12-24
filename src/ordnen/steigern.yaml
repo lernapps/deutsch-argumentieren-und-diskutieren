@@ -62,10 +62,8 @@ blocks:
           streitfragen: { data: reihen }
           texte: { data: baukasten-texte }
         examples:
-          accepted:
-            [{ "seed": 1, "answer": { "1": "ordnen-ranzen-4", "2": "ordnen-ranzen-2", "3": "ordnen-ranzen-1" } }]
-          rejected:
-            [{ "seed": 1, "answer": { "1": "ordnen-ranzen-1", "2": "ordnen-ranzen-2", "3": "ordnen-ranzen-4" } }]
+          accepted: [{ "seed": 1, "answer": { "1": "ordnen-wolke-4", "2": "ordnen-wolke-2", "3": "ordnen-wolke-1" } }]
+          rejected: [{ "seed": 1, "answer": { "1": "ordnen-wolke-1", "2": "ordnen-wolke-2", "3": "ordnen-wolke-4" } }]
       - type: vue-component
         id: os-ordnen4
         component: Argumentbaukasten
@@ -80,7 +78,7 @@ blocks:
               {
                 "seed": 1,
                 "answer":
-                  { "1": "ordnen-ranzen-4", "2": "ordnen-ranzen-3", "3": "ordnen-ranzen-2", "4": "ordnen-ranzen-1" },
+                  { "1": "ordnen-wolke-4", "2": "ordnen-wolke-3", "3": "ordnen-wolke-2", "4": "ordnen-wolke-1" },
               },
             ]
           rejected:
@@ -88,7 +86,7 @@ blocks:
               {
                 "seed": 1,
                 "answer":
-                  { "1": "ordnen-ranzen-1", "2": "ordnen-ranzen-2", "3": "ordnen-ranzen-4", "4": "ordnen-ranzen-3" },
+                  { "1": "ordnen-wolke-1", "2": "ordnen-wolke-2", "3": "ordnen-wolke-4", "4": "ordnen-wolke-3" },
               },
             ]
       - type: single-choice
@@ -105,6 +103,20 @@ blocks:
             correct: false
             info: "„Außerdem“ fügt nur hinzu und zeigt nicht, dass jetzt das Stärkste kommt."
         explanation: Die Überleitung kündigt an, wie schwer das Folgende wiegt.
+      - type: single-choice
+        id: os-ueberleitung3
+        text: "Drei Argumente stehen schon steigernd: „… gibt es im Garten Blumen. Außerdem haben alle dort einen ruhigen Ort. … lernen ganze Klassen in Biologie mehr, das zeigt ein Test.“ Welche Wörter gehören in die Lücken?"
+        options:
+          - text: "Vor allem aber … / Zunächst …"
+            correct: false
+            info: "„Vor allem aber“ kündigt das stärkste an. Es steht am Schluss."
+          - text: "Zunächst … / Vor allem aber …"
+            correct: true
+            info: "Das leichte Argument eröffnet, das stärkste wird zuletzt angekündigt."
+          - text: "Zunächst … / Außerdem …"
+            correct: false
+            info: "„Außerdem“ reiht nur an. Es zeigt nicht, dass das Stärkste kommt."
+        explanation: "Die Überleitungen zeigen, wie die Argumente wiegen."
       - type: single-choice
         id: os-gegen
         text: "Jemand ist gegen die längere Pause. Welche Reihenfolge ist steigernd? A: Die Busfirma schreibt: Dann verpassen viele den Bus. B: Ich finde das Warten langweilig. C: Nachmittags bleibt weniger Zeit."

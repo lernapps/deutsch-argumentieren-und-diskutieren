@@ -32,7 +32,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Manche Sätze bringen den Beleg schon mit („Die Polizei hat gemessen: …“). Stell an jedes Argument dieselben drei Fragen. Je öfter die Antwort „viele“, „schwer“ oder „ja“ ist, desto
+          Stell an jedes Argument dieselben drei Fragen. Je öfter die Antwort „viele“, „schwer“ oder „ja“ ist, desto
           mehr wiegt es. Das bleibt eine Abwägung: Manchmal sehen zwei Menschen das Gewicht verschieden.
       - type: table
         caption: Drei Fragen an ein Argument
@@ -42,6 +42,10 @@ blocks:
           - ["Wie viele betrifft es?", "eine Person", "die ganze Schule"]
           - ["Wie schwer wiegt die Folge?", "etwas Schönes fehlt", "Gesundheit oder Lernen leiden"]
           - ["Ist es belegt?", "nur gesagt", "gezählt, befragt, von einer Fachperson"]
+      - type: text
+        text: |
+          Steht im Satz schon, woher man es weiß („Die Polizei hat gemessen: …“), dann sind Begründung und Beleg in
+          einem Satz verbunden.
       - type: example
         title: Zwei Argumente für Trinkwasser
         blocks:
@@ -72,18 +76,6 @@ blocks:
         examples:
           accepted: [{ "seed": 1, "answer": { "staerker": "a", "frage": "betrifft" } }]
           rejected: [{ "seed": 1, "answer": { "staerker": "b", "frage": "betrifft" } }]
-      - type: vue-component
-        id: og-stark
-        component: Argumentbaukasten
-        props:
-          modus: vergleichen
-          stufe: stark
-          paare: { data: vergleiche }
-          streitfragen: { data: streitfragen }
-          texte: { data: baukasten-texte }
-        examples:
-          accepted: [{ "seed": 1, "answer": { "staerker": "a", "frage": "folge" } }]
-          rejected: [{ "seed": 1, "answer": { "staerker": "b", "frage": "folge" } }]
       - type: single-choice
         id: og-beleg
         text: "Beide Argumente sagen: Im Lesezimmer ist es zu dunkel. Warum wiegt das zweite schwerer? 1: „Ich finde es dort dunkel.“ 2: „Die Messung der Physik-AG zeigt: Dort ist es dunkler als vorgeschrieben.“"
@@ -98,6 +90,31 @@ blocks:
             correct: false
             info: "Die AG hat gemessen; entscheidend ist die Messung selbst, nicht, wie viele Kinder dabei standen."
         explanation: Ein Beleg zählt, weil er nachprüfbar ist, nicht wegen der Länge oder der Zahl der Sprechenden.
+      - type: vue-component
+        id: og-stark
+        component: Argumentbaukasten
+        props:
+          modus: vergleichen
+          stufe: stark
+          paare: { data: vergleiche }
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted: [{ "seed": 1, "answer": { "staerker": "a", "frage": "folge" } }]
+          rejected: [{ "seed": 1, "answer": { "staerker": "b", "frage": "folge" } }]
+      - type: matching
+        id: og-drei
+        text: "Frage: Soll die Bücherei länger öffnen? Lege jedes Argument auf die Waage: Wie schwer ist es?"
+        pairs:
+          - left: "Die Bücherei hat gezählt: Jede Woche stehen etwa zwölf Kinder vor der geschlossenen Tür."
+            right: "mittel"
+          - left: "Die Lehrerin sagt: Ein einziger Schüler würde dort nachmittags gern Comics lesen."
+            right: "leicht"
+          - left: "Eine Umfrage zeigt: Fast die Hälfte aller Kinder hat daheim keinen ruhigen Platz zum Lernen."
+            right: "schwer"
+        explanation: |
+          Alle drei sind belegt. Deshalb entscheiden die beiden anderen Fragen: Wie viele betrifft es, und wie schwer
+          wiegt die Folge?
       - type: matching
         id: og-schwach
         text: "Thema: Trinkbrunnen. Jedes dieser Argumente wiegt aus einem anderen Grund wenig. Ordne zu."
@@ -112,17 +129,16 @@ blocks:
       - type: open-task
         id: og-urteil
         task: |
-          Frage: „Soll es vor der Schule mehr Fahrradständer geben?“ Argument 1: „Viele Räder stehen an der Mauer und
-          werden beschädigt.“ Argument 2: „Die Ständer könnten in meiner Lieblingsfarbe sein.“ Schreib auf, welches
-          schwerer wiegt, und benutze die drei Fragen.
+          Thema: Fahrradständer. Argument 1: „Viele Räder liegen übereinander und werden beschädigt.“ Argument 2: „Der
+          Hausmeister hat gezählt: In diesem Monat sind zwei Kinder über Räder am Eingang gestolpert.“ Welches wiegt
+          schwerer? Begründe mit den drei Fragen und sag, was dir für ein sicheres Urteil fehlt.
         points:
-          - text: Ich nenne das Argument, das schwerer wiegt.
+          - text: Ich habe alle drei Fragen an beide Argumente gestellt.
             source: /ordnen/gewicht/#regel
-          - text: Ich beantworte, wie viele jedes Argument betrifft.
+          - text: Ich sage, welches schwerer wiegt, und warum.
             source: /ordnen/gewicht/#regel
-          - text: Ich sage, wie schwer die Folge ist und ob etwas belegt ist.
+          - text: Ich nenne, was noch nicht belegt ist.
             source: /ordnen/gewicht/#regel
         solution: |
-          Argument 1 wiegt schwerer. Es betrifft viele Kinder mit Rädern, und beschädigte Räder sind ärgerlich und
-          teuer. Argument 2 betrifft nur eine Person und nur etwas Schönes. Belegt ist keines, man könnte bei 1 aber
-          die beschädigten Räder zählen.
+          Argument 2 wiegt wohl schwerer: Es geht um Verletzungen und ist gezählt. Argument 1 betrifft mehr Kinder,
+          aber nur ihre Räder, und niemand hat nachgezählt. Sicherer wäre das Urteil mit einer Zählung der Schäden.

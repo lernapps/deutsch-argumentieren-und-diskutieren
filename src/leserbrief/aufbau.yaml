@@ -78,13 +78,13 @@ blocks:
         id: la-bezugssatz
         text: "Welcher erste Satz gibt den Bezug vollständig?"
         options:
-          - text: "Neulich habe ich in der Zeitung etwas über die neuen Ampeln gelesen."
+          - text: "In Ihrem Artikel „Ampel für alle“ im Anzeiger schreiben Sie, die Ampel sei zu teuer."
             correct: false
-            info: "Ohne Titel und Datum kann die Redaktion den Artikel nicht finden."
-          - text: "Ihr Artikel vom Dienstag über die Ampel war wirklich sehr interessant."
+            info: "Das Datum fehlt."
+          - text: "In Ihrem Artikel „Ampel für alle“ vom 12. März schreiben Sie, die Ampel sei zu teuer."
             correct: false
-            info: "Ein Tag ohne Datum und ohne Titel reicht nicht."
-          - text: "In Ihrem Artikel „Ampel für alle“ im Anzeiger vom 12. März schreiben Sie, sie sei zu teuer."
+            info: "Die Zeitung fehlt. Mehrere Zeitungen könnten so einen Artikel haben."
+          - text: "In Ihrem Artikel „Ampel für alle“ im Anzeiger vom 12. März nennen Sie die Ampel zu teuer."
             correct: true
             info: "Titel, Zeitung und Datum stehen da, dazu die Aussage, auf die der Brief antwortet."
         explanation: Titel, Zeitung und Datum gehören in den Bezug.
@@ -103,13 +103,13 @@ blocks:
         id: la-appell
         text: "Welcher Schluss ist ein Appell an die Lesenden?"
         options:
-          - text: "Deshalb halte ich die Ampel für nötig und werde dabei bleiben."
+          - text: "Die Stadt soll die Ampel noch in diesem Jahr an der Schule bauen."
             correct: false
-            info: "Das wiederholt die Meinung. Niemand wird zu etwas aufgerufen."
+            info: "Das ist eine Forderung: Sie sagt, was geschehen soll. Ein Appell ruft die Lesenden auf."
           - text: "Die Stadt hat in den letzten Jahren schon viele Ampeln gebaut."
             correct: false
             info: "Das ist eine Information, kein Aufruf."
-          - text: "Helfen Sie mit und sagen Sie im Rathaus, dass Sie die Ampel wollen!"
+          - text: "Sagen auch Sie im Rathaus, dass unsere Schule eine Ampel braucht."
             correct: true
             info: "Die Lesenden sollen selbst etwas tun."
         explanation: Ein Appell spricht die Lesenden direkt an.

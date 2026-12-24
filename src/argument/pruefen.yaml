@@ -42,6 +42,8 @@ blocks:
               "Zeigt Beispiel oder Beleg genau diese Begründung?",
               "Begründung: Der Weg ist sicherer. Beleg: Er kostet 2000 Euro.",
             ]
+      - type: text
+        text: "Auch Druck ist kein Grund: Wer droht, schmeichelt oder etwas verspricht, **überredet** nur."
       - type: definition
         term: Zirkel
         explanation: "Eine Begründung, die die These nur mit anderen Wörtern wiederholt. Sie dreht sich im Kreis."

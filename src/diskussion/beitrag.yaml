@@ -36,6 +36,16 @@ blocks:
           - ["Aufgreifen", "„Du sagst, der Brunnen kostet viel.“"]
           - ["Antworten", "„Der Förderverein hat angeboten, ihn zu bezahlen.“"]
           - ["Eigenes Argument", "„Außerdem braucht man dann weniger Plastikflaschen.“"]
+      - type: table
+        caption: So bringt ein Beitrag nicht weiter
+        header: [Fehler, Beispiel]
+        rowHeaders: true
+        rows:
+          - ["Nur wiederholen", "„Trotzdem ist der Brunnen gut.“"]
+          - ["Über etwas anderes reden", "„Die Bänke sind auch alt.“"]
+          - ["Die Person angreifen", "„Du bist ja immer dagegen.“"]
+      - type: text
+        text: "**Anknüpfen** heißt: Du nimmst einen Gedanken auf, den jemand gesagt hat, und führst ihn weiter."
       - type: note
         title: Typischer Fehler
         blocks:
@@ -51,7 +61,7 @@ blocks:
         items:
           - "Du meinst: keine Zeit."
           - "Die AG kann mittags sein."
-          - "Auch lernen Kleine von Großen."
+          - "Außerdem lernen Jüngere dazu."
         explanation: Erst zeigen, dass du zugehört hast, dann antworten, dann dein Grund.
       - type: vue-component
         id: bt-stoert
@@ -62,8 +72,8 @@ blocks:
           regeln: { data: arten-stoert }
           texte: { data: texte-stoert }
         examples:
-          accepted: [{ "seed": 1, "answer": { "zeile": 4, "regel": "anderes" } }]
-          rejected: [{ "seed": 1, "answer": { "zeile": 1, "regel": "anderes" } }]
+          accepted: [{ "seed": 1, "answer": { "zeile": 2, "regel": "persoenlich" } }]
+          rejected: [{ "seed": 1, "answer": { "zeile": 1, "regel": "persoenlich" } }]
       - type: vue-component
         id: bt-weiter
         component: Gespraechsszene
@@ -74,6 +84,20 @@ blocks:
         examples:
           accepted: [{ "seed": 1, "answer": { "satz": 0, "grund": 0 } }]
           rejected: [{ "seed": 1, "answer": { "satz": 1, "grund": 0 } }]
+      - type: single-choice
+        id: bt-anknuepfen
+        text: "Ada sagt: „Am Brunnen könnten alle ihre Flaschen füllen.“ Wer knüpft an?"
+        options:
+          - text: "Ben: „Ein Brunnen ist auf jeden Fall eine sehr gute Idee.“"
+            correct: false
+            info: "Ben lobt nur. Adas Gedanke wird nicht weitergeführt."
+          - text: "Cem: „Wenn alle füllen, brauchen wir ihn nah am Schulhof.“"
+            correct: true
+            info: "Cem nimmt das Füllen auf und führt es weiter zum Standort."
+          - text: "Dana: „Die Fenster im Flur müsste man auch mal putzen.“"
+            correct: false
+            info: "Dana wechselt das Thema."
+        explanation: "Anknüpfen führt den Gedanken der anderen Person weiter."
       - type: open-task
         id: bt-beitrag
         task: |
@@ -91,4 +115,4 @@ blocks:
             source: /diskussion/beitrag/#regel
         solution: |
           „Du meinst, ohne Note weiß man seinen Stand nicht. In einer Rückmeldung steht aber genau, was schon klappt
-          und was noch fehlt. Außerdem kann man damit weiterüben, zum Beispiel an den Stellen, die der Text nennt.“
+          und was noch fehlt. Außerdem kann man damit weiterüben, zum Beispiel: Steht dort „Deine Gründe fehlen“, übe ich beim nächsten Text das Begründen.“
