@@ -128,7 +128,9 @@ const props = defineProps<{
     falschSeite: string;
     falschPaar: string;
     falschWaage: string;
-    falschPruefen: string;
+    falschPruefenThese: string;
+    falschPruefenBegruendung: string;
+    falschPruefenBeispiel: string;
     falschSortieren: string;
     falschSortierenDruck: string;
     drohung: string;

@@ -9,7 +9,7 @@
     - "Du stellst dich doch sowieso nie an, Ben. Außerdem ist Wasser gesund, also brauchen wir ihn."
     - "Außerdem trinken mit einem Spender mehr Kinder genug, und das hilft ihnen beim Lernen."
   gruende:
-    - "Er löst das Problem mit der Schlange und bringt einen neuen Grund."
+    - "Er zeigt, wie man die Schlange vermeidet, und nennt einen Grund."
     - "Er zeigt, dass die Schlange Ben gar nicht betrifft."
     - "Er zeigt, dass Trinken mehr zählt als jede Schlange."
 - id: handy
@@ -23,7 +23,7 @@
   gruende:
     - "Er löst die Sorge um den Anruf und sagt, was man gewinnt."
     - "Er zeigt, dass die eigene Meinung stärker ist als der Anruf."
-    - "Er nimmt die Sorge ernst und findet so einen Ausweg."
+    - "Er nimmt die Sorge ernst und lässt deshalb vom Verbot ab."
 - id: garten
   frage: "Pia sagt: „In den Ferien vertrocknet der Schulgarten.“ Du bist für den Garten."
   hinweis: "Frag: Löst der Beitrag das Problem der Ferien?"
@@ -45,7 +45,7 @@
     - "Außerdem ist Radfahren gesund, und wer mit dem Rad kommt, ist morgens schon richtig wach."
     - "Stimmt, Parkplätze sind für viele wichtig. Dann bauen wir den Radweg besser irgendwann später."
   gruende:
-    - "Er vergleicht Parkplätze mit Sicherheit und fügt etwas Neues an."
+    - "Er zeigt, dass Sicherheit mehr wiegt, und fügt etwas Neues an."
     - "Er zeigt, dass gar keine Parkplätze wegfallen müssen."
     - "Er löst den Streit um die Parkplätze, indem man wartet."
 - id: buecherei

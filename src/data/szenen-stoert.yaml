@@ -68,7 +68,7 @@
   zeilen:
     - { wer: Lena, text: "Ein Wasserspender hilft, weil viele zu wenig trinken." }
     - { wer: Paul, text: "Die Wartung kostet aber jedes Jahr Geld." }
-    - { wer: Lena, text: "Schon, aber im Schulalltag kommen viele einfach nicht genug zum Trinken." }
+    - { wer: Lena, text: "Ich sage ja: Viele trinken im Schulalltag einfach viel zu wenig." }
     - { wer: Noor, text: "Wer könnte die Wartung denn bezahlen?" }
 - id: saatgut
   frage: "Ein Beitrag bringt die Diskussion nicht weiter. Tippe ihn an und sag, was die Person tut."

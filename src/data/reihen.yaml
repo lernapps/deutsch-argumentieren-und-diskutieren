@@ -53,8 +53,8 @@
         seite: contra,
         argumentId: ordnen-handy-1,
         gewicht: 3,
-        text: "Bei Stundenausfall können viele Kinder nur mit dem Handy sagen, dass sie früher heimgehen.",
-        warum: "Es betrifft viele, und es geht darum, ob Familien wissen, wo ihr Kind ist.",
+        text: "Eine Umfrage zeigt: Ohne Handy weiß bei Stundenausfall oft niemand, wo die Kinder sind.",
+        warum: "Es betrifft viele, es geht um die Sicherheit, und eine Umfrage belegt es.",
       }
     - {
         id: ordnen-handy-2,
@@ -62,8 +62,8 @@
         seite: contra,
         argumentId: ordnen-handy-2,
         gewicht: 2,
-        text: "Eine Befragung der Klassen zeigt: Einige Ältere üben in der Pause mit dem Handy Vokabeln.",
-        warum: "Es hilft beim Lernen, aber nur einigen.",
+        text: "Einige ältere Kinder üben vermutlich in der Pause mit dem Handy ab und zu ihre Vokabeln.",
+        warum: "Es hilft beim Lernen, aber nur einigen, und ein Beleg fehlt.",
       }
     - {
         id: ordnen-handy-3,
@@ -145,7 +145,7 @@
         argumentId: ordnen-start-2,
         gewicht: 2,
         text: "Der Unterricht würde nachmittags länger dauern, und viele müssten ihr Training aufgeben.",
-        warum: "Es betrifft viele, aber ein Beleg fehlt, und die Schule fällt nicht aus.",
+        warum: "Es betrifft viele, aber ein Beleg fehlt, und niemand verpasst Unterricht.",
       }
     - {
         id: ordnen-start-3,
@@ -176,8 +176,8 @@
         seite: pro,
         argumentId: ordnen-ranzen-1,
         gewicht: 3,
-        text: "Die schweren Ranzen drücken fast alle jeden Tag, und viele bekommen davon Rückenschmerzen.",
-        warum: "Es betrifft fast alle jeden Tag, und es geht um die Gesundheit.",
+        text: "Die Schulärztin sagt: Schwere Ranzen machen fast allen Kindern mit der Zeit Rückenschmerzen.",
+        warum: "Es betrifft fast alle, es geht um die Gesundheit, und eine Ärztin belegt es.",
       }
     - {
         id: ordnen-ranzen-2,
@@ -258,7 +258,7 @@
         seite: contra,
         argumentId: ordnen-radweg-1,
         gewicht: 3,
-        text: "Laut Plan wird die einzige Zufahrt so schmal, dass kein Rettungswagen mehr zur Schule kommt.",
+        text: "Laut Plan wird die einzige Zufahrt so schmal, dass ein Rettungswagen kaum noch zur Schule kommt.",
         warum: "Es geht im Notfall um das Leben aller, und der Plan belegt es.",
       }
     - {

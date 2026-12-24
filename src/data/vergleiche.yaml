@@ -53,7 +53,7 @@
 - id: s-wasser
   stufe: stark
   frage: "Soll es mehr Trinkwasser geben?"
-  a: "Wer zu wenig trinkt, bekommt oft Kopfweh und lernt schlechter. Das trifft laut Schulärztin Kinder in jeder Klasse."
+  a: "Die Schulärztin sagt: In jeder Klasse trinken Kinder zu wenig, bekommen oft Kopfweh und lernen schlechter."
   b: "Die Schulärztin sagt, dass in jeder Klasse Kinder zu wenig trinken und dann trockene Lippen haben."
   staerker: a
   entscheidet: folge

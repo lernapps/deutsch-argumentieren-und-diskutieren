@@ -35,7 +35,9 @@
   falschSeite: "Feld {slot}: „{text}“ spricht für die andere Seite. Frag: Passt der Satz zu dem, was du meinst?"
   falschPaar: "Feld {slot}: „{text}“ zeigt etwas anderes als deine Begründung. Frag: Sieht man daran, dass genau diese Begründung stimmt?"
   falschWaage: "Lies noch einmal: „{text}“ Frag: Macht dieser Grund Lust, dafür zu stimmen, oder dagegen?"
-  falschPruefen: "Prüf der Reihe nach: Ist die These eine Meinung? Passt die Begründung zu ihr und antwortet auf „Warum?“ Erst danach: Zeigt das Beispiel oder der Beleg genau diese Begründung?"
+  falschPruefenThese: "Die These ist eine Meinung zur Frage, daran liegt es nicht. Frag beim nächsten Teil: Antwortet er auf „Warum?“ und passt er zu dieser These?"
+  falschPruefenBegruendung: "An der Begründung liegt es nicht, sie antwortet auf „Warum?“. Prüf die anderen Teile: Ist die These eine Meinung? Zeigt der letzte Satz genau diese Begründung?"
+  falschPruefenBeispiel: "Der letzte Satz gehört zum Thema. Der Fehler liegt davor: Ist die These eine Meinung? Nennt die Begründung wirklich einen Grund für sie?"
   falschSortierenDruck: "Schau dir „{text}“ noch einmal an. Frag: Nennt der Satz einen Grund, oder macht er nur Druck?"
   falschSortieren: "So viele Sätze passen noch nicht: {anzahl}. Schau zuerst auf „{text}“. These: Was meine ich? Begründung: Warum, ganz allgemein? Beispiel: ein erzählter Fall. Beleg: Er sagt, woher man es weiß."
   drohung: Der Satz droht. Er sagt nicht, warum.

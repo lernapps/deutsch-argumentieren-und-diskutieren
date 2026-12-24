@@ -124,7 +124,9 @@ export interface Texte {
   falschSeite: string;
   falschPaar: string;
   falschWaage: string;
-  falschPruefen: string;
+  falschPruefenThese: string;
+  falschPruefenBegruendung: string;
+  falschPruefenBeispiel: string;
   falschSortieren: string;
   /** sortieren ohne Beispiele: Grund oder Druck. */
   falschSortierenDruck: string;
@@ -538,7 +540,11 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   if (task.modus === "pruefen") {
     const slot = answer["slot"] as Slot;
     if (slot === task.fehler) return undefined;
-    return fuellen(t.falschPruefen, { slot: slotName(t, slot), frage: slotFrage(t, slot) });
+    return slot === "these"
+      ? t.falschPruefenThese
+      : slot === "begruendung"
+        ? t.falschPruefenBegruendung
+        : t.falschPruefenBeispiel;
   }
   if (task.modus === "sortieren") {
     const b = task.karten.find((x) => answer[x.id] !== sortenVon(task.typen, x.typ));

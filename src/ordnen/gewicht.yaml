@@ -1,12 +1,11 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wie schwer wiegt ein Argument?
-description: Zwei Argumente mit drei Fragen vergleichen und auf die Waage legen.
+description: Mit drei Fragen prüfen, wie schwer ein Argument wiegt.
 competencies: [argumente-ordnen]
 scope: |
   Drei Fragen zeigen, wie schwer ein Argument wiegt: Wie viele betrifft es? Wie schwer wiegt die Folge (Gesundheit und
   Lernen wiegen schwerer als etwas Schönes oder Lustiges)? Ist es belegt? Wie stark ein Argument ist, bleibt eine
   Abwägung. Nur ein vollständiges Argument mit Begründung bekommt ein Gewicht; Beispiel oder Beleg stützen es.
-  Auf der Waage steht jedes Argument auf der Seite, für die es spricht, pro oder contra.
 blocks:
   - type: section
     id: einstieg
@@ -21,7 +20,7 @@ blocks:
             info: "Viele sind betroffen, und es geht um die Sicherheit."
           - text: "Mit einem Zebrastreifen hätte unsere Straße so ein Zeichen wie die Nachbarstraße."
             correct: false
-            info: "Das ist schön, aber niemand leidet, wenn es fehlt."
+            info: "Ein Zeichen wie nebenan ändert nichts daran, ob jemandem etwas passiert."
           - text: "Ein Zebrastreifen würde einigen Anwohnern den Weg zum Bäcker verkürzen."
             correct: false
             info: "Das hilft nur wenigen. Frag: Wie viele betrifft es?"
@@ -104,7 +103,7 @@ blocks:
           rejected: [{ "seed": 1, "answer": { "staerker": "b", "frage": "folge" } }]
       - type: matching
         id: og-drei
-        text: "Frage: Soll die Bücherei länger öffnen? Lege jedes Argument auf die Waage: Wie schwer ist es?"
+        text: "Frage: Soll die Bücherei länger öffnen? Ordne jedem Argument sein Gewicht zu."
         pairs:
           - left: "Die Bücherei hat gezählt: Jede Woche stehen etwa zwölf Kinder vor der geschlossenen Tür."
             right: "mittel"

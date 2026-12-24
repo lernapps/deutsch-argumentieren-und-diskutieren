@@ -61,7 +61,7 @@ blocks:
         items:
           - "Du meinst: keine Zeit."
           - "Die AG kann mittags sein."
-          - "Außerdem lernen Jüngere dazu."
+          - "Dort lernen auch Jüngere viel."
         explanation: Erst zeigen, dass du zugehört hast, dann antworten, dann dein Grund.
       - type: vue-component
         id: bt-stoert
@@ -91,7 +91,7 @@ blocks:
           - text: "Ben: „Ein Brunnen ist auf jeden Fall eine sehr gute Idee.“"
             correct: false
             info: "Ben lobt nur. Adas Gedanke wird nicht weitergeführt."
-          - text: "Cem: „Wenn alle füllen, brauchen wir ihn nah am Schulhof.“"
+          - text: "Cem: „Wenn alle füllen, sollte er nah beim Schulhof stehen.“"
             correct: true
             info: "Cem nimmt das Füllen auf und führt es weiter zum Standort."
           - text: "Dana: „Die Fenster im Flur müsste man auch mal putzen.“"
@@ -115,4 +115,4 @@ blocks:
             source: /diskussion/beitrag/#regel
         solution: |
           „Du meinst, ohne Note weiß man seinen Stand nicht. In einer Rückmeldung steht aber genau, was schon klappt
-          und was noch fehlt. Außerdem kann man damit weiterüben, zum Beispiel: Steht dort „Deine Gründe fehlen“, übe ich beim nächsten Text das Begründen.“
+          und was noch fehlt. Außerdem kann man damit weiterüben, zum Beispiel: Steht dort ‚Deine Gründe fehlen‘, übe ich beim nächsten Text das Begründen.“
