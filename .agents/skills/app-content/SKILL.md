@@ -37,7 +37,11 @@ Gegenargument, Entkräftung. Überredung wird nur wiederholt (E08).
 - Baukasten (`Argumentbaukasten`, K-10): `sortieren` (mit `beleg`), `stecken`, `pruefen`, `waage`, `vergleichen`,
   `ordnen`, `entkraeften`. Daten `src/data/streitfragen.yaml`, Texte `baukasten-texte.yaml`. Je Argument genau ein
   Beispiel oder Beleg; je Seite mindestens zwei Argumente.
-- `Gespraechsszene` (`finden`): diskussion/beitrag.
+- `Gespraechsszene` (Kopie aus E08): `finden` in diskussion/entkraeften (`szenen-antwort`, `arten-antwort`) und
+  beitrag (`szenen-stoert`, `arten-stoert`), `weiter` in beitrag (`szenen-beitrag`). Texte `texte-stoert`,
+  `texte-antwort`. Weitere Daten des Baukastens: `vergleiche.yaml` (vergleichen), `reihen.yaml` (ordnen; gewicht
+  3, 2, 1). Die Beispielantworten (`examples`) gelten für seed 1 und ändern sich, wenn Daten dazukommen.
+- Die Sortieraufgabe (`ordering`) wird auf dem Handy sehr schmal: nur kurze Einträge.
 - Fragen der Runtime (single-choice usw.): die richtige Option wechselt den Platz; Ablenker aus demselben Satz.
 - `open-task`: eigene Sätze und Texte.
 
@@ -54,7 +58,9 @@ und Fachleute sind erfunden und so formuliert, dass sie keine Tatsachen über di
 
 1. Ordner `src/<kapitel>/` mit `chapter.yaml`, in `app.yaml` eintragen.
 2. Seiten nach „Content structure“; Streitfragen nur in `streitfragen.yaml`.
-3. `npx vp build`, `npx --no -- lernapps check`, commit.
+3. 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie Skill
+   `lernapps-explainer-self-assessment` sagt.
+4. `npx vp test`, `npx vp build`, `npx --no -- lernapps check`, commit.
 
 ## Rules learned from mistakes
 
