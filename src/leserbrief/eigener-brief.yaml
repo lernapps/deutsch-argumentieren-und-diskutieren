@@ -1,0 +1,114 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Dein eigener Leserbrief
+description: Einen Zeitungsartikel lesen, Position wählen, Argumente stecken und ordnen und selbst schreiben.
+competencies: [leserbrief]
+scope: |
+  Ein Artikel berichtet: Die Stadt plant einen Radweg vor der Schule, dafür fallen zwanzig Parkplätze weg. Die Kinder
+  wählen eine Position, stecken ein Argument, ordnen die Argumente steigernd und schreiben einen Leserbrief mit
+  Bezug, Position, Argumenten und Forderung oder Appell. Beide Positionen sind gleich gut möglich.
+blocks:
+  - type: section
+    id: einstieg
+    title: Der Artikel
+    blocks:
+      - type: text
+        text: |
+          **Stadtbote, 14. April: „Radweg vor der Schule geplant“**
+
+          Die Stadt will vor der Schule einen Radweg bauen. Dafür fallen zwanzig Parkplätze weg. Die Bauzeit soll
+          sechs Wochen dauern. Einige Läden sorgen sich um ihre Kundschaft, der Elternrat begrüßt den Plan.
+      - type: single-choice
+        id: eb-worum
+        text: Worauf muss dein Leserbrief antworten?
+        options:
+          - text: Auf den Streit zwischen Läden und Elternrat um die Kundschaft.
+            correct: false
+            info: "Der Streit kommt im Artikel vor, aber du nimmst zum Plan Stellung, nicht zum Streit der anderen."
+          - text: Auf den Plan der Stadt, vor der Schule einen Radweg zu bauen.
+            correct: true
+            info: "Der Plan ist der Anlass. Zu ihm nimmst du Stellung, dafür oder dagegen."
+          - text: Auf die Frage, ob zwanzig Parkplätze überhaupt viel sind.
+            correct: false
+            info: "Das kann ein Argument werden, ist aber nicht der Anlass."
+        explanation: Ein Leserbrief nimmt zu einem Anlass Stellung.
+  - type: section
+    id: regel
+    title: Position wählen, dann planen
+    blocks:
+      - type: text
+        text: |
+          Erst wählst du deine Position: dafür oder dagegen. Dann baust du Argumente wie in Kapitel 1 und ordnest
+          sie wie in Kapitel 2 steigernd. Die Gegenseite hat auch Argumente. Du übst hier beide Seiten.
+  - type: section
+    id: uebung
+    title: Planen
+    blocks:
+      - type: vue-component
+        id: eb-stecken
+        component: Argumentbaukasten
+        props:
+          modus: stecken
+          frage: radweg
+          seiteVorgeben: true
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            [
+              {
+                "seed": 1,
+                "answer":
+                  { "these": "these-contra", "begruendung": "radweg-contra2-b", "beispiel": "radweg-contra2-e" },
+              },
+            ]
+          rejected:
+            [
+              {
+                "seed": 1,
+                "answer":
+                  { "these": "these-contra", "begruendung": "radweg-contra2-e", "beispiel": "radweg-contra2-b" },
+              },
+            ]
+      - type: vue-component
+        id: eb-ordnen
+        component: Argumentbaukasten
+        props:
+          modus: ordnen
+          frage: ordnen-radweg
+          anzahl: 3
+          streitfragen: { data: reihen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            [{ "seed": 1, "answer": { "1": "ordnen-radweg-4", "2": "ordnen-radweg-2", "3": "ordnen-radweg-1" } }]
+          rejected:
+            [{ "seed": 1, "answer": { "1": "ordnen-radweg-1", "2": "ordnen-radweg-2", "3": "ordnen-radweg-4" } }]
+      - type: open-task
+        id: eb-brief
+        task: |
+          Schreib deinen Leserbrief zum Artikel „Radweg vor der Schule geplant“ (Stadtbote, 14. April), mit Betreff,
+          Anrede und Gruß. Wähl deine Seite und bring zwei oder drei Argumente. Unterschreib mit „Alex Muster“.
+        points:
+          - text: Mein Brief nennt Titel, Zeitung und Datum des Artikels.
+            source: /leserbrief/aufbau/#regel
+          - text: Meine Position ist klar, die Argumente haben Begründungen und steigen an.
+            source: /ordnen/steigern/#regel
+          - text: Am Schluss steht eine Forderung oder ein Appell.
+            source: /leserbrief/aufbau/#regel
+          - text: Der Ton ist sachlich, mit Betreff, Anrede und Gruß.
+            kind: form
+          - text: Ich habe geprüft, ob die Gegenseite ein starkes Argument hat.
+            source: /leserbrief/eigener-brief/#regel
+        solution: |
+          Betreff: Ihr Artikel zum Radweg
+
+          Sehr geehrte Redaktion,
+
+          in Ihrem Artikel „Radweg vor der Schule geplant“ im Stadtboten vom 14. April berichten Sie über den Plan der
+          Stadt. Ich bin dafür. Zunächst kämen dann mehr Kinder mit dem Rad. Vor allem aber wären sie auf einem eigenen
+          Weg sicherer: Hier überholen Autos Räder oft zu eng. Die Läden haben eine berechtigte Sorge, deshalb sollten
+          Parkplätze hinter dem Supermarkt ausgeschildert werden. Bitte beschließen Sie den Radweg noch vor den Ferien.
+
+          Mit freundlichen Grüßen
+
+          Alex Muster

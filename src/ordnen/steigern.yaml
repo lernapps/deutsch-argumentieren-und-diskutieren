@@ -62,8 +62,10 @@ blocks:
           streitfragen: { data: reihen }
           texte: { data: baukasten-texte }
         examples:
-          accepted: [{ "seed": 1, "answer": { "1": "ordnen-start-4", "2": "ordnen-start-2", "3": "ordnen-start-1" } }]
-          rejected: [{ "seed": 1, "answer": { "1": "ordnen-start-1", "2": "ordnen-start-2", "3": "ordnen-start-4" } }]
+          accepted:
+            [{ "seed": 1, "answer": { "1": "ordnen-ranzen-4", "2": "ordnen-ranzen-2", "3": "ordnen-ranzen-1" } }]
+          rejected:
+            [{ "seed": 1, "answer": { "1": "ordnen-ranzen-1", "2": "ordnen-ranzen-2", "3": "ordnen-ranzen-4" } }]
       - type: vue-component
         id: os-ordnen4
         component: Argumentbaukasten
@@ -78,7 +80,7 @@ blocks:
               {
                 "seed": 1,
                 "answer":
-                  { "1": "ordnen-start-4", "2": "ordnen-start-3", "3": "ordnen-start-2", "4": "ordnen-start-1" },
+                  { "1": "ordnen-ranzen-4", "2": "ordnen-ranzen-3", "3": "ordnen-ranzen-2", "4": "ordnen-ranzen-1" },
               },
             ]
           rejected:
@@ -86,7 +88,7 @@ blocks:
               {
                 "seed": 1,
                 "answer":
-                  { "1": "ordnen-start-1", "2": "ordnen-start-2", "3": "ordnen-start-4", "4": "ordnen-start-3" },
+                  { "1": "ordnen-ranzen-1", "2": "ordnen-ranzen-2", "3": "ordnen-ranzen-4", "4": "ordnen-ranzen-3" },
               },
             ]
       - type: single-choice

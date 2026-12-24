@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: der sachliche Brief und die sachliche E-Mail."
+recap: deutsch/formeller-brief
+scope: |
+  Kurze Wiederholung: Ein sachlicher Brief und eine sachliche E-Mail haben Betreff, Anrede, Text und Grußformel.
+  Der Ton ist sachlich: Sie-Form, Bitten statt Befehle, keine Umgangssprache.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? **Sachlicher Brief und E-Mail:** Ich kann einen sachlichen Brief oder eine E-Mail mit
+      Betreff, Anrede und Grußformel schreiben.
+  - type: table
+    caption: Die Teile einer sachlichen E-Mail
+    header: [Teil, Beispiel]
+    rowHeaders: true
+    rows:
+      - ["Betreff", "Fahrradständer fehlen"]
+      - ["Anrede", "Sehr geehrte Frau Winter,"]
+      - ["Text", "am Hintereingang finden viele Räder keinen Platz."]
+      - ["Grußformel und Name", "Mit freundlichen Grüßen / Alex Muster"]
+  - type: text
+    text: |
+      Nach der Anrede steht ein Komma, und es geht klein weiter. Nach Betreff und Grußformel steht kein Punkt. Der
+      Ton bleibt sachlich: „Sie“-Form, eine Bitte statt eines Befehls, keine Umgangssprache.

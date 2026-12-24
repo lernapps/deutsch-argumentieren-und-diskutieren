@@ -247,3 +247,44 @@
         text: "Wandas Tante findet Schulranzen chic.",
         warum: "Es ist nur ein Geschmack.",
       }
+- id: ordnen-radweg
+  frage: "Soll die Stadt vor der Schule einen Radweg bauen?"
+  pro: "Die Stadt soll vor der Schule einen Radweg bauen."
+  contra: "Die Stadt soll vor der Schule keinen Radweg bauen."
+  bausteine:
+    - {
+        id: ordnen-radweg-1,
+        typ: begruendung,
+        seite: contra,
+        argumentId: ordnen-radweg-1,
+        gewicht: 3,
+        text: "Im Plan der Stadt steht: Für den Weg muss die einzige Zufahrt für den Rettungswagen zur Schule schmaler werden.",
+        warum: "Es geht im Notfall um das Leben aller in der Schule, und der Plan belegt es.",
+      }
+    - {
+        id: ordnen-radweg-2,
+        typ: begruendung,
+        seite: contra,
+        argumentId: ordnen-radweg-2,
+        gewicht: 2,
+        text: "Während der Bauzeit kommen viele Kinder wochenlang schlechter zur Schule.",
+        warum: "Es betrifft viele, aber nur eine Zeit lang, und ein Beleg fehlt.",
+      }
+    - {
+        id: ordnen-radweg-3,
+        typ: begruendung,
+        seite: contra,
+        argumentId: ordnen-radweg-3,
+        gewicht: 1,
+        text: "Der Bäcker gegenüber verliert vielleicht einen Parkplatz.",
+        warum: "Es betrifft nur einen Laden, und es ist nicht sicher.",
+      }
+    - {
+        id: ordnen-radweg-4,
+        typ: begruendung,
+        seite: contra,
+        argumentId: ordnen-radweg-4,
+        gewicht: 1,
+        text: "Ich mag den Geruch von frischem Asphalt nicht.",
+        warum: "Es geht nur um eine Person.",
+      }
