@@ -62,8 +62,8 @@ damit der Einwand nicht einfach stehen bleibt.
 
 - **Entkräften**: So auf ein Gegenargument antworten, dass es danach weniger oder gar nicht mehr zählt.
 
-Ada wiederholt, wie schön sie das Tier findet. Cem antwortet auf genau das Problem und nimmt ihm so die Kraft: Er
-**entkräftet** das Gegenargument. Welchen Weg du nimmst, hängt davon ab, was du ehrlich sagen kannst:
+Ada wiederholt, wie schön sie das Tier findet. Cem antwortet auf genau das Problem, nennt einen Ausweg und nimmt
+ihm so die Kraft: Er **entkräftet** das Gegenargument. Welchen Weg du nimmst, hängt davon ab, was du ehrlich sagen kannst:
 
 Drei Wege, ein Gegenargument zu entkräften:
 - Weg | Beispiel
@@ -87,13 +87,13 @@ Danach machst du mit einem eigenen Argument weiter, damit wieder dein Grund im G
 
 ### Aufgabe ek-raten
 
-- Aufgabe: Ada und Cem sind beide für das Tier. Was bleibt von Bens Sorge übrig?
+- Aufgabe: Ada und Cem sind beide für das Tier. Wessen Antwort lässt Bens Sorge bestehen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nach Cems Antwort bleibt sie ganz, denn er lobt das Tier mit keinem Wort. – Lob ändert nichts am Wochenende. Cem spricht genau davon.
-  - ✗ Nach beiden Antworten bleibt sie ganz, denn Ben hat mit dem Wochenende recht. – Dass es ein Wochenende gibt, stimmt. Cem zeigt aber, wie das Tier dann versorgt ist.
-  - ✓ Nach Adas Antwort bleibt sie ganz, denn am Wochenende ist das Tier weiter allein. – Ada sagt, was für das Tier spricht, aber nichts zum Wochenende.
-- Lösung: Nach Adas Antwort bleibt sie ganz, denn am Wochenende ist das Tier weiter allein.
+  - ✗ Cems Antwort, denn Cem lobt das Tier darin mit keinem einzigen Wort. – Lob ändert nichts am Wochenende. Cem spricht genau davon.
+  - ✗ Beide Antworten, denn Ben hat mit dem Wochenende ja einfach recht. – Dass es ein Wochenende gibt, stimmt. Cem zeigt aber, wie das Tier dann versorgt ist.
+  - ✓ Adas Antwort, denn am Wochenende ist das Tier danach weiter allein. – Ada sagt, was für das Tier spricht, aber nichts zum Wochenende.
+- Lösung: Adas Antwort, denn am Wochenende ist das Tier danach weiter allein.
 - Erklärung: Eine Antwort hilft nur, wenn sie das trifft, was gesagt wurde.
 - Link: [../?via=tutor#ek-raten](../?via=tutor#ek-raten)
 
@@ -109,9 +109,9 @@ Danach machst du mit einem eigenen Argument weiter, damit wieder dein Grund im G
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Pia: „Der Schulgarten vertrocknet in den Sommerferien.“ - Rui: „Die Ferienbetreuung ist jeden Tag im Haus und kann gießen.“ - Sam: „Ein Garten wäre auch gut für die Bienen.“ - Pia: „Also wird aus dem Garten sowieso nichts.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Rui: „Die Ferienbetreuung ist jeden Tag im Haus und kann gießen.“ (Sie nennt einen Ausweg.)
   - Nr. 2: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Eli: „Später anfangen geht nicht, weil dann kein Bus mehr fährt.“ - Fin: „Laut Fahrplan fährt noch ein Bus um Viertel nach acht.“ - Gül: „Ich bin morgens immer furchtbar müde.“ - Eli: „Ich bleibe dabei, ich bin dagegen.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Fin: „Laut Fahrplan fährt noch ein Bus um Viertel nach acht.“ (Sie zeigt, dass es nicht stimmt.)
-  - Nr. 3: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Hana: „Der Radweg nimmt dem Bäcker einen Parkplatz weg.“ - Ivo: „Das finden seine Kunden sicher ärgerlich.“ - Jule: „Beim Bäcker gibt es übrigens die besten Brötchen.“ - Kim: „Der sichere Schulweg von 300 Kindern ist doch mehr wert als ein Parkplatz.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Kim: „Der sichere Schulweg von 300 Kindern ist doch mehr wert als ein Parkplatz.“ (Sie zeigt, dass es weniger wiegt.)
+  - Nr. 3: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Hana: „Der Radweg nimmt dem Bäcker einen Parkplatz weg.“ - Ivo: „Das finden die Kunden, die mit dem Auto kommen, sicher ziemlich ärgerlich.“ - Jule: „Beim Bäcker gibt es übrigens die besten Brötchen weit und breit, finde ich.“ - Kim: „Der sichere Schulweg von 300 Kindern ist doch mehr wert als ein Parkplatz.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Kim: „Der sichere Schulweg von 300 Kindern ist doch mehr wert als ein Parkplatz.“ (Sie zeigt, dass es weniger wiegt.)
   - Nr. 4: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Lio: „Die Bücherei mittags zu öffnen bringt nichts, weil niemand kommt.“ - Mo: „Ich bin mittags lieber draußen auf dem Hof.“ - Nia: „In der Probewoche wurden jeden Mittag etwa 25 Kinder gezählt.“ - Ole: „Neue Bücher sind außerdem ziemlich teuer.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Nia: „In der Probewoche wurden jeden Mittag etwa 25 Kinder gezählt.“ (Sie zeigt, dass es nicht stimmt.)
-  - Nr. 5: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Tara: „Ohne Handy kann man in der Pause nicht das Wetter nachsehen.“ - Uwe: „Das nervt wirklich.“ - Vera: „Das ist ein kleiner Nachteil. Dass wieder alle miteinander reden, zählt viel mehr.“ - Tara: „Ich finde Handys in der Pause eben praktisch.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Vera: „Das ist ein kleiner Nachteil. Dass wieder alle miteinander reden, zählt viel mehr.“ (Sie zeigt, dass es weniger wiegt.)
+  - Nr. 5: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Tara: „Ohne Handy kann man in der Pause nicht das Wetter nachsehen.“ - Uwe: „Das nervt wirklich alle, die ohne Jacke auf den Hof gegangen sind.“ - Vera: „Das ist ein kleiner Nachteil. Dass wieder alle miteinander reden, zählt viel mehr.“ - Tara: „Ich finde Handys in der Pause eben praktisch.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Vera: „Das ist ein kleiner Nachteil. Dass wieder alle miteinander reden, zählt viel mehr.“ (Sie zeigt, dass es weniger wiegt.)
   - Nr. 6: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Ada: „Ein Wasserspender ist eine gute Idee.“ - Ben: „Aber davor gäbe es in jeder Pause eine lange Schlange.“ - Cem: „Dann stellen wir zwei auf, an jedem Ende des Flurs einen.“ - Dana: „Außerdem schmeckt Wasser aus dem Spender vielen besser.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Cem: „Dann stellen wir zwei auf, an jedem Ende des Flurs einen.“ (Sie nennt einen Ausweg.)
 
 ### Aufgabe ek-stecken
@@ -184,7 +184,7 @@ Danach machst du mit einem eigenen Argument weiter, damit wieder dein Grund im G
 
 ### Aufgabe ek-eigene
 
-- Aufgabe: Die Schule will das Radfahren auf dem Hof verbieten. Du bist dagegen. In der Versammlung sagt Herr Brandt: „Das ist zu gefährlich. Die Kleinen rennen überall herum.“ Du hast zwei Notizen (ausgedacht): - Der Hausmeister hat im letzten Jahr keinen Unfall mit einem Rad aufgeschrieben. - Am Rand des Hofs führt ein Weg zu den Ständern, auf dem niemand spielt. Schreib oder sprich deine Antwort an Herrn Brandt und danach ein eigenes Argument. Schreib dann für dich auf, was die Notiz des Hausmeisters **nicht** beweist.
+- Aufgabe: Die Schule will das Radfahren auf dem Hof verbieten. Du bist dagegen. In der Versammlung sagt der Lehrer Herr Brandt: „Das ist zu gefährlich. Die Kleinen rennen überall herum.“ Du hast zwei Notizen (ausgedacht): - Der Hausmeister hat im letzten Jahr keinen Unfall mit einem Rad aufgeschrieben. - Am Rand des Hofs führt ein Weg zu den Ständern, auf dem niemand spielt. Schreib oder sprich deine Antwort an Herrn Brandt und danach ein eigenes Argument. Schreib dann für dich auf, was die Notiz des Hausmeisters **nicht** beweist.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich nehme die Sorge um die Kleinen ernst und antworte darauf, zum Beispiel mit dem Weg am Rand als Ausweg. Quelle: [/diskussion/entkraeften/#regel](../../../diskussion/entkraeften/#regel)

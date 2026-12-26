@@ -66,7 +66,7 @@ Mika
 ### Prüfen mit fünf Fragen
 
 Eine Redaktion liest nicht nur den Grund. Sie merkt auch, ob sie weiß, worum es geht, ob jemand sachlich bleibt
-und was am Ende verlangt wird. Wer sich beschimpft fühlt, hört auf keinen Grund mehr. Deshalb prüfst du einen
+und was am Ende verlangt wird. Wer flapsig schreibt, wird weniger ernst genommen. Deshalb prüfst du einen
 Brief Teil für Teil:
 
 Prüffragen für einen Leserbrief:
@@ -83,9 +83,9 @@ Prüffragen für einen Leserbrief:
 
 - Aufgabe `lp-maengel` (unten)
 
-- Aufgabe `lp-reihenfolge` (unten)
-
 - Aufgabe `lp-schluss` (unten)
+
+- Aufgabe `lp-reihenfolge` (unten)
 
 ### Robin bittet um Rat
 
@@ -118,6 +118,18 @@ Prüffragen für einen Leserbrief:
 - Erklärung: Bezug, Ton, Reihenfolge und Schluss müssen verbessert werden.
 - Link: [../?via=tutor#lp-maengel](../?via=tutor#lp-maengel)
 
+### Aufgabe lp-schluss
+
+- Aufgabe: Welcher Schluss passt zu Mikas Brief?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Stadt sollte dafür sorgen, dass die Busse in der Bauzeit früher fahren. – Eine klare Forderung, die auf das Problem der Verspätungen antwortet.
+  - ✗ Die Stadt sollte auf der Baustelle bitte leisere Bagger für die Arbeit einsetzen. – Das antwortet nur auf den Lärm. Die Verspätungen bleiben.
+  - ✗ Alle sollten einmal gründlich darüber nachdenken, wie man Baustellen plant. – Das klingt nach Appell, aber niemand weiß, was nun geschehen soll.
+- Lösung: Die Stadt sollte dafür sorgen, dass die Busse in der Bauzeit früher fahren.
+- Erklärung: Der Schluss sagt, was geschehen soll.
+- Link: [../?via=tutor#lp-schluss](../?via=tutor#lp-schluss)
+
 ### Aufgabe lp-reihenfolge
 
 - Aufgabe: So könnte Mikas Brief überarbeitet aussehen. Bring die Sätze in die richtige Reihenfolge. Die Argumente sollen sich steigern.
@@ -126,21 +138,9 @@ Prüffragen für einen Leserbrief:
 - Erklärung: Erst Bezug, dann Position. Der Lärm stört nur manche, die Verspätungen treffen viele und das Lernen. Deshalb stehen sie zuletzt vor der Forderung.
 - Link: [../?via=tutor#lp-reihenfolge](../?via=tutor#lp-reihenfolge)
 
-### Aufgabe lp-schluss
-
-- Aufgabe: Welcher Schluss passt zu Mikas Brief?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Stadt sollte dafür sorgen, dass die Busse in der Bauzeit früher fahren. – Eine höfliche, klare Forderung, die auf das Problem antwortet.
-  - ✗ Ich finde, dass Baustellen allgemein etwas Unangenehmes sind. – Eine Meinung über Baustellen. Sie fordert nichts und passt nicht zu den Kindern.
-  - ✗ Also echt, so eine Baustelle braucht wirklich kein Mensch. – Wieder Umgangssprache, und es wird nichts gefordert.
-- Lösung: Die Stadt sollte dafür sorgen, dass die Busse in der Bauzeit früher fahren.
-- Erklärung: Der Schluss sagt, was geschehen soll.
-- Link: [../?via=tutor#lp-schluss](../?via=tutor#lp-schluss)
-
 ### Aufgabe lp-verbessern
 
-- Aufgabe: Robin zeigt dir einen Brief, bevor er an den Anzeiger geht (ausgedacht): „Sehr geehrte Redaktion, in Ihrem Artikel ‚Hallenbad soll sonntags schließen‘ im Anzeiger vom 2. Februar schreiben Sie, dass die Stadt so Geld sparen will. Das halte ich für falsch. Das Bad darf sonntags nicht schließen, weil man ein Bad sonntags einfach nicht schließen darf. Viele haben nur sonntags Zeit: In einer Umfrage des Schwimmvereins sagten das 80 von 120 Mitgliedern. Wer so etwas plant, kann wohl selbst nicht schwimmen. Mit freundlichen Grüßen Robin“ Schreib Robin, was gelungen ist und was anders werden muss. Formuliere neu, was du ändern würdest.
+- Aufgabe: Robin zeigt dir einen Brief, bevor er an den Anzeiger geht (ausgedacht): **Betreff:** Hallenbad am Sonntag Sehr geehrte Redaktion, in Ihrem Artikel „Hallenbad soll sonntags schließen“ im Anzeiger vom 2. Februar schreiben Sie, dass die Stadt so Geld sparen will. Das halte ich für falsch. Das Bad darf sonntags nicht schließen, weil man ein Bad sonntags einfach nicht schließen darf. Viele haben nur sonntags Zeit: In einer Umfrage des Schwimmvereins sagten das 80 von 120 Mitgliedern. Wer so etwas plant, kann wohl selbst nicht schwimmen. Mit freundlichen Grüßen Robin Schreib Robin, was gelungen ist und was anders werden muss. Formuliere neu, was du ändern würdest.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Gelungen: Der Bezug ist vollständig, und die Umfrage belegt, dass viele nur sonntags Zeit haben. Quelle: [/leserbrief/pruefen/#regel](../../../leserbrief/pruefen/#regel)

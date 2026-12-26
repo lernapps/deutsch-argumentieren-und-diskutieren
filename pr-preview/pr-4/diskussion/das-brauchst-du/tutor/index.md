@@ -43,8 +43,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Gesprächsregeln, Zuhören und eine Meinung mündlich begründen.
 
-Gleich diskutierst du mit Leuten, die anderer Meinung sind. Damit daraus kein Streit wird, in dem alle durcheinander
-reden, brauchst du die **Gesprächsregeln**, das **aktive Zuhören** und das **mündliche Begründen** deiner Meinung.
+Gleich diskutierst du mit Leuten, die anderer Meinung sind. Damit daraus kein Streit wird, in dem alle durcheinanderreden,
+brauchst du die **Gesprächsregeln**, das **aktive Zuhören** und das **mündliche Begründen** deiner Meinung.
 Kannst du das schon?
 
 Drei Dinge, die du hier brauchst:

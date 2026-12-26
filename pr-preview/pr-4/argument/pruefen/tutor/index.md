@@ -161,7 +161,7 @@ schmeichelt oder etwas verspricht, nennt übrigens gar keinen Grund, sondern **�
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Begründung sagt nur mit anderen Worten, was schon die These sagt. – Die These will ein Klassentier, die Begründung nennt, was man dabei lernt. Das ist etwas Neues.
-  - ✗ Eine Tierärztin ist keine Fachperson für Fragen rund um Tiere. – Doch, eine Tierärztin kennt sich mit Tieren aus. Das Problem liegt woanders.
+  - ✗ Der Beleg erzählt nur einen einzelnen Fall und ist deshalb bloß ein Beispiel. – Er sagt, was für Hamster allgemein gilt, und wer das sagt. Das Problem liegt woanders.
   - ✓ Der Beleg handelt von Hamstern, zeigt aber nichts über Verantwortung. – Gleiches Thema, falsche Stelle: Dass Hamster tagsüber schlafen, sagt nichts darüber, ob man Verantwortung lernt.
 - Lösung: Der Beleg handelt von Hamstern, zeigt aber nichts über Verantwortung.
 - Erklärung: Ein Beleg muss die Begründung stützen, nicht nur zum Thema passen.
@@ -224,6 +224,6 @@ schmeichelt oder etwas verspricht, nennt übrigens gar keinen Grund, sondern **�
   - P1 (Inhalt) Erstens: „gut, weil es gut ist“ wiederholt nur die Meinung. Das ist ein Zirkel. Quelle: [/argument/pruefen/#regel](../../../argument/pruefen/#regel)
   - P2 (Inhalt) Zweitens: Der Grund (ruhiger in den Unterricht) ist neu, aber die 9000 Bücher zeigen nichts über Ruhe. Quelle: [/argument/pruefen/#regel](../../../argument/pruefen/#regel)
   - P3 (Inhalt) Mein neuer Satz zeigt, dass man nach dem Lesen ruhiger ist: als Fall oder mit der Angabe, woher man es weiß. Quelle: [/argument/beleg/#regel](../../../argument/beleg/#regel)
-- Musterantwort: „Hallo Kim, bei ‚erstens‘ drehst du dich im Kreis: Du sagst zweimal, dass Lesen am Morgen gut ist. Bei ‚zweitens‘ ist der Grund gut, aber die Zahl der Bücher zeigt nicht, dass jemand ruhiger wird. Besser: ‚Frau Sander hat in der Testwoche notiert, dass sie nach der Lesezeit nur halb so oft um Ruhe bitten musste.‘“
+- Musterantwort: „Hallo Kim, bei ‚erstens‘ drehst du dich im Kreis: Du sagst zweimal, dass Lesen am Morgen gut ist. Bei ‚zweitens‘ ist der Grund gut, aber die Zahl der Bücher zeigt nicht, dass jemand ruhiger wird. Besser: ‚Unsere Lehrerin hat eine Woche lang mitgeschrieben: Nach einer Lesezeit musste sie nur halb so oft um Ruhe bitten.‘“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ap-eigenes](../?via=tutor#ap-eigenes)

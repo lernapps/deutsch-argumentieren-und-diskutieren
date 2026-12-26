@@ -50,10 +50,10 @@ auf die Reihenfolge an, damit am Ende nicht das Schwächste im Ohr bleibt.
 
 **Beispiel: Zwei Fassungen (ausgedacht)**
 
-**Rede 1:** „Wir brauchen neue Bänke. Viele finden keinen Platz zum Essen. Außerdem splittert das Holz. Und
+**Rede 1:** „Wir brauchen neue Bänke. Viele finden keinen Platz zum Essen. Außerdem wackeln einige. Und
 schön sind die alten auch nicht.“
 
-**Rede 2:** „Wir brauchen neue Bänke. Schön sind die alten nicht. Außerdem splittert das Holz. Vor allem aber
+**Rede 2:** „Wir brauchen neue Bänke. Schön sind die alten nicht. Außerdem wackeln einige. Vor allem aber
 finden viele keinen Platz zum Essen.“
 
 - Aufgabe `os-raten` (unten)
@@ -98,7 +98,7 @@ geht, verbindest du die Argumente mit Überleitungen:
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sie nennt ganz zum Schluss noch einen zusätzlichen neuen Grund. – Zähl nach. Beide Reden haben drei Gründe.
   - ✗ Sie lässt den schwachen Grund über das Aussehen einfach weg. – Der Grund steht auch in Rede 2, nur an einer anderen Stelle.
-  - ✓ Sie hört mit dem Grund auf, der am meisten zählt. – In Rede 1 wird es nach dem ersten Satz immer schwächer.
+  - ✓ Sie hört mit dem Grund auf, der am meisten zählt. – In Rede 1 wird es nach dem ersten Grund immer schwächer.
 - Lösung: Sie hört mit dem Grund auf, der am meisten zählt.
 - Erklärung: Dieselben Gründe wirken verschieden, je nachdem, was zuletzt kommt.
 - Link: [../?via=tutor#os-raten](../?via=tutor#os-raten)
@@ -199,19 +199,19 @@ geht, verbindest du die Argumente mit Überleitungen:
 
 ### Aufgabe os-ueberleitung3
 
-- Aufgabe: Drei Argumente stehen schon steigernd: „… gibt es im Garten Blumen. Außerdem haben alle dort einen ruhigen Ort. … lernen ganze Klassen in Biologie mehr, das zeigt ein Test.“ Welche Wörter gehören in die Lücken?
+- Aufgabe: Drei Argumente stehen schon steigernd: „Zunächst gibt es im Garten Blumen. … haben alle dort einen ruhigen Ort. … lernen ganze Klassen in Biologie mehr, das zeigt ein Test.“ Welche Wörter gehören in die Lücken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Vor allem aber … / Zunächst … – „Vor allem aber“ kündigt das stärkste an. Es steht am Schluss.
-  - ✗ Zunächst … / Außerdem … – „Außerdem“ reiht nur an. Es zeigt nicht, dass das Stärkste kommt.
-  - ✓ Zunächst … / Vor allem aber … – Das leichte Argument eröffnet, das stärkste wird zuletzt angekündigt.
-- Lösung: Zunächst … / Vor allem aber …
+  - ✗ Vor allem aber … / Außerdem … – „Vor allem aber“ kündigt das stärkste an. Es steht am Schluss.
+  - ✗ Zum Beispiel … / Außerdem … – „Zum Beispiel“ kündigt einen Fall an, kein weiteres Argument.
+  - ✓ Außerdem … / Vor allem aber … – Erst wird etwas hinzugefügt, dann das Stärkste angekündigt.
+- Lösung: Außerdem … / Vor allem aber …
 - Erklärung: Die Überleitungen zeigen, wie die Argumente wiegen.
 - Link: [../?via=tutor#os-ueberleitung3](../?via=tutor#os-ueberleitung3)
 
 ### Aufgabe os-gegen
 
-- Aufgabe: Jemand ist gegen die längere Pause. Welche Reihenfolge ist steigernd? A: Die Busfirma schreibt: Dann verpassen viele den Bus. B: Ich finde das Warten langweilig. C: Nachmittags bleibt weniger Zeit.
+- Aufgabe: Jemand ist gegen die längere Pause. Welche Reihenfolge ist steigernd? A: Die Busfirma schreibt: Dann verpassen viele den Bus. B: Ich finde so eine lange Pause langweilig. C: Nachmittags bleibt weniger Zeit.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ C, dann B, dann A – Am Anfang steht nicht das leichteste. Welches betrifft nur eine Person?
@@ -223,12 +223,12 @@ geht, verbindest du die Argumente mit Überleitungen:
 
 ### Aufgabe os-text
 
-- Aufgabe: Leo will Herrn Brandt schreiben und zeigt dir vorher die Nachricht (ausgedacht): „Die große Pause soll zehn Minuten länger werden. Vor allem aber ist es um diese Zeit draußen schön. Außerdem haben in einer Umfrage 14 von 26 aus unserer Klasse gesagt, dass sie ihr Brot nicht schaffen und hungrig im Unterricht sitzen. Noch wichtiger ist, dass ich dann länger Tischtennis spielen kann.“ Bau die Nachricht um und erkläre Leo in zwei Sätzen, warum.
+- Aufgabe: Leo will seinem Klassenlehrer Herrn Brandt schreiben und zeigt dir vorher die Nachricht (ausgedacht): „Die große Pause soll zehn Minuten länger werden. Vor allem aber ist es um diese Zeit draußen schön. Außerdem haben in einer Umfrage 14 von 26 aus unserer Klasse gesagt, dass sie ihr Brot nicht schaffen und hungrig im Unterricht sitzen. Noch wichtiger ist, dass ich dann länger Tischtennis spielen kann.“ Bau die Nachricht um und erkläre Leo in zwei Sätzen, warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Der Hunger steht zuletzt: Er trifft viele, stört das Lernen und ist mit der Umfrage belegt. Quelle: [/ordnen/steigern/#regel](../../../ordnen/steigern/#regel)
   - P2 (Inhalt) Das Tischtennis steht vor den beiden anderen, weil es dort nur um Leo geht. Quelle: [/ordnen/steigern/#regel](../../../ordnen/steigern/#regel)
   - P3 (Inhalt) „Vor allem aber“ steht jetzt vor dem Hunger und nicht mehr vor dem schönen Wetter. Quelle: [/ordnen/steigern/#regel](../../../ordnen/steigern/#regel)
-- Musterantwort: „Die große Pause soll zehn Minuten länger werden. Zunächst könnte ich dann länger Tischtennis spielen. Außerdem ist es um diese Zeit draußen schön. Vor allem aber schaffen viele ihr Brot nicht: In einer Umfrage haben 14 von 26 aus unserer Klasse gesagt, dass sie hungrig im Unterricht sitzen.“ An Leo: „Das Tischtennis nützt nur dir, deshalb steht es vorn. Der Hunger trifft viele und das Lernen, deshalb kommt er zum Schluss.“
+- Musterantwort: „Die große Pause soll zehn Minuten länger werden. Zunächst könnte ich dann länger Tischtennis spielen. Außerdem ist es um diese Zeit draußen schön. Vor allem aber schaffen viele ihr Brot nicht: In einer Umfrage haben 14 von 26 aus unserer Klasse gesagt, dass sie hungrig im Unterricht sitzen.“ An Leo: „Das Tischtennis nützt nur dir, deshalb steht es vorn. Der Hunger trifft viele und stört beim Lernen, deshalb kommt er zum Schluss.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#os-text](../?via=tutor#os-text)

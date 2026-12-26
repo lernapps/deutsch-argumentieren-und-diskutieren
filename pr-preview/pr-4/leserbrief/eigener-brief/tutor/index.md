@@ -68,7 +68,7 @@ macht, übst du im nächsten Kapitel.
 
 ### Planen
 
-Ordne zur Probe zuerst die Gründe **gegen** den Radweg und dann die Gründe **dafür**.
+Steck zuerst ein Argument zum Radweg. Ordne danach zur Probe die Gründe **gegen** ihn und dann die Gründe **dafür**.
 
 - Aufgabe `eb-stecken` (unten)
 
@@ -179,13 +179,13 @@ Ordne zur Probe zuerst die Gründe **gegen** den Radweg und dann die Gründe **d
 
 ### Aufgabe eb-brief
 
-- Aufgabe: Schreib deinen Leserbrief zum Artikel „Radweg vor der Schule geplant“, mit Betreff, Anrede und Gruß. Unterschreib mit „Alex Muster“. Dein Notizzettel (ausgedacht): - Die Verkehrswacht schreibt: In unserer Straße überholen Autos Räder oft zu eng. - Die Bäckerin gegenüber fürchtet, dass ohne Parkplätze Kundschaft ausbleibt. - Hinter dem Supermarkt, drei Minuten entfernt, sind morgens viele Plätze frei. - Während der sechs Wochen Bauzeit müssen viele Kinder Umwege gehen. - Der neue Weg soll rot gestrichen werden. Wähl deine Seite, nimm aus dem Zettel, was passt, und geh auf eine Sorge der Gegenseite ein.
+- Aufgabe: Schreib deinen Leserbrief zum Artikel „Radweg vor der Schule geplant“, mit Betreff, Anrede und Gruß. Unterschreib mit „Alex Muster“. Dein Notizzettel (ausgedacht): - Die Verkehrswacht schreibt: In unserer Straße überholen Autos Räder oft zu eng. - Einige aus deiner Klasse würden mit einem Radweg lieber radeln, als sich fahren zu lassen. - Die Bäckerin gegenüber fürchtet, dass ohne Parkplätze Kundschaft ausbleibt. - Während der sechs Wochen Bauzeit müssen viele Kinder Umwege gehen. - Hinter dem Supermarkt, drei Minuten entfernt, sind morgens viele Plätze frei. - Die Stadt könnte stattdessen Tempo 30 vor der Schule einführen. - Der neue Weg soll rot gestrichen werden. Wähl deine Seite, nimm aus dem Zettel, was passt, und geh auf eine Sorge der Gegenseite ein.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Mein Bezug nennt Titel, Stadtbote, 14. April und den Plan: ein Radweg, für den zwanzig Parkplätze wegfallen. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
-  - P2 (Inhalt) Mein stärkstes Argument steht zuletzt (dafür etwa die Sicherheit, dagegen etwa die Umwege vieler Kinder). Die rote Farbe zählt nicht. Quelle: [/ordnen/steigern/#regel](../../../ordnen/steigern/#regel)
-  - P3 (Inhalt) Ich nenne eine Sorge der Gegenseite und antworte genau darauf, zum Beispiel auf die Parkplätze mit dem Supermarkt. Quelle: [/leserbrief/eigener-brief/#regel](../../../leserbrief/eigener-brief/#regel)
+  - P2 (Inhalt) Ich habe zwei Argumente gesteigert: dafür erst die radelnde Klasse, dann die Verkehrswacht; dagegen erst die Bäckerin, dann die Umwege. Quelle: [/ordnen/steigern/#regel](../../../ordnen/steigern/#regel)
+  - P3 (Inhalt) Ich antworte auf eine Sorge der Gegenseite: dafür auf die Parkplätze (Supermarkt), dagegen auf die Sicherheit (Tempo 30). Quelle: [/leserbrief/eigener-brief/#regel](../../../leserbrief/eigener-brief/#regel)
   - P4 (Inhalt) Am Schluss sage ich, was die Stadt nun tun soll. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
-- Musterantwort: Betreff: Ihr Artikel zum Radweg Sehr geehrte Redaktion, in Ihrem Artikel „Radweg vor der Schule geplant“ im Stadtboten vom 14. April berichten Sie, dass die Stadt einen Radweg bauen will und dafür zwanzig Parkplätze wegfallen. Ich bin dafür. Die Bäckerin sorgt sich um ihre Kundschaft. Hinter dem Supermarkt sind aber morgens viele Plätze frei, nur drei Minuten entfernt. Vor allem aber wären wir Kinder sicherer: Die Verkehrswacht schreibt, dass Autos in unserer Straße Räder oft zu eng überholen. Die Stadt sollte den Radweg bald beschließen und den Weg zum Supermarkt ausschildern. Mit freundlichen Grüßen Alex Muster
+- Musterantwort: Betreff: Ihr Artikel zum Radweg Sehr geehrte Redaktion, in Ihrem Artikel „Radweg vor der Schule geplant“ im Stadtboten vom 14. April berichten Sie, dass die Stadt einen Radweg bauen will und dafür zwanzig Parkplätze wegfallen. Ich bin dafür. Die Bäckerin sorgt sich um ihre Kundschaft. Hinter dem Supermarkt sind aber morgens viele Plätze frei, nur drei Minuten entfernt. Zunächst würden mehr aus meiner Klasse radeln, statt sich fahren zu lassen. Vor allem aber wären wir sicherer: Die Verkehrswacht schreibt, dass Autos in unserer Straße Räder oft zu eng überholen. Die Stadt sollte den Radweg bald beschließen und den Weg zum Supermarkt ausschildern. Mit freundlichen Grüßen Alex Muster
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eb-brief](../?via=tutor#eb-brief)

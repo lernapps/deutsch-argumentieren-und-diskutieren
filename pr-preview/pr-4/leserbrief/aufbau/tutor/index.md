@@ -50,11 +50,16 @@ das deine Bücherei oder dein Freibad betrifft, schreibst du an die Redaktion, u
 
 **Beispiel: Post an die Redaktion (ausgedacht)**
 
-„Sehr geehrte Redaktion,
+**Betreff:** Bücherei
+
+Sehr geehrte Redaktion,
+
 das sehe ich anders. Die Bücherei muss nachmittags länger offen sein, weil viele zu Hause keinen ruhigen Platz
 haben.
+
 Mit freundlichen Grüßen
-Alex Muster“
+
+Alex Muster
 
 - Aufgabe `la-bezug` (unten)
 
@@ -119,9 +124,9 @@ Der Schluss ist entweder eine **Forderung**, die sagt, was geschehen soll, oder 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ In Ihrem Artikel „Ampel für alle“ im Anzeiger schreiben Sie, die Ampel sei zu teuer. – Das Datum fehlt.
-  - ✗ In Ihrem Artikel „Ampel für alle“ vom 12. März schreiben Sie, die Ampel sei zu teuer. – Die Zeitung fehlt. Mehrere Zeitungen könnten so einen Artikel haben.
-  - ✓ In Ihrem Artikel „Ampel für alle“ im Anzeiger vom 12. März nennen Sie die Ampel zu teuer. – Titel, Zeitung und Datum stehen da, dazu die Aussage, auf die der Brief antwortet.
-- Lösung: In Ihrem Artikel „Ampel für alle“ im Anzeiger vom 12. März nennen Sie die Ampel zu teuer.
+  - ✗ In Ihrem Artikel im Anzeiger vom 12. März schreiben Sie, die Ampel sei zu teuer. – Der Titel fehlt. In einer Ausgabe stehen viele Artikel.
+  - ✓ In Ihrem Artikel „Ampel für alle“ im Anzeiger vom 12. März schreiben Sie, die Ampel sei zu teuer. – Titel, Zeitung und Datum stehen alle da.
+- Lösung: In Ihrem Artikel „Ampel für alle“ im Anzeiger vom 12. März schreiben Sie, die Ampel sei zu teuer.
 - Erklärung: Titel, Zeitung und Datum gehören in den Bezug.
 - Link: [../?via=tutor#la-bezugssatz](../?via=tutor#la-bezugssatz)
 
@@ -151,7 +156,7 @@ Der Schluss ist entweder eine **Forderung**, die sagt, was geschehen soll, oder 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Mein Bezug nennt „Freibad öffnet erst im Juli“, den Stadtboten, den 8. Juni und den Grund: eine Pumpe. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
-  - P2 (Inhalt) Meine Position sagt klar, was ich an den ausfallenden Kursen oder der späten Öffnung nicht hinnehme oder verstehe. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
+  - P2 (Inhalt) Meine Position sagt in einem Satz klar, was ich zu den ausfallenden Kursen oder zur späten Öffnung meine. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
   - P3 (Inhalt) Mein Schluss verlangt etwas, das in dieser Lage hilft, zum Beispiel neue Termine für die ausgefallenen Kurse. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
 - Musterantwort: „In Ihrem Artikel ‚Freibad öffnet erst im Juli‘ im Stadtboten vom 8. Juni schreiben Sie, dass wegen einer Pumpe die Schwimmkurse im Juni ausfallen. Ich finde, die Kinder dürfen ihren Kurs dadurch nicht verlieren.“ Schluss: „Die Stadt sollte jedem Kind aus den ausgefallenen Kursen einen neuen Termin im Sommer anbieten.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.

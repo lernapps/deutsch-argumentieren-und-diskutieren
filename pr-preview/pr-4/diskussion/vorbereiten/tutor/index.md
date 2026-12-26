@@ -63,7 +63,7 @@ aufpassen.“
 
 Mias Gründe sind nicht falsch, aber keiner antwortet auf den Bus. Wer sich vorbereitet, legt deshalb auch die
 Gründe der anderen auf die Waage und fragt: Welcher davon wiegt am schwersten, und was antworte ich? Dafür
-reichen Stichwörter. In einer Diskussion liest niemand einen Text ab.
+reichen Stichworte. In einer Diskussion liest niemand einen Text ab.
 
 Mias Stichwortzettel, mit Vorbereitung:
 - Feld | Stichworte

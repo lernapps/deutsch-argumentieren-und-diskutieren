@@ -60,13 +60,14 @@ redet ihr nur nacheinander.
 
 ### Ein Beitrag in drei Schritten
 
-Finn macht es in zwei Schritten: erst **aufgreifen**, was Uwe gesagt hat, dann **antworten**. Ein vollständiger
-Beitrag geht einen Schritt weiter und bringt noch ein eigenes Argument.
+Noor sagt nur noch einmal, dass ein Brunnen gut wäre. Finn macht es in zwei Schritten: erst **aufgreifen**, was Uwe
+gesagt hat, dann **antworten**. Ein vollständiger Beitrag geht einen Schritt weiter und bringt noch ein eigenes
+Argument.
 
 Ein Beitrag in drei Schritten:
 - Schritt | Beispiel
 - Aufgreifen | „Du sagst, der Brunnen kostet viel.“
-- Antworten | „Der Förderverein hat angeboten, ihn zu bezahlen.“
+- Antworten | „Der Förderverein sucht gerade ein Projekt.“
 - Eigenes Argument | „Außerdem braucht man dann weniger Plastikflaschen.“
 
 - **Anknüpfen**: Einen Gedanken aufnehmen, den jemand gesagt hat, und ihn weiterführen.
@@ -74,7 +75,7 @@ Ein Beitrag in drei Schritten:
 Anknüpfen kannst du auch an jemanden, der auf deiner Seite steht. Nicht weiter bringt es dagegen, nur zu
 wiederholen, über etwas anderes zu reden oder die Person anzugreifen („Du bist ja immer dagegen“).
 
-**Merke: Widersprich dem Argument, nie dem Menschen.**
+**Merke: Erst sagen, was du gehört hast, dann darauf antworten, dann dein Grund.**
 
 ### Übungen
 
