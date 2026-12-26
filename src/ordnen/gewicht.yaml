@@ -100,24 +100,25 @@ blocks:
         id: og-drei
         text: "Frage: Soll die Bücherei länger öffnen? Ordne jedem Argument sein Gewicht zu."
         pairs:
-          - left: "Die Bücherei hat gezählt: Buskinder stehen nachmittags vor der Tür und warten im Kalten."
+          - left: "Die Bücherei hat gezählt: Sechs Buskinder warten nachmittags zehn Minuten vor der Tür."
             right: "mittel"
-          - left: "Eine Befragung zeigt: Fast alle finden die neuen Sitzsäcke dort besonders gemütlich."
+          - left: "Eine Befragung zeigt: Drei Kinder finden die neuen Sitzsäcke dort besonders gemütlich."
             right: "leicht"
           - left: "Eine Umfrage zeigt: Viele haben daheim keinen ruhigen Platz und schaffen ihre Aufgaben nicht."
             right: "schwer"
         explanation: |
-          Alle drei sind belegt. „Fast alle“ allein macht noch kein Gewicht: Sitzsäcke sind angenehm, mehr nicht. Schwer
-          wiegt, was viele trifft und beim Lernen schadet.
+          Alle drei sind belegt, also entscheiden die anderen Fragen. Bei den Sitzsäcken geht es um drei Kinder und um
+          Gemütlichkeit. Beim Warten trifft es sechs Kinder, die Zeit verlieren. Schwer wiegt, was viele trifft und beim
+          Lernen schadet.
       - type: matching
         id: og-schwach
         text: "Thema: Trinkbrunnen. Jedes dieser Argumente wiegt aus einem anderen Grund wenig. Ordne zu."
         pairs:
-          - left: "Die Zählung zeigt: Tim aus der Schach-AG mag sein Wasser nur aus einem Brunnen."
+          - left: "Die Schulärztin bestätigt: Zwei Kinder mit Allergie vertragen das Wasser aus dem Hahn nicht."
             right: "Betrifft wenige"
-          - left: "Der Flur sieht mit Brunnen anders aus, daran muss man sich beim Vorbeigehen gewöhnen."
+          - left: "Eine Umfrage zeigt: Fast alle Kinder finden, dass ein Brunnen den Flur hübscher macht."
             right: "Kleine Folge"
-          - left: "Mit Brunnen schreibt jeder in jedem Fach bessere Noten, das weiß man einfach."
+          - left: "Ohne Brunnen werden viele Kinder krank, weil sie den ganzen Tag nichts trinken."
             right: "Nicht belegt"
         explanation: "Die drei Fragen heißen: Wie viele betrifft es? Wie schwer wiegt die Folge? Ist es belegt?"
   - type: section
@@ -142,6 +143,8 @@ blocks:
           - text: "Ich habe die Folge für die zwei bedacht: Ohne Rampe kommen sie gar nicht hinein. Ohne Sitzsäcke sitzt man nur weniger gemütlich."
             source: /ordnen/gewicht/#regel
           - text: "Ich habe entschieden und gesagt, welche Frage den Ausschlag gibt und was trotzdem für das andere Vorhaben spricht."
+            source: /ordnen/gewicht/#regel
+          - text: "Ich habe gesehen, dass beides belegt ist und der Beleg hier deshalb nicht entscheidet."
             source: /ordnen/gewicht/#regel
         solution: |
           „Ich bin für die Rampe. Für die Sitzsäcke spricht, dass viel mehr Kinder sie sich wünschen, nämlich 400. Aber dabei geht

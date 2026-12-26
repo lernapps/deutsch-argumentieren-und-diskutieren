@@ -52,7 +52,7 @@ blocks:
       - type: text
         text: |
           Eine Redaktion liest nicht nur den Grund. Sie merkt auch, ob sie weiß, worum es geht, ob jemand sachlich bleibt
-          und was am Ende verlangt wird. Wer sich beschimpft fühlt, hört auf keinen Grund mehr. Deshalb prüfst du einen
+          und was am Ende verlangt wird. Wer flapsig schreibt, wird weniger ernst genommen. Deshalb prüfst du einen
           Brief Teil für Teil:
       - type: table
         caption: Prüffragen für einen Leserbrief
@@ -93,6 +93,20 @@ blocks:
             correct: false
             info: "Mika nennt einen Grund: Die Busse fahren Umwege."
         explanation: Bezug, Ton, Reihenfolge und Schluss müssen verbessert werden.
+      - type: single-choice
+        id: lp-schluss
+        text: "Welcher Schluss passt zu Mikas Brief?"
+        options:
+          - text: "Die Stadt sollte dafür sorgen, dass die Busse in der Bauzeit früher fahren."
+            correct: true
+            info: "Eine klare Forderung, die auf das Problem der Verspätungen antwortet."
+          - text: "Die Stadt sollte auf der Baustelle bitte leisere Bagger für die Arbeit einsetzen."
+            correct: false
+            info: "Das antwortet nur auf den Lärm. Die Verspätungen bleiben."
+          - text: "Alle sollten einmal gründlich darüber nachdenken, wie man Baustellen plant."
+            correct: false
+            info: "Das klingt nach Appell, aber niemand weiß, was nun geschehen soll."
+        explanation: Der Schluss sagt, was geschehen soll.
       - type: ordering
         id: lp-reihenfolge
         text: |
@@ -107,20 +121,6 @@ blocks:
         explanation: |
           Erst Bezug, dann Position. Der Lärm stört nur manche, die Verspätungen treffen viele und das Lernen. Deshalb
           stehen sie zuletzt vor der Forderung.
-      - type: single-choice
-        id: lp-schluss
-        text: "Welcher Schluss passt zu Mikas Brief?"
-        options:
-          - text: "Die Stadt sollte dafür sorgen, dass die Busse in der Bauzeit früher fahren."
-            correct: true
-            info: "Eine höfliche, klare Forderung, die auf das Problem antwortet."
-          - text: "Ich finde, dass Baustellen allgemein etwas Unangenehmes sind."
-            correct: false
-            info: "Eine Meinung über Baustellen. Sie fordert nichts und passt nicht zu den Kindern."
-          - text: "Also echt, so eine Baustelle braucht wirklich kein Mensch."
-            correct: false
-            info: "Wieder Umgangssprache, und es wird nichts gefordert."
-        explanation: Der Schluss sagt, was geschehen soll.
   - type: section
     id: selbst
     title: "Robin bittet um Rat"
@@ -130,13 +130,18 @@ blocks:
         task: |
           Robin zeigt dir einen Brief, bevor er an den Anzeiger geht (ausgedacht):
 
-          „Sehr geehrte Redaktion,
-          in Ihrem Artikel ‚Hallenbad soll sonntags schließen‘ im Anzeiger vom 2. Februar schreiben Sie, dass die Stadt so Geld
-          sparen will. Das halte ich für falsch. Das Bad darf sonntags nicht schließen, weil man ein Bad sonntags einfach nicht
-          schließen darf. Viele haben nur sonntags Zeit: In einer Umfrage des Schwimmvereins sagten das 80 von 120 Mitgliedern.
-          Wer so etwas plant, kann wohl selbst nicht schwimmen.
+          **Betreff:** Hallenbad am Sonntag
+
+          Sehr geehrte Redaktion,
+
+          in Ihrem Artikel „Hallenbad soll sonntags schließen“ im Anzeiger vom 2. Februar schreiben Sie, dass die Stadt so
+          Geld sparen will. Das halte ich für falsch. Das Bad darf sonntags nicht schließen, weil man ein Bad sonntags
+          einfach nicht schließen darf. Viele haben nur sonntags Zeit: In einer Umfrage des Schwimmvereins sagten das 80 von
+          120 Mitgliedern. Wer so etwas plant, kann wohl selbst nicht schwimmen.
+
           Mit freundlichen Grüßen
-          Robin“
+
+          Robin
 
           Schreib Robin, was gelungen ist und was anders werden muss. Formuliere neu, was du ändern würdest.
         points:

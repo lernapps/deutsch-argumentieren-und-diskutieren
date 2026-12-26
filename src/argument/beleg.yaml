@@ -68,7 +68,7 @@ blocks:
           auch ein Beleg hilft nur, wenn er genau zu der Begründung passt, neben der er steht. These, Begründung und
           Beispiel oder Beleg zusammen sind ein **Argument**.
 
-          **Merke: Frag beim letzten Satz: Zeigt er einen Fall, oder sagt er, woher man es über viele weiß?**
+          **Merke: Frag beim letzten Satz: Zeigt er einen Fall, oder sagt er, woher man weiß, dass es allgemein so ist?**
   - type: section
     id: uebung
     title: Übungen
@@ -140,7 +140,7 @@ blocks:
           - text: "Die Schulärztin sagt, dass schon wenig Durst Kinder müde macht."
             correct: false
             info: "Das ist ein Beleg, aber für eine andere Begründung: dass Trinken beim Lernen hilft."
-          - text: "Gestern hat Herr Kaya zehn Minuten lang am Spender gewischt."
+          - text: "Gestern hat Herr Weber zehn Minuten lang am Spender gewischt."
             correct: false
             info: "Er passt zum Thema, erzählt aber einen einzelnen Tag. Das ist ein Beispiel."
         explanation: Ein Beleg muss beides leisten. Er sagt, woher man es weiß, und er passt genau zur Begründung.
@@ -191,7 +191,7 @@ blocks:
           - text: "B passt nicht: Wie alt die Ständer sind, sagt nichts darüber, ob der Platz reicht."
             source: /argument/beleg/#regel
         solution: |
-          An Frau Kramer: „Ja, das kommt jeden Tag vor. Die Fahrrad-AG hat fünf Tage lang gezählt: Immer standen mehr als 55 Räder
+          An Frau Kramer: „Ja, an jedem der fünf gezählten Tage. Die Fahrrad-AG hat fünf Tage lang gezählt: Immer standen mehr als 55 Räder
           da, es gibt aber nur 40 Plätze.“
 
           An Tom: „A erzählt nur von einem Rad an einem Tag. B sagt, wie alt die Ständer sind, und nicht, ob Platz fehlt.“

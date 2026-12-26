@@ -28,15 +28,15 @@ blocks:
               **Cem:** „Am Wochenende nimmt es reihum eine Familie mit nach Hause.“
       - type: single-choice
         id: ek-raten
-        text: Ada und Cem sind beide für das Tier. Was bleibt von Bens Sorge übrig?
+        text: Ada und Cem sind beide für das Tier. Wessen Antwort lässt Bens Sorge bestehen?
         options:
-          - text: "Nach Cems Antwort bleibt sie ganz, denn er lobt das Tier mit keinem Wort."
+          - text: "Cems Antwort, denn Cem lobt das Tier darin mit keinem einzigen Wort."
             correct: false
             info: Lob ändert nichts am Wochenende. Cem spricht genau davon.
-          - text: "Nach beiden Antworten bleibt sie ganz, denn Ben hat mit dem Wochenende recht."
+          - text: "Beide Antworten, denn Ben hat mit dem Wochenende ja einfach recht."
             correct: false
             info: Dass es ein Wochenende gibt, stimmt. Cem zeigt aber, wie das Tier dann versorgt ist.
-          - text: "Nach Adas Antwort bleibt sie ganz, denn am Wochenende ist das Tier weiter allein."
+          - text: "Adas Antwort, denn am Wochenende ist das Tier danach weiter allein."
             correct: true
             info: Ada sagt, was für das Tier spricht, aber nichts zum Wochenende.
         explanation: Eine Antwort hilft nur, wenn sie das trifft, was gesagt wurde.
@@ -49,8 +49,8 @@ blocks:
         explanation: "So auf ein Gegenargument antworten, dass es danach weniger oder gar nicht mehr zählt."
       - type: text
         text: |
-          Ada wiederholt, wie schön sie das Tier findet. Cem antwortet auf genau das Problem und nimmt ihm so die Kraft: Er
-          **entkräftet** das Gegenargument. Welchen Weg du nimmst, hängt davon ab, was du ehrlich sagen kannst:
+          Ada wiederholt, wie schön sie das Tier findet. Cem antwortet auf genau das Problem, nennt einen Ausweg und nimmt
+          ihm so die Kraft: Er **entkräftet** das Gegenargument. Welchen Weg du nimmst, hängt davon ab, was du ehrlich sagen kannst:
       - type: table
         caption: Drei Wege, ein Gegenargument zu entkräften
         header: [Weg, Beispiel]
@@ -95,7 +95,7 @@ blocks:
       - type: open-task
         id: ek-eigene
         task: |
-          Die Schule will das Radfahren auf dem Hof verbieten. Du bist dagegen. In der Versammlung sagt Herr Brandt: „Das ist zu
+          Die Schule will das Radfahren auf dem Hof verbieten. Du bist dagegen. In der Versammlung sagt der Lehrer Herr Brandt: „Das ist zu
           gefährlich. Die Kleinen rennen überall herum.“ Du hast zwei Notizen (ausgedacht):
 
           - Der Hausmeister hat im letzten Jahr keinen Unfall mit einem Rad aufgeschrieben.

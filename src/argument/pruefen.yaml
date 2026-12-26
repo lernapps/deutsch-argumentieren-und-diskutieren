@@ -97,9 +97,9 @@ blocks:
           - text: "Die Begründung sagt nur mit anderen Worten, was schon die These sagt."
             correct: false
             info: "Die These will ein Klassentier, die Begründung nennt, was man dabei lernt. Das ist etwas Neues."
-          - text: "Eine Tierärztin ist keine Fachperson für Fragen rund um Tiere."
+          - text: "Der Beleg erzählt nur einen einzelnen Fall und ist deshalb bloß ein Beispiel."
             correct: false
-            info: "Doch, eine Tierärztin kennt sich mit Tieren aus. Das Problem liegt woanders."
+            info: "Er sagt, was für Hamster allgemein gilt, und wer das sagt. Das Problem liegt woanders."
           - text: "Der Beleg handelt von Hamstern, zeigt aber nichts über Verantwortung."
             correct: true
             info: "Gleiches Thema, falsche Stelle: Dass Hamster tagsüber schlafen, sagt nichts darüber, ob man Verantwortung lernt."
@@ -165,5 +165,5 @@ blocks:
             source: /argument/beleg/#regel
         solution: |
           „Hallo Kim, bei ‚erstens‘ drehst du dich im Kreis: Du sagst zweimal, dass Lesen am Morgen gut ist. Bei ‚zweitens‘ ist
-          der Grund gut, aber die Zahl der Bücher zeigt nicht, dass jemand ruhiger wird. Besser: ‚Frau Sander hat in der Testwoche
-          notiert, dass sie nach der Lesezeit nur halb so oft um Ruhe bitten musste.‘“
+          der Grund gut, aber die Zahl der Bücher zeigt nicht, dass jemand ruhiger wird. Besser: ‚Unsere Lehrerin hat eine Woche lang mitgeschrieben:
+          Nach einer Lesezeit musste sie nur halb so oft um Ruhe bitten.‘“

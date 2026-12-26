@@ -5,7 +5,7 @@
   stufe: leicht
   frage: "Soll vor der Schule eine Ampel stehen?"
   a: "Ohne Ampel können Kinder beim Überqueren angefahren werden."
-  b: "Ohne Ampel dauert das Warten am Straßenrand manchmal ein wenig länger."
+  b: "Ohne Ampel dauert das Warten am Straßenrand für die Kinder deutlich länger."
   staerker: a
   entscheidet: folge
 - id: l-pause

@@ -56,7 +56,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ordne zur Probe zuerst die Gründe **gegen** den Radweg und dann die Gründe **dafür**.
+          Steck zuerst ein Argument zum Radweg. Ordne danach zur Probe die Gründe **gegen** ihn und dann die Gründe **dafür**.
       - type: vue-component
         id: eb-stecken
         component: Argumentbaukasten
@@ -129,18 +129,20 @@ blocks:
           „Alex Muster“. Dein Notizzettel (ausgedacht):
 
           - Die Verkehrswacht schreibt: In unserer Straße überholen Autos Räder oft zu eng.
+          - Einige aus deiner Klasse würden mit einem Radweg lieber radeln, als sich fahren zu lassen.
           - Die Bäckerin gegenüber fürchtet, dass ohne Parkplätze Kundschaft ausbleibt.
-          - Hinter dem Supermarkt, drei Minuten entfernt, sind morgens viele Plätze frei.
           - Während der sechs Wochen Bauzeit müssen viele Kinder Umwege gehen.
+          - Hinter dem Supermarkt, drei Minuten entfernt, sind morgens viele Plätze frei.
+          - Die Stadt könnte stattdessen Tempo 30 vor der Schule einführen.
           - Der neue Weg soll rot gestrichen werden.
 
           Wähl deine Seite, nimm aus dem Zettel, was passt, und geh auf eine Sorge der Gegenseite ein.
         points:
           - text: "Mein Bezug nennt Titel, Stadtbote, 14. April und den Plan: ein Radweg, für den zwanzig Parkplätze wegfallen."
             source: /leserbrief/aufbau/#regel
-          - text: "Mein stärkstes Argument steht zuletzt (dafür etwa die Sicherheit, dagegen etwa die Umwege vieler Kinder). Die rote Farbe zählt nicht."
+          - text: "Ich habe zwei Argumente gesteigert: dafür erst die radelnde Klasse, dann die Verkehrswacht; dagegen erst die Bäckerin, dann die Umwege."
             source: /ordnen/steigern/#regel
-          - text: "Ich nenne eine Sorge der Gegenseite und antworte genau darauf, zum Beispiel auf die Parkplätze mit dem Supermarkt."
+          - text: "Ich antworte auf eine Sorge der Gegenseite: dafür auf die Parkplätze (Supermarkt), dagegen auf die Sicherheit (Tempo 30)."
             source: /leserbrief/eigener-brief/#regel
           - text: "Am Schluss sage ich, was die Stadt nun tun soll."
             source: /leserbrief/aufbau/#regel
@@ -150,10 +152,11 @@ blocks:
           Sehr geehrte Redaktion,
 
           in Ihrem Artikel „Radweg vor der Schule geplant“ im Stadtboten vom 14. April berichten Sie, dass die Stadt einen Radweg
-          bauen will und dafür zwanzig Parkplätze wegfallen. Ich bin dafür. Die Bäckerin sorgt sich um ihre Kundschaft. Hinter dem
-          Supermarkt sind aber morgens viele Plätze frei, nur drei Minuten entfernt. Vor allem aber wären wir Kinder sicherer: Die
-          Verkehrswacht schreibt, dass Autos in unserer Straße Räder oft zu eng überholen. Die Stadt sollte den Radweg bald
-          beschließen und den Weg zum Supermarkt ausschildern.
+          bauen will und dafür zwanzig Parkplätze wegfallen. Ich bin dafür. Die Bäckerin sorgt sich um ihre Kundschaft. Hinter
+          dem Supermarkt sind aber morgens viele Plätze frei, nur drei Minuten entfernt. Zunächst würden mehr aus meiner
+          Klasse radeln, statt sich fahren zu lassen. Vor allem aber wären wir sicherer: Die Verkehrswacht schreibt, dass
+          Autos in unserer Straße Räder oft zu eng überholen. Die Stadt sollte den Radweg bald beschließen und den Weg zum
+          Supermarkt ausschildern.
 
           Mit freundlichen Grüßen
 

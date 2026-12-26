@@ -28,8 +28,8 @@
   hinweis: "Such zuerst das Gegenargument. Welche Sprechblase sagt etwas genau dazu?"
   zeilen:
     - { wer: Hana, text: "Der Radweg nimmt dem Bäcker einen Parkplatz weg." }
-    - { wer: Ivo, text: "Das finden seine Kunden sicher ärgerlich." }
-    - { wer: Jule, text: "Beim Bäcker gibt es übrigens die besten Brötchen." }
+    - { wer: Ivo, text: "Das finden die Kunden, die mit dem Auto kommen, sicher ziemlich ärgerlich." }
+    - { wer: Jule, text: "Beim Bäcker gibt es übrigens die besten Brötchen weit und breit, finde ich." }
     - { wer: Kim, text: "Der sichere Schulweg von 300 Kindern ist doch mehr wert als ein Parkplatz." }
 - id: zaehlung
   frage: "Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie."
@@ -59,6 +59,6 @@
   hinweis: "Such zuerst das Gegenargument. Welche Sprechblase sagt etwas genau dazu?"
   zeilen:
     - { wer: Tara, text: "Ohne Handy kann man in der Pause nicht das Wetter nachsehen." }
-    - { wer: Uwe, text: "Das nervt wirklich." }
+    - { wer: Uwe, text: "Das nervt wirklich alle, die ohne Jacke auf den Hof gegangen sind." }
     - { wer: Vera, text: "Das ist ein kleiner Nachteil. Dass wieder alle miteinander reden, zählt viel mehr." }
     - { wer: Tara, text: "Ich finde Handys in der Pause eben praktisch." }
