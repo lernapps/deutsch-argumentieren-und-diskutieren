@@ -7,19 +7,25 @@ scope: |
   wählen eine Position, stecken ein Argument, ordnen die Argumente steigernd und schreiben einen Leserbrief mit
   Bezug, Position, Argumenten und Forderung oder Appell. Beide Positionen sind gleich gut möglich.
 blocks:
+  - type: text
+    text: |
+      Du hast fremde Briefe geprüft. Jetzt geht es um einen Plan, der deinen Schulweg ändern würde. Wer mitreden will, bevor
+      die Stadt entscheidet, schreibt jetzt.
+
   - type: section
     id: einstieg
-    title: Der Artikel
+    title: Das steht in der Zeitung
     blocks:
       - type: text
         text: |
-          **Stadtbote, 14. April: „Radweg vor der Schule geplant“**
+          **Stadtbote, 14. April: „Radweg vor der Schule geplant“** (ausgedacht)
 
-          Die Stadt will vor der Schule einen Radweg bauen. Dafür fallen zwanzig Parkplätze weg, und die Zufahrt zur Schule wird schmaler. Die Bauzeit soll
-          sechs Wochen dauern. Einige Läden sorgen sich um ihre Kundschaft, der Elternrat begrüßt den Plan.
+          Die Stadt will vor der Schule einen Radweg bauen. Dafür fallen zwanzig Parkplätze weg, und die Zufahrt zur Schule
+          wird schmaler. Die Bauzeit soll sechs Wochen dauern. Einige Läden sorgen sich um ihre Kundschaft, der Elternrat
+          begrüßt den Plan.
       - type: single-choice
         id: eb-worum
-        text: Worauf muss dein Leserbrief antworten?
+        text: Im Artikel kommt manches vor. Worauf muss dein Leserbrief antworten?
         options:
           - text: Auf den Streit zwischen Läden und Elternrat um die Kundschaft.
             correct: false
@@ -33,22 +39,24 @@ blocks:
         explanation: Ein Leserbrief nimmt zu einem Anlass Stellung.
   - type: section
     id: regel
-    title: Position wählen, dann planen
+    title: Stellung nehmen und die anderen mitdenken
     blocks:
       - type: text
         text: |
-          Erst wählst du deine Position: dafür oder dagegen. Dann baust du Argumente wie in Kapitel 1 und ordnest
-          sie wie in Kapitel 2 steigernd. Die Gegenseite hat auch Argumente. Du übst hier beide Seiten: Du ordnest
-          zuerst die Gründe gegen den Radweg, dann die Gründe dafür.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: "Den Artikel nacherzählen, statt zu sagen, was du davon hältst und warum."
+          Der Artikel stellt einen Plan vor und nennt zwei Meinungen dazu. Du sagst, ob du dafür oder dagegen bist, und
+          stützt das mit Argumenten, das stärkste zuletzt. Dabei hilft es, die Gegenseite ernst zu nehmen. Wer für den
+          Radweg schreibt, weiß: Manche fürchten um die Parkplätze. Wer dagegen schreibt, weiß: Manche halten ihn für
+          sicherer. Ein Satz, der so eine Sorge nennt und beantwortet, zeigt, dass du nachgedacht hast. Wie man das genauer
+          macht, übst du im nächsten Kapitel.
+
+          **Merke: Erzähl den Artikel nicht nach. Sag, was du davon hältst und warum.**
   - type: section
     id: uebung
     title: Planen
     blocks:
+      - type: text
+        text: |
+          Steck zuerst ein Argument zum Radweg. Ordne danach zur Probe die Gründe **gegen** ihn und dann die Gründe **dafür**.
       - type: vue-component
         id: eb-stecken
         component: Argumentbaukasten
@@ -110,32 +118,45 @@ blocks:
                 "answer": { "1": "ordnen-radweg-pro-1", "2": "ordnen-radweg-pro-2", "3": "ordnen-radweg-pro-4" },
               },
             ]
+  - type: section
+    id: selbst
+    title: "Dein Leserbrief zum Radweg"
+    blocks:
       - type: open-task
         id: eb-brief
         task: |
-          Schreib deinen Leserbrief zum Artikel „Radweg vor der Schule geplant“ (Stadtbote, 14. April), mit Betreff,
-          Anrede und Gruß. Wähl deine Seite und bring zwei oder drei Argumente. Unterschreib mit „Alex Muster“.
+          Schreib deinen Leserbrief zum Artikel „Radweg vor der Schule geplant“, mit Betreff, Anrede und Gruß. Unterschreib mit
+          „Alex Muster“. Dein Notizzettel (ausgedacht):
+
+          - Die Verkehrswacht schreibt: In unserer Straße überholen Autos Räder oft zu eng.
+          - Einige aus deiner Klasse würden mit einem Radweg lieber radeln, als sich fahren zu lassen.
+          - Die Bäckerin gegenüber fürchtet, dass ohne Parkplätze Kundschaft ausbleibt.
+          - Während der sechs Wochen Bauzeit müssen viele Kinder Umwege gehen.
+          - Hinter dem Supermarkt, drei Minuten entfernt, sind morgens viele Plätze frei.
+          - Die Stadt könnte stattdessen Tempo 30 vor der Schule einführen.
+          - Der neue Weg soll rot gestrichen werden.
+
+          Wähl deine Seite, nimm aus dem Zettel, was passt, und geh auf eine Sorge der Gegenseite ein.
         points:
-          - text: Mein Brief nennt Titel, Zeitung und Datum des Artikels.
+          - text: "Mein Bezug nennt Titel, Stadtbote, 14. April und den Plan: ein Radweg, für den zwanzig Parkplätze wegfallen."
             source: /leserbrief/aufbau/#regel
-          - text: Meine Position ist klar, die Argumente haben Begründungen und steigen an.
+          - text: "Ich habe zwei Argumente gesteigert: dafür erst die radelnde Klasse, dann die Verkehrswacht; dagegen erst die Bäckerin, dann die Umwege."
             source: /ordnen/steigern/#regel
-          - text: Am Schluss steht eine Forderung oder ein Appell.
-            source: /leserbrief/aufbau/#regel
-          - text: Der Ton ist sachlich, mit Betreff, Anrede und Gruß.
-            kind: form
-          - text: Ich habe geprüft, ob die Gegenseite ein starkes Argument hat.
+          - text: "Ich antworte auf eine Sorge der Gegenseite: dafür auf die Parkplätze (Supermarkt), dagegen auf die Sicherheit (Tempo 30)."
             source: /leserbrief/eigener-brief/#regel
+          - text: "Am Schluss sage ich, was die Stadt nun tun soll."
+            source: /leserbrief/aufbau/#regel
         solution: |
           Betreff: Ihr Artikel zum Radweg
 
           Sehr geehrte Redaktion,
 
-          in Ihrem Artikel „Radweg vor der Schule geplant“ im Stadtboten vom 14. April berichten Sie über den Plan der
-          Stadt. Ich bin dafür. Zunächst kämen dann mehr Kinder mit dem Rad, weil sie nicht mehr zwischen Autos fahren
-          müssten. Vor allem aber wären sie sicherer: Die Verkehrswacht schreibt, dass Autos hier Räder oft zu eng
-          überholen. Die Läden haben eine berechtigte Sorge, deshalb sollten
-          Parkplätze hinter dem Supermarkt ausgeschildert werden. Die Stadt sollte den Radweg noch vor den Ferien beschließen.
+          in Ihrem Artikel „Radweg vor der Schule geplant“ im Stadtboten vom 14. April berichten Sie, dass die Stadt einen Radweg
+          bauen will und dafür zwanzig Parkplätze wegfallen. Ich bin dafür. Die Bäckerin sorgt sich um ihre Kundschaft. Hinter
+          dem Supermarkt sind aber morgens viele Plätze frei, nur drei Minuten entfernt. Zunächst würden mehr aus meiner
+          Klasse radeln, statt sich fahren zu lassen. Vor allem aber wären wir sicherer: Die Verkehrswacht schreibt, dass
+          Autos in unserer Straße Räder oft zu eng überholen. Die Stadt sollte den Radweg bald beschließen und den Weg zum
+          Supermarkt ausschildern.
 
           Mit freundlichen Grüßen
 

@@ -2,10 +2,16 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: der sachliche Brief und die sachliche E-Mail."
 recap: deutsch/formeller-brief
+recapTitles:
+  deutsch/formeller-brief: "Sachlicher Brief und E-Mail"
 scope: |
   Kurze Wiederholung: Ein sachlicher Brief und eine sachliche E-Mail haben Betreff, Anrede, Text und Grußformel.
   Der Ton ist sachlich: Sie-Form, Bitten statt Befehle, keine Umgangssprache.
 blocks:
+  - type: text
+    text: |
+      Gleich schreibst du an eine Zeitung. Die Redaktion kennt dich nicht. Eine saubere Form zeigt ihr, dass du ernst
+      genommen werden willst.
   - type: text
     text: |
       Kannst du das schon? **Sachlicher Brief und E-Mail:** Ich kann einen sachlichen Brief oder eine E-Mail mit

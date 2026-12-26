@@ -22,9 +22,17 @@ Einheiten-App (`subject: deutsch`), jede Seite ein Strang:
 
 ## Content structure
 
-Seite: Abschnitt `einstieg` (eine Frage zum Raten), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler),
-`uebung` (von leicht zu schwer). Die letzte Übung jedes Kapitels ist eine `open-task` mit Checkliste und Muster.
-Höchstens 350 Wörter Lesetext je Seite.
+Lernseite (Epic lernapps/apps#488, Nachtrag 7), in dieser Reihenfolge:
+
+1. `text` ohne Abschnitt: knüpft an die vorige Seite an und sagt an einer Lage aus dem Alltag, wozu die Seite da ist.
+2. `einstieg`: ein abgedruckter Fund (ausgedacht) mit einer Frage, an der das Kind selbst etwas bemerkt.
+3. `regel`: eine zusammenhängende Erklärung genau dieses Funds, ein fetter „Merke“-Satz, höchstens eine Tabelle als
+   Werkzeug, Definitionskarten nur für neue Fachwörter. Keine zweite Box mit demselben Inhalt.
+4. `uebung`: geschlossene Aufgaben von leicht zu schwer.
+5. `selbst`: eine `open-task` mit Adressat und abgedrucktem Material, die mehr verlangt als die Übungen (Transfer,
+   Unterscheiden, Urteil); 3 bis 4 Punkte nennen den Inhalt an diesem Material; die Musterlösung erfüllt sie.
+
+Wiederholungsseite: ein Wozu-Satz, `recapTitles`, kurz. Etwa 350 Wörter Lesetext je Seite, Material nicht gezählt.
 
 ## Terminology
 
@@ -43,7 +51,8 @@ Gegenargument, Entkräftung. Überredung wird nur wiederholt (E08).
   3, 2, 1). Die Beispielantworten (`examples`) gelten für seed 1 und ändern sich, wenn Daten dazukommen.
 - Die Sortieraufgabe (`ordering`) wird auf dem Handy sehr schmal: nur kurze Einträge.
 - Fragen der Runtime (single-choice usw.): die richtige Option wechselt den Platz; Ablenker aus demselben Satz.
-- `open-task`: eigene Sätze und Texte.
+- `open-task`: Lage mit Adressat und Material, Checkliste mit Inhalt statt Form (auch bei Abwägungen: beide
+  Entscheidungen gelten, wenn die Gegenseite bedacht ist). Vorbild: die Seiten dieser App.
 
 ## Rules for exercise data
 
@@ -57,7 +66,7 @@ Gegenargument, Entkräftung. Überredung wird nur wiederholt (E08).
 
 ## Figures
 
-Keine Bilder; Tabellen für Regeln.
+Keine Bilder; höchstens eine Tabelle je Seite als Werkzeug.
 
 ## Sources
 
@@ -67,7 +76,7 @@ und Fachleute sind erfunden und so formuliert, dass sie keine Tatsachen über di
 ## Adding a chapter or round
 
 1. Ordner `src/<kapitel>/` mit `chapter.yaml`, in `app.yaml` eintragen.
-2. Seiten nach „Content structure“; Streitfragen nur in `streitfragen.yaml`.
+2. Seiten nach „Content structure“, der rote Faden zur Seite davor zuerst; Streitfragen nur in `streitfragen.yaml`.
 3. 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie Skill
    `lernapps-explainer-self-assessment` sagt.
 4. `npx vp test`, `npx vp build`, `npx --no -- lernapps check`, commit.
@@ -75,4 +84,6 @@ und Fachleute sind erfunden und so formuliert, dass sie keine Tatsachen über di
 ## Rules learned from mistakes
 
 - Der richtige Eintrag einer Datenliste stand nicht an erster Stelle: Nach jeder Änderung jede Szene einzeln lesen.
+- Die Erklärung beantwortet den Fund, verrät aber keine spätere Übung (leserbrief/pruefen: Mikas Mängel).
+- Die richtige Option ist nicht die längste.
 - Neue Datenzeilen verschieben, welche Aufgabe seed 1 zeigt: `examples` neu berechnen.

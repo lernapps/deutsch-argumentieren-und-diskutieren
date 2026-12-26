@@ -7,43 +7,61 @@ scope: |
   Gegenargument kommt und was man darauf antwortet. Ein Stichwortzettel hält fest: meine These, meine zwei Argumente,
   das stärkste Gegenargument, meine Antwort.
 blocks:
+  - type: text
+    text: |
+      Im Leserbrief hattest du Zeit zum Nachdenken. In einer Diskussion widerspricht dir jemand sofort, und wer dann zum ersten
+      Mal über den Einwand nachdenkt, gerät ins Stocken. Darauf kannst du dich vorbereiten.
+
   - type: section
     id: einstieg
-    title: Was kommt von drüben?
+    title: Gut begründet und trotzdem stumm
     blocks:
+      - type: example
+        title: In der Klassenstunde (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Mia:** „Die Pause soll zehn Minuten länger werden. Man kann in Ruhe essen, sich bewegen und danach besser
+              aufpassen.“
+
+              **Cem:** „Dann ist die Schule später aus, und ich verpasse den Bus.“
+
+              **Mia:** „Äh … aber man kann dann in Ruhe essen.“
       - type: single-choice
         id: vb-raten
-        text: "Du bist dafür, dass die Pause zehn Minuten länger wird. Welches Argument wird die Gegenseite wohl bringen?"
+        text: Mia hat drei Gründe und kommt trotzdem ins Stocken. Warum?
         options:
-          - text: "Eine längere Pause gibt allen mehr Zeit, in Ruhe zu essen."
+          - text: Für ihre Meinung hatte sie viel zu wenige Gründe gesammelt.
             correct: false
-            info: "Das spricht für deine Seite, die Gegenseite würde es nicht nennen."
-          - text: "Dann wäre der Unterricht später zu Ende, und manche verpassen den Bus."
+            info: Drei Gründe sind genug. Keiner davon hat aber mit dem Bus zu tun.
+          - text: Sie hatte nur über ihre Seite nachgedacht und nicht über die andere.
             correct: true
-            info: "Das spricht gegen deinen Vorschlag. Darauf solltest du eine Antwort haben."
-          - text: "Manche Kinder essen lieber Äpfel als belegte Brote."
+            info: Auf den Bus war sie nicht vorbereitet.
+          - text: Ihren schwersten Grund hatte sie nicht ans Ende gestellt.
             correct: false
-            info: "Das stimmt vielleicht, hat aber mit der Pausenlänge nichts zu tun."
-        explanation: Wer das Gegenargument kennt, wird davon nicht überrascht.
+            info: Auch in anderer Reihenfolge hätte keiner ihrer Gründe auf den Bus geantwortet.
+        explanation: Eigene Gründe allein beantworten keinen Einwand.
   - type: section
     id: regel
     title: Der Stichwortzettel
     blocks:
+      - type: text
+        text: |
+          Mias Gründe sind nicht falsch, aber keiner antwortet auf den Bus. Wer sich vorbereitet, legt deshalb auch die
+          Gründe der anderen auf die Waage und fragt: Welcher davon wiegt am schwersten, und was antworte ich? Dafür
+          reichen Stichworte. In einer Diskussion liest niemand einen Text ab.
       - type: table
-        caption: Stichwortzettel für eine Diskussion über längere Pausen
+        caption: Mias Stichwortzettel, mit Vorbereitung
         header: [Feld, Stichworte]
         rowHeaders: true
         rows:
           - ["Meine These", "Pause zehn Minuten länger"]
           - ["Argument 1", "in Ruhe essen"]
-          - ["Argument 2, stärker", "danach besser aufpassen, Testwoche"]
+          - ["Argument 2, stärker", "danach besser aufpassen"]
           - ["Gegenargument", "Bus wird verpasst"]
           - ["Meine Antwort", "erste Stunde zehn Minuten früher"]
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: "Nur die eigene Seite sammeln. Dann steht man beim ersten Gegenargument ohne Antwort da."
+      - type: text
+        text: "**Merke: Leg dir die Antwort auf das stärkste Gegenargument zurecht, bevor die Diskussion beginnt.**"
   - type: section
     id: uebung
     title: Übungen
@@ -90,21 +108,32 @@ blocks:
             correct: true
             info: "So wechseln die Zuständigen von selbst."
         explanation: Frag bei jeder Antwort, ob sich danach am Problem etwas ändert.
+  - type: section
+    id: selbst
+    title: "Vor der Diskussion am Freitag"
+    blocks:
       - type: open-task
         id: vb-zettel
         task: |
-          Die Frage lautet: „Soll die Klasse einmal im Monat draußen lernen?“ Such dir eine Seite aus und schreib deinen
-          Stichwortzettel: These, zwei Argumente, das stärkste Gegenargument und deine Antwort.
+          Am Freitag fragt die Klasse: „Soll es einmal im Monat eine Unterrichtsstunde draußen geben?“ Du bist dafür. Im
+          Klassenchat steht schon (ausgedacht):
+
+          - **Ali:** „Als wir draußen Pflanzen bestimmt haben, habe ich endlich Ahorn und Linde unterscheiden können.“
+          - **Bea:** „Draußen gibt es Mücken.“
+          - **Can:** „Neben dem Hof ist bis zum Sommer eine Baustelle. Da versteht man kein Wort.“
+          - **Dora:** „Mein Fahrrad hat einen Platten.“
+
+          Schreib deinen Stichwortzettel: These, zwei Argumente, das stärkste Gegenargument und deine Antwort.
         points:
-          - text: Meine These sagt klar, wofür ich bin.
-            source: /argument/beleg/#regel
-          - text: Ich habe zwei Argumente, das stärkere steht an zweiter Stelle.
-            source: /ordnen/steigern/#regel
-          - text: Ich habe ein Gegenargument, das wirklich gegen mich spricht.
+          - text: "Als stärkstes Gegenargument habe ich Cans Baustelle gewählt: Wenn man nichts versteht, lernt niemand. Mücken stören nur."
             source: /diskussion/vorbereiten/#regel
-          - text: Meine Antwort passt genau zu diesem Gegenargument.
-            source: /diskussion/entkraeften/#regel
+          - text: "Meine Antwort löst genau den Lärm, zum Beispiel mit einem ruhigen Ort weiter weg oder mit dem Beginn nach der Baustelle."
+            source: /diskussion/vorbereiten/#regel
+          - text: "Alis Erlebnis stützt eines meiner zwei Argumente. Doras Platten lasse ich weg, er hat mit der Frage nichts zu tun."
+            source: /argument/beleg/#regel
         solution: |
-          These: Einmal im Monat draußen lernen. Argument 1: Die Stunde wird abwechslungsreicher. Argument 2: Pflanzen
-          und Messen versteht man am echten Ding. Gegenargument: Bei Regen fällt die Stunde aus. Antwort: Für Regen gibt
-          es den Plan B im Klassenzimmer.
+          These: einmal im Monat eine Stunde draußen.
+          Argument 1: Abwechslung zum Klassenzimmer.
+          Argument 2: An echten Dingen versteht man mehr (Beispiel: Ali, Ahorn und Linde).
+          Gegenargument: Baustellenlärm neben dem Hof.
+          Antwort: bis zum Sommer in den Park hinter der Turnhalle, weit weg von der Baustelle.
