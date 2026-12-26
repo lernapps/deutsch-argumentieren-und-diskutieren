@@ -2,10 +2,16 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: die schriftliche Stellungnahme."
 recap: deutsch/schriftlich-stellung-nehmen
+recapTitles:
+  deutsch/schriftlich-stellung-nehmen: "Schriftlich Stellung nehmen"
 scope: |
   Kurze Wiederholung: In einer schriftlichen Stellungnahme nennt man die Frage, sagt seine Meinung, stützt sie mit
   Argumenten aus Begründung und Beispiel und endet mit einer Zusammenfassung oder einem Wunsch.
 blocks:
+  - type: text
+    text: |
+      Willst du etwas ändern, etwa in der Klasse oder zu Hause, reicht „Ich will aber“ selten. In diesem Kapitel baust du
+      Argumente, die halten. Dafür brauchst du die Stellungnahme.
   - type: text
     text: |
       Kannst du das schon? **Schriftliche Stellungnahme:** Ich kann schriftlich zu einer Frage Stellung nehmen und
@@ -22,3 +28,9 @@ blocks:
           "Denn wir lernen, Verantwortung zu übernehmen. In unserer Klasse gießt jede Woche ein anderes Kind den Farn.",
         ]
       - ["Schluss: Zusammenfassung oder Wunsch", "Deshalb wünsche ich mir eine Pflanze."]
+  - type: definition
+    term: These
+    explanation: "Deine Meinung in einem Satz. Sie antwortet auf: Was meine ich?"
+  - type: definition
+    term: Begründung
+    explanation: "Der Grund für die These. Sie antwortet auf: Warum?"

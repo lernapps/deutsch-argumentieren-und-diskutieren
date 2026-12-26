@@ -7,30 +7,53 @@ scope: |
   Schluss mit Forderung oder Appell. Sein Ton ist sachlich: keine Beschimpfungen, keine Vorwürfe, keine
   Umgangssprache. Man prüft Teil für Teil.
 blocks:
+  - type: text
+    text: |
+      Du kennst die vier Teile. Ob dein Brief ernst genommen wird, hängt aber auch daran, wie er klingt und ob etwas den
+      guten Grund verdeckt. Lies ihn deshalb vor dem Abschicken so, wie die Redaktion ihn liest.
+
   - type: section
     id: einstieg
-    title: Zwei Töne
+    title: Mikas Brief
     blocks:
+      - type: example
+        title: So will Mika ihn abschicken (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Betreff:** Schulweg
+
+              Sehr geehrte Redaktion,
+
+              ich habe neulich was über den Schulweg gelesen. Das ist doch total doof gelaufen. Ich bin gegen die neue
+              Baustelle am Markt, denn die Busse fahren Umwege und viele kommen zu spät. Außerdem finde ich die Bagger auf der Baustelle sehr laut.
+
+              Mit freundlichen Grüßen
+
+              Mika
       - type: single-choice
         id: lp-ton
-        text: "Welcher Satz passt in einen Leserbrief über eine gestrichene Buslinie?"
+        text: In diesem Brief steckt ein starker Grund, den man beim Lesen leicht übersieht. Welcher ist es?
         options:
-          - text: "Im Rathaus hat beim Bus offenbar wieder niemand nachgedacht."
+          - text: "„Ich bin gegen die neue Baustelle am Markt.“"
             correct: false
-            info: "Ein Vorwurf ohne Grund. Damit hört niemand auf die Argumente."
-          - text: "Ohne die Linie 4 müssen viele Kinder eine halbe Stunde länger laufen."
+            info: "Das ist Mikas Meinung, noch kein Grund."
+          - text: "„Die Busse fahren Umwege und viele kommen zu spät.“"
             correct: true
-            info: "Eine Tatsache, ruhig formuliert, mit der Folge für viele."
-          - text: "Wer so etwas beschließt, sollte sich wirklich einmal schämen."
+            info: "Viele sind betroffen, und sie verpassen Unterricht."
+          - text: "„Außerdem finde ich die Bagger auf der Baustelle sehr laut.“"
             correct: false
-            info: "Das greift Personen an und nennt kein Argument."
-        explanation: Im Leserbrief überzeugen Gründe, nicht Beschimpfungen.
+            info: "Das ist ein Grund, aber ein leichter. Stell die drei Fragen."
+        explanation: Der Grund ist gut. Die Frage ist, was um ihn herum steht.
   - type: section
     id: regel
-    title: Prüfen mit Fragen
+    title: Prüfen mit fünf Fragen
     blocks:
       - type: text
-        text: Geh den Brief Teil für Teil durch.
+        text: |
+          Eine Redaktion liest nicht nur den Grund. Sie merkt auch, ob sie weiß, worum es geht, ob jemand sachlich bleibt
+          und was am Ende verlangt wird. Wer sich beschimpft fühlt, hört auf keinen Grund mehr. Deshalb prüfst du einen
+          Brief Teil für Teil:
       - type: table
         caption: Prüffragen für einen Leserbrief
         header: [Teil, Frage]
@@ -41,30 +64,15 @@ blocks:
           - ["Argumente", "Haben sie Begründungen, steigen sie, passen sie zusammen?"]
           - ["Schluss", "Steht da eine Forderung oder ein Appell?"]
           - ["Ton", "Ist er sachlich, höflich und ohne Umgangssprache?"]
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: "Nur den Inhalt prüfen und den Ton vergessen. Ein gutes Argument im Schimpfton überzeugt kaum."
+      - type: text
+        text: "**Merke: Ein guter Grund wirkt nur, wenn der Rest des Briefs ihn nicht verdeckt.**"
   - type: section
     id: uebung
-    title: Der Brief von Mika
+    title: Übungen
     blocks:
-      - type: text
-        text: |
-          **Betreff:** Schulweg
-
-          Sehr geehrte Redaktion,
-
-          ich habe neulich was über den Schulweg gelesen. Das ist doch total doof gelaufen. Ich bin gegen die neue
-          Baustelle am Markt, denn die Busse fahren Umwege und viele kommen zu spät. Außerdem finde ich Bagger laut.
-
-          Mit freundlichen Grüßen
-
-          Mika
       - type: multiple-choice
         id: lp-maengel
-        text: Was fehlt oder stimmt nicht in Mikas Brief?
+        text: Lies Mikas Brief oben noch einmal. Was fehlt oder stimmt nicht?
         options:
           - text: "Der Bezug: Titel, Zeitung und Datum fehlen."
             correct: true
@@ -113,18 +121,34 @@ blocks:
             correct: false
             info: "Wieder Umgangssprache, und es wird nichts gefordert."
         explanation: Der Schluss sagt, was geschehen soll.
+  - type: section
+    id: selbst
+    title: "Robin bittet um Rat"
+    blocks:
       - type: open-task
         id: lp-verbessern
         task: |
-          Schreib Mikas ersten Satz nach der Anrede neu, mit vollständigem Bezug. Erfinde Titel, Zeitung und Datum.
-          Schreib danach die sachliche Fassung von „Das ist doch total doof gelaufen.“
+          Robin zeigt dir einen Brief, bevor er an den Anzeiger geht (ausgedacht):
+
+          „Sehr geehrte Redaktion,
+          in Ihrem Artikel ‚Hallenbad soll sonntags schließen‘ im Anzeiger vom 2. Februar schreiben Sie, dass die Stadt so Geld
+          sparen will. Das halte ich für falsch. Das Bad darf sonntags nicht schließen, weil man ein Bad sonntags einfach nicht
+          schließen darf. Viele haben nur sonntags Zeit: In einer Umfrage des Schwimmvereins sagten das 80 von 120 Mitgliedern.
+          Wer so etwas plant, kann wohl selbst nicht schwimmen.
+          Mit freundlichen Grüßen
+          Robin“
+
+          Schreib Robin, was gelungen ist und was anders werden muss. Formuliere neu, was du ändern würdest.
         points:
-          - text: Mein Satz nennt Titel, Zeitung und Datum.
-            source: /leserbrief/aufbau/#regel
-          - text: Der Satz beginnt nach dem Komma der Anrede klein.
-            kind: form
-          - text: Die zweite Fassung ist sachlich und ohne Umgangssprache.
+          - text: "Gelungen: Der Bezug ist vollständig, und die Umfrage belegt, dass viele nur sonntags Zeit haben."
             source: /leserbrief/pruefen/#regel
+          - text: "Der Satz mit „weil man ein Bad sonntags einfach nicht schließen darf“ ist ein Zirkel und kann weg."
+            source: /argument/pruefen/#regel
+          - text: "„kann wohl selbst nicht schwimmen“ greift Menschen an und nennt keinen Grund."
+            source: /leserbrief/pruefen/#regel
+          - text: "Am Ende fehlt, was geschehen soll. Ich habe eine Forderung oder einen Appell zum Sonntag geschrieben."
+            source: /leserbrief/aufbau/#regel
         solution: |
-          „in Ihrem Artikel ‚Baustelle am Markt‘ im Stadtboten vom 4. September berichten Sie über die neuen Umwege.
-          Diese Umwege halte ich für ein Problem.“
+          „Robin, dein Bezug stimmt, und die Umfrage ist stark. Streich den ‚weil‘-Satz, er sagt zweimal dasselbe. Auch der letzte
+          Satz muss weg, er beleidigt und erklärt nichts. Schreib stattdessen: ‚Ich bitte die Stadt, das Bad wenigstens am
+          Sonntagvormittag offen zu lassen.‘“

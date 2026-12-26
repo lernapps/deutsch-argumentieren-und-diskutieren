@@ -7,31 +7,50 @@ scope: |
   als das eigene Argument, oder man nennt einen Ausweg. Danach folgt ein eigenes Argument. Wiederholen ist keine
   Entkräftung.
 blocks:
+  - type: text
+    text: |
+      Du weißt jetzt, was die Gegenseite sagen wird. Bleibt die Frage, was du antwortest, wenn jemand mit „Aber …“ kommt,
+      damit der Einwand nicht einfach stehen bleibt.
+
   - type: section
     id: einstieg
-    title: Welche Antwort trifft?
+    title: Zwei Antworten auf denselben Einwand
     blocks:
+      - type: example
+        title: Im Klassenrat (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Ben:** „Ein Klassentier geht nicht, weil es am Wochenende allein ist.“
+
+              **Ada:** „Ein Klassentier ist aber toll, fast alle wollen eines!“
+
+              **Cem:** „Am Wochenende nimmt es reihum eine Familie mit nach Hause.“
       - type: single-choice
         id: ek-raten
-        text: "Jemand sagt: „Ein Klassentier geht nicht, weil es am Wochenende allein ist.“ Welche Antwort trifft das?"
+        text: Ada und Cem sind beide für das Tier. Was bleibt von Bens Sorge übrig?
         options:
-          - text: "Jedes Wochenende nimmt eine andere Familie das Tier mit nach Hause."
+          - text: "Nach Cems Antwort bleibt sie ganz, denn er lobt das Tier mit keinem Wort."
+            correct: false
+            info: Lob ändert nichts am Wochenende. Cem spricht genau davon.
+          - text: "Nach beiden Antworten bleibt sie ganz, denn Ben hat mit dem Wochenende recht."
+            correct: false
+            info: Dass es ein Wochenende gibt, stimmt. Cem zeigt aber, wie das Tier dann versorgt ist.
+          - text: "Nach Adas Antwort bleibt sie ganz, denn am Wochenende ist das Tier weiter allein."
             correct: true
-            info: "Die Antwort löst genau das Problem, das genannt wurde."
-          - text: "Ein Klassentier ist aber toll, und fast alle wünschen sich eines."
-            correct: false
-            info: "Das Wochenende bleibt ungelöst. Wünsche helfen dem Tier nicht."
-          - text: "In der Schule füttern es unter der Woche viele Kinder sehr gern."
-            correct: false
-            info: "Das sagt nichts über Samstag und Sonntag."
-        explanation: Eine Entkräftung antwortet auf genau das, was die Gegenseite sagt.
+            info: Ada sagt, was für das Tier spricht, aber nichts zum Wochenende.
+        explanation: Eine Antwort hilft nur, wenn sie das trifft, was gesagt wurde.
   - type: section
     id: regel
-    title: Drei Wege
+    title: Drei Wege, einen Einwand zu treffen
     blocks:
       - type: definition
         term: Entkräften
-        explanation: "Auf ein Gegenargument antworten: Es stimmt nicht, wiegt weniger oder lässt sich lösen."
+        explanation: "So auf ein Gegenargument antworten, dass es danach weniger oder gar nicht mehr zählt."
+      - type: text
+        text: |
+          Ada wiederholt, wie schön sie das Tier findet. Cem antwortet auf genau das Problem und nimmt ihm so die Kraft: Er
+          **entkräftet** das Gegenargument. Welchen Weg du nimmst, hängt davon ab, was du ehrlich sagen kannst:
       - type: table
         caption: Drei Wege, ein Gegenargument zu entkräften
         header: [Weg, Beispiel]
@@ -40,12 +59,10 @@ blocks:
           - ["Es wiegt weniger", "„Man muss Stühle tragen.“ – „Das ist wenig gegen eine Stunde an der Luft.“"]
           - ["Es gibt einen Ausweg", "„Bei Regen fällt alles aus.“ – „Dann nehmen wir den Pavillon.“"]
       - type: text
-        text: Erst entkräften, dann mit einem **eigenen Argument** weitermachen. So bleibt dein Grund im Gespräch.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: "Die eigene Meinung lauter wiederholen: „Das kostet zu viel.“ – „Ich will es aber trotzdem!“ Die Kosten bleiben unberührt."
+        text: |
+          Danach machst du mit einem eigenen Argument weiter, damit wieder dein Grund im Gespräch ist.
+
+          **Merke: Erst das treffen, was die andere Person gesagt hat, dann das Eigene.**
   - type: section
     id: uebung
     title: Übungen
@@ -71,20 +88,31 @@ blocks:
         examples:
           accepted: [{ "seed": 1, "answer": { "entkraeftung": "start-pro1-x", "eigenes": "start-contra1-b" } }]
           rejected: [{ "seed": 1, "answer": { "entkraeftung": "start-contra1-b", "eigenes": "start-pro1-x" } }]
+  - type: section
+    id: selbst
+    title: "Kein Rad auf dem Hof?"
+    blocks:
       - type: open-task
         id: ek-eigene
         task: |
-          Thema: Die Schule will das Fahrradfahren auf dem Hof verbieten. Du bist dagegen. Jemand sagt: „Radfahren
-          auf dem Hof ist gefährlich für die Kleinen.“ Schreib oder sprich eine Entkräftung und danach ein eigenes
-          Argument.
+          Die Schule will das Radfahren auf dem Hof verbieten. Du bist dagegen. In der Versammlung sagt Herr Brandt: „Das ist zu
+          gefährlich. Die Kleinen rennen überall herum.“ Du hast zwei Notizen (ausgedacht):
+
+          - Der Hausmeister hat im letzten Jahr keinen Unfall mit einem Rad aufgeschrieben.
+          - Am Rand des Hofs führt ein Weg zu den Ständern, auf dem niemand spielt.
+
+          Schreib oder sprich deine Antwort an Herrn Brandt und danach ein eigenes Argument. Schreib dann für dich auf, was die
+          Notiz des Hausmeisters **nicht** beweist.
         points:
-          - text: Meine Antwort nennt die Gefahr für die Kleinen und geht darauf ein.
+          - text: "Ich nehme die Sorge um die Kleinen ernst und antworte darauf, zum Beispiel mit dem Weg am Rand als Ausweg."
             source: /diskussion/entkraeften/#regel
-          - text: Ich nutze einen der drei Wege.
-            source: /diskussion/entkraeften/#regel
-          - text: Mein eigenes Argument bringt etwas Neues.
+          - text: "Kein aufgeschriebener Unfall beweist nicht, dass nichts passieren kann oder dass es nie knapp war."
             source: /argument/pruefen/#regel
+          - text: "Mein eigenes Argument bringt etwas Neues und handelt nicht noch einmal von der Gefahr."
+            source: /diskussion/entkraeften/#regel
         solution: |
-          „Stimmt, die Kleinen müssen geschützt werden. Deshalb könnte das Rad nur an der Seite geschoben oder auf
-          einer markierten Spur gefahren werden. Außerdem kommt man so schneller zu den Ständern, und niemand muss das
-          Rad draußen anschließen.“
+          „Die Kleinen müssen geschützt werden, da haben Sie recht. Deshalb könnten Räder nur noch auf dem Weg am Rand fahren,
+          dort spielt niemand. Außerdem kommen so alle schnell zu den Ständern und niemand muss sein Rad draußen an der Straße
+          anschließen.“
+
+          Für mich: Dass nichts aufgeschrieben ist, heißt nicht, dass nie jemand fast angefahren wurde.

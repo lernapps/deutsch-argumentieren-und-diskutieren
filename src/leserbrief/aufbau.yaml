@@ -8,55 +8,71 @@ scope: |
   Schluss mit Forderung oder Appell, Grußformel und Name. Eine Forderung sagt, was geschehen soll. Ein Appell ruft die
   Lesenden auf, etwas zu tun.
 blocks:
+  - type: text
+    text: |
+      Argumente ordnen kannst du. Bisher saß dir jemand gegenüber, der wusste, worum es geht. Steht aber etwas in der Zeitung,
+      das deine Bücherei oder dein Freibad betrifft, schreibst du an die Redaktion, und die kennt dich nicht.
+
   - type: section
     id: einstieg
-    title: Worauf antwortet er?
+    title: Eine Zuschrift gibt Rätsel auf
     blocks:
+      - type: example
+        title: Post an die Redaktion (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              „Sehr geehrte Redaktion,
+              das sehe ich anders. Die Bücherei muss nachmittags länger offen sein, weil viele zu Hause keinen ruhigen Platz
+              haben.
+              Mit freundlichen Grüßen
+              Alex Muster“
       - type: single-choice
         id: la-bezug
-        text: "Ein Brief an die Zeitung beginnt so: „Das sehe ich anders. Die Bücherei muss länger offen sein.“ Was weiß die Redaktion dann noch nicht?"
+        text: Die Redaktion versteht die Meinung und kann mit dem Brief trotzdem wenig anfangen. Was fehlt ihr?
         options:
           - text: "Auf welchen Artikel die Person antwortet."
             correct: true
-            info: "Die Zeitung hat viele Artikel gedruckt. Ohne Titel und Datum weiß niemand, welcher gemeint ist."
+            info: "Die Zeitung hat viele Artikel gedruckt. „Das sehe ich anders“ kann jeden davon meinen."
           - text: "Welche Meinung die Person zur Bücherei hat."
             correct: false
             info: "Die Meinung steht da: Die Bücherei muss länger offen sein."
-          - text: "Ob die Person höflich oder unhöflich schreibt."
+          - text: "Aus welchem Grund die Person das verlangt."
             correct: false
-            info: "Der Ton ist zu erkennen. Gefehlt hat etwas anderes."
-        explanation: Dafür gibt es den Bezug.
+            info: "Ein Grund steht da: Viele haben zu Hause keinen ruhigen Platz."
+        explanation: Ohne Anlass weiß niemand, worauf der Brief antwortet.
   - type: section
     id: regel
-    title: Vier Teile im Text
+    title: Was die Redaktion wissen muss
     blocks:
       - type: definition
         term: Bezug
-        explanation: "Titel, Zeitung und Datum des Artikels, auf den du antwortest."
+        explanation: "Titel, Zeitung und Datum des Artikels, auf den du antwortest, am besten mit seiner Aussage."
       - type: text
-        text: Nach Betreff und Anrede („Sehr geehrte Redaktion,“) kommen vier Teile. Am Ende stehen Grußformel und Name.
+        text: |
+          Eine Redakteurin liest deinen Brief mit vier Fragen im Kopf: Worum geht es? Was meinst du? Warum? Und was soll
+          nun passieren? In dieser Reihenfolge antwortest du. Davor stehen Betreff und Anrede, dahinter Gruß und Name, wie
+          bei jedem sachlichen Brief.
       - type: table
         caption: Die vier Teile eines Leserbriefs
         header: [Teil, Aufgabe, Beispiel]
         rows:
           - [
               "**Bezug**",
-              "Titel, Zeitung, Datum",
+              "Worum geht es?",
               "in Ihrem Artikel „Kein Platz für Räder“ im Stadtboten vom 3. Mai schreiben Sie …",
             ]
-          - ["**Position**", "Meine Meinung", "Ich finde, die Stadt muss handeln."]
-          - ["**Argumente**", "steigernd geordnet", "Zunächst … Vor allem aber …"]
-          - ["**Schluss**", "Forderung oder Appell", "Die Stadt sollte noch in diesem Jahr neue Ständer aufstellen."]
+          - ["**Position**", "Was meine ich?", "Ich finde, die Stadt muss handeln."]
+          - ["**Argumente**", "Warum? (steigernd)", "Zunächst … Vor allem aber …"]
+          - ["**Schluss**", "Was soll passieren?", "Die Stadt sollte noch in diesem Jahr neue Ständer aufstellen."]
       - type: definition
         term: Appell
-        explanation: Ein Aufruf an die Lesenden, etwas zu tun.
+        explanation: Ein Aufruf an die Lesenden, selbst etwas zu tun.
       - type: text
-        text: Eine **Forderung** sagt, was geschehen soll. Ein **Appell** ruft die Lesenden auf, etwas zu tun.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: "Den Bezug nur andeuten („neulich stand etwas in der Zeitung“) oder ihn ganz vergessen."
+        text: |
+          Der Schluss ist entweder eine **Forderung**, die sagt, was geschehen soll, oder ein Appell.
+
+          **Merke: Man muss deinen Brief verstehen, ohne den Artikel neben sich zu haben.**
   - type: section
     id: uebung
     title: Übungen
@@ -116,18 +132,29 @@ blocks:
             correct: true
             info: "Die Lesenden sollen selbst etwas tun."
         explanation: Ein Appell spricht die Lesenden direkt an.
+  - type: section
+    id: selbst
+    title: "Das Freibad öffnet später"
+    blocks:
       - type: open-task
         id: la-eigener-bezug
         task: |
-          Im Stadtboten vom 8. Juni stand der Artikel „Freibad bleibt länger geschlossen“. Du bist anderer Meinung.
-          Schreib den Bezugssatz und deine Position in zwei Sätzen.
+          Im Stadtboten vom 8. Juni steht (ausgedacht):
+
+          „**Freibad öffnet erst im Juli.** Eine Pumpe muss ersetzt werden, und das Teil kommt später als geplant. Die
+          Schwimmkurse für Kinder im Juni fallen deshalb aus.“
+
+          Du wärst in einem dieser Kurse gewesen. Schreib den Anfang deines Leserbriefs, also Bezug und Position, und dann den
+          Schluss.
         points:
-          - text: Mein Bezug nennt Titel, Zeitung und Datum.
+          - text: "Mein Bezug nennt „Freibad öffnet erst im Juli“, den Stadtboten, den 8. Juni und den Grund: eine Pumpe."
             source: /leserbrief/aufbau/#regel
-          - text: Ich sage, was der Artikel schreibt, auf das ich antworte.
+          - text: "Meine Position sagt klar, was ich an den ausfallenden Kursen oder der späten Öffnung nicht hinnehme oder verstehe."
             source: /leserbrief/aufbau/#regel
-          - text: Meine Position ist in einem klaren Satz formuliert.
+          - text: "Mein Schluss verlangt etwas, das in dieser Lage hilft, zum Beispiel neue Termine für die ausgefallenen Kurse."
             source: /leserbrief/aufbau/#regel
         solution: |
-          „In Ihrem Artikel ‚Freibad bleibt länger geschlossen‘ im Stadtboten vom 8. Juni schreiben Sie, das Bad
-          öffne erst im Juli. Ich finde, es muss früher öffnen.“
+          „In Ihrem Artikel ‚Freibad öffnet erst im Juli‘ im Stadtboten vom 8. Juni schreiben Sie, dass wegen einer Pumpe die
+          Schwimmkurse im Juni ausfallen. Ich finde, die Kinder dürfen ihren Kurs dadurch nicht verlieren.“
+
+          Schluss: „Die Stadt sollte jedem Kind aus den ausgefallenen Kursen einen neuen Termin im Sommer anbieten.“

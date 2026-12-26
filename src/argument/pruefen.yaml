@@ -8,52 +8,59 @@ scope: |
   genau das, was die Begründung sagt, nicht nur dasselbe Thema? Ein Argument kann man für beide Seiten einer Frage
   bauen.
 blocks:
+  - type: text
+    text: |
+      Du weißt, woraus ein Argument besteht. Drei Teile hintereinander reichen aber nicht: Im Klassenrat klingt manches gut,
+      und alle nicken, obwohl gar nichts begründet wurde.
+
   - type: section
     id: einstieg
-    title: Da stimmt etwas nicht
+    title: Zwei Wortmeldungen
     blocks:
-      - type: single-choice
-        id: ap-raten
-        text: "„Hausaufgaben sind schlecht, weil sie nicht gut sind.“ Was fehlt diesem Argument?"
-        options:
-          - text: Ein Beispiel, das an einem Fall zeigt, dass es so ist.
-            correct: false
-            info: Ein Beispiel stützt eine Begründung. Hier gibt es aber noch gar keine, die es stützen könnte.
-          - text: Eine These, denn der Satz sagt nicht, was gemeint ist.
-            correct: false
-            info: "Die These ist da: „Hausaufgaben sind schlecht.“"
-          - text: Eine Begründung, denn „nicht gut“ heißt dasselbe wie „schlecht“.
-            correct: true
-            info: "Nach dem „weil“ steht die These noch einmal. Auf „Warum?“ antwortet der Satz nicht."
-        explanation: Ein „weil“ macht noch keine Begründung.
-  - type: section
-    id: regel
-    title: Drei Fragen zum Prüfen
-    blocks:
-      - type: text
-        text: Geh ein Argument der Reihe nach durch. Jede Frage findet einen anderen Fehler.
-      - type: table
-        caption: So prüfst du ein Argument
-        header: [Frage, "Fehler, so klingt er"]
-        rows:
-          - ["Antwortet die Begründung auf „Warum?“", "Zirkel: „Sport tut gut, weil Sport einfach gesund macht.“"]
-          - ["Spricht sie für dieselbe Seite wie die These?", "These dafür, Begründung dagegen."]
-          - [
-              "Zeigt Beispiel oder Beleg genau diese Begründung?",
-              "Begründung: Der Weg ist sicherer. Beleg: Er kostet 2000 Euro.",
-            ]
-      - type: text
-        text: "Auch Druck ist kein Grund: Wer droht, schmeichelt oder etwas verspricht, **überredet** nur."
-      - type: definition
-        term: Zirkel
-        explanation: "Eine Begründung, die die These nur mit anderen Wörtern wiederholt. Sie dreht sich im Kreis."
-      - type: note
-        title: Typischer Fehler
+      - type: example
+        title: Im Klassenrat (ausgedacht)
         blocks:
           - type: text
             text: |
-              Dasselbe **Thema** reicht nicht. Ein Beleg über Radwege kann trotzdem zur falschen Begründung gehören. Frag:
-              Sieht man daran, dass **genau diese** Begründung stimmt?
+              **Nele:** „Wir brauchen Bänke auf dem Hof, weil auf einen Schulhof einfach Bänke gehören.“
+
+              **Jan:** „Wir brauchen Bänke auf dem Hof, weil viele in der Pause keinen Sitzplatz finden. Die
+              Klassensprecher haben nachgefragt: Eine Bank kostet 300 Euro.“
+      - type: single-choice
+        id: ap-raten
+        text: Beide sagen „weil“. Trotzdem stimmt bei beiden etwas nicht. Was?
+        options:
+          - text: Nele sagt gar nicht, was nun auf dem Hof geschehen soll. Jan nennt für seine Meinung keinen Grund.
+            correct: false
+            info: "Beide wollen Bänke, und Jan nennt einen Grund: die fehlenden Plätze."
+          - text: Neles Grund ist viel zu kurz, um etwas zu zählen. Jans Zahl ist zu klein, um ein Beleg zu sein.
+            correct: false
+            info: Auf Länge und Größe kommt es nicht an. Frag, was der Satz stützt.
+          - text: Neles Grund sagt nur ihre Meinung noch einmal. Jans letzter Satz zeigt etwas anderes als sein Grund.
+            correct: true
+            info: Nele dreht sich im Kreis, und Jans Zahl handelt vom Preis statt von den Plätzen.
+        explanation: Ein „weil“ und eine Zahl machen noch kein haltbares Argument.
+  - type: section
+    id: regel
+    title: Hält das Argument?
+    blocks:
+      - type: text
+        text: |
+          Hinter Neles „weil“ steht nichts Neues: Dass Bänke auf den Hof gehören, ist ja gerade ihre Meinung. Fragst du
+          noch einmal „Warum?“, kommt dieselbe Antwort.
+      - type: definition
+        term: Zirkel
+        explanation: "Eine Begründung, die die These nur mit anderen Wörtern wiederholt. Sie dreht sich im Kreis."
+      - type: text
+        text: |
+          Jan hat einen echten Grund, die fehlenden Plätze. Sein letzter Satz handelt auch von Bänken, zeigt aber, was
+          eine Bank kostet, und nicht, dass Plätze fehlen. Dasselbe Thema reicht also nicht.
+
+          Prüf deshalb der Reihe nach: Sagt der Grund nach „weil“ etwas Neues? Spricht er für dieselbe Seite wie die
+          These, also dafür, wenn du dafür bist? Und sieht man am Beispiel oder Beleg genau diesen Grund? Wer droht,
+          schmeichelt oder etwas verspricht, nennt übrigens gar keinen Grund, sondern **überredet** nur.
+
+          **Merke: Frag nicht, ob ein Satz gut klingt, sondern was er stützt.**
   - type: section
     id: uebung
     title: Übungen
@@ -134,22 +141,29 @@ blocks:
           - left: "Ihr solltet für den Ausflug stimmen, sonst rede ich nicht mehr mit euch. Letztes Jahr war er schön."
             right: "Drohung"
         explanation: Prüfe bei jedem Argument, ob Begründung und Beleg wirklich zu genau dieser These gehören.
+  - type: section
+    id: selbst
+    title: "Kims Entwurf"
+    blocks:
       - type: open-task
         id: ap-eigenes
         task: |
-          Frage aus der Schule: „Soll es vor der ersten Stunde eine stille Lesezeit geben?“ Such dir eine Seite aus und
-          schreib ein vollständiges Argument. Dann schreib eine Begründung für die **andere** Seite.
-        points:
-          - text: Meine These sagt klar, ob ich dafür oder dagegen bin.
-            source: /argument/beleg/#regel
-          - text: Meine Begründung antwortet auf „Warum?“ und wiederholt die These nicht.
-            source: /argument/pruefen/#regel
-          - text: Mein Beispiel oder Beleg zeigt genau diese Begründung.
-            source: /argument/pruefen/#regel
-          - text: Die Begründung für die andere Seite spricht wirklich gegen meine These.
-            source: /argument/pruefen/#regel
-        solution: |
-          Dafür: „Es soll eine Lesezeit geben, weil man dann ruhig in den Tag startet. Frau Sander hat notiert: In
-          der Testwoche musste sie in der ersten Stunde nur halb so oft um Ruhe bitten.“
+          Kim will in der Schülerzeitung für eine stille Lesezeit werben und bittet dich, den Entwurf vorher zu lesen
+          (ausgedacht):
 
-          Andere Seite: „Wer früh liest, muss früher da sein und schläft weniger.“
+          „Vor der ersten Stunde soll es eine stille Lesezeit geben. Erstens ist Lesen am Morgen gut, weil es einfach gut ist,
+          morgens zu lesen. Zweitens kommt man dann ruhiger in den Unterricht. Unsere Stadtbücherei hat nämlich 9000 Bücher.“
+
+          Schreib Kim zurück: Was hält bei „erstens“ und bei „zweitens“ nicht, und warum? Schlag für „zweitens“ einen neuen
+          letzten Satz vor.
+        points:
+          - text: "Erstens: „gut, weil es gut ist“ wiederholt nur die Meinung. Das ist ein Zirkel."
+            source: /argument/pruefen/#regel
+          - text: "Zweitens: Der Grund (ruhiger in den Unterricht) ist neu, aber die 9000 Bücher zeigen nichts über Ruhe."
+            source: /argument/pruefen/#regel
+          - text: "Mein neuer Satz zeigt, dass man nach dem Lesen ruhiger ist: als Fall oder mit der Angabe, woher man es weiß."
+            source: /argument/beleg/#regel
+        solution: |
+          „Hallo Kim, bei ‚erstens‘ drehst du dich im Kreis: Du sagst zweimal, dass Lesen am Morgen gut ist. Bei ‚zweitens‘ ist
+          der Grund gut, aber die Zahl der Bücher zeigt nicht, dass jemand ruhiger wird. Besser: ‚Frau Sander hat in der Testwoche
+          notiert, dass sie nach der Lesezeit nur halb so oft um Ruhe bitten musste.‘“

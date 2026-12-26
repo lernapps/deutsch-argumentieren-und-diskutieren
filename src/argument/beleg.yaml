@@ -10,66 +10,65 @@ scope: |
   ist, ist er ein Beispiel. Beides muss genau zu der Begründung passen, neben der es steht. Man kann ein Argument auch
   für die Gegenseite bauen.
 blocks:
+  - type: text
+    text: |
+      Eine Meinung sagen und begründen, das kennst du von der Stellungnahme. Was aber, wenn die Person, die entscheidet,
+      antwortet: „Ist das nicht nur bei dir so?“ Ob in der Schülervertretung oder zu Hause beim Verhandeln: Dann brauchst du
+      mehr als dein eigenes Erlebnis.
+
   - type: section
     id: einstieg
-    title: Was überzeugt mehr?
+    title: Zwei Nachrichten an die Schulleiterin
     blocks:
+      - type: example
+        title: Zweimal dieselbe Bitte (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Lara:** „Die Bücherei soll länger offen sein, weil viele zu Hause nicht in Ruhe lernen können. Gestern war
+              es bei uns so laut, dass ich auf der Treppe saß.“
+
+              **Ben:** „Die Bücherei soll länger offen sein, weil viele zu Hause nicht in Ruhe lernen können. Bei einer
+              Befragung sagten 120 von 400 Kindern, dass es zu Hause oft laut ist.“
+
+              Lara bekommt als Antwort: „Ist das nicht nur bei euch so?“
       - type: single-choice
         id: be-raten
-        text: "Die Schülervertretung hat 400 Kinder befragt. Lara will, dass die Bücherei länger öffnet, „weil es bei vielen zu Hause zu laut zum Lernen ist“. Welcher Satz zeigt am besten, dass das für viele stimmt?"
+        text: Die beiden Nachrichten fangen gleich an. Warum passt die Rückfrage bei Ben nicht?
         options:
-          - text: "„Gestern war es bei uns so laut, dass ich auf der Treppe gelernt habe.“"
+          - text: Bens letzter Satz klingt viel höflicher und vorsichtiger als der Satz von Lara.
             correct: false
-            info: Das ist ein einzelner Fall. Er zeigt, dass es Lara so ging, aber nicht, dass es vielen so geht.
-          - text: "„Ich finde wirklich, dass das ein ganz großes Problem für uns ist.“"
-            correct: false
-            info: Das sagt nur, wie wichtig Lara das findet. Es zeigt nichts.
-          - text: "„In der Befragung sagten 120 Kinder, dass es zu Hause oft laut ist.“"
+            info: Höflich sind beide. Frag, über wie viele Menschen der letzte Satz etwas sagt.
+          - text: Bens letzter Satz sagt, für wie viele Kinder das gilt und woher man es weiß.
             correct: true
-            info: Die Befragung gilt für viele Kinder auf einmal. Und man kann nachfragen, ob die Zahl stimmt.
-        explanation: Ein einzelner Fall zeigt, dass so etwas vorkommt. Eine Befragung zeigt, wie viele es betrifft.
+            info: Die Frage „Nur bei euch?“ ist damit schon beantwortet.
+          - text: Bens erster Satz sagt viel deutlicher als der von Lara, was nun geschehen soll.
+            correct: false
+            info: Der erste Satz ist bei beiden Wort für Wort gleich. Vergleich die letzten Sätze.
+        explanation: Die Nachrichten unterscheiden sich nur darin, womit die Begründung gestützt wird.
   - type: section
     id: regel
-    title: Beispiel und Beleg
+    title: Womit du eine Begründung stützt
     blocks:
-      - type: definition
-        term: These
-        explanation: "Deine Meinung in einem Satz. Sie antwortet auf: Was meine ich?"
-      - type: definition
-        term: Begründung
-        explanation: "Der Grund für die These. Sie antwortet auf: Warum?"
       - type: text
         text: |
-          Ein Argument hat drei Teile: die **These** (deine Meinung: Was meine ich?), die **Begründung** (Warum?) und
-          ein **Beispiel** oder einen **Beleg**, an dem man sieht, dass die Begründung stimmt. Die Begründung gilt
-          allgemein: Sie erzählt keinen Fall und nennt keine Quelle.
-      - type: table
-        caption: "Zwei Wege, die Begründung „In der Pause reichen die Sitzplätze nicht“ zu stützen"
-        header: [Art, So klingt sie]
-        rowHeaders: true
-        rows:
-          - [
-              "**Beispiel**: erzählt einen einzelnen Fall",
-              "Gestern fand Mia keinen Platz und setzte sich auf den Boden.",
-            ]
-          - [
-              "**Beleg**: sagt, woher man es weiß",
-              "Der Hausmeister hat nachgezählt: Auf dem Hof gibt es 40 Sitzplätze für 600 Kinder.",
-            ]
+          Vorne steht bei beiden die **These**, also die Meinung: Die Bücherei soll länger offen sein. Nach dem „weil“
+          folgt die **Begründung**, der Grund dafür. Sie gilt allgemein, erzählt also keinen Fall und nennt keine Quelle. Ob dieser Grund stimmt, muss sich noch zeigen, und hier trennen sich
+          die beiden.
+
+          Lara erzählt, was ihr einmal passiert ist. Das ist ein **Beispiel**: Man kann es sich gut vorstellen, aber es
+          zeigt nur einen Fall. Ben sagt, woher er es weiß, nämlich aus einer Befragung. Das ist ein **Beleg**. Er stützt
+          meist stärker, weil er für viele gilt und man ihn nachprüfen kann.
       - type: definition
         term: Beleg
         explanation: "Eine Angabe, die sagt, woher man etwas weiß: eine Zählung oder Befragung, ein Schriftstück oder eine Fachperson, also jemand, der sich damit auskennt."
       - type: text
         text: |
-          Ein Beleg stützt meist **stärker** als ein Beispiel, weil er für mehr als einen Fall gilt und man ihn
-          nachprüfen kann. Passt er aber nicht zur Begründung, nützt er nichts.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Eine Zahl macht aus einem Fall noch keinen Beleg. „Ich habe zehn Minuten angestanden“ erzählt, was **einer
-              Person einmal** passiert ist. Das ist ein Beispiel.
+          Eine Zahl allein macht noch keinen Beleg: „Ich habe zehn Minuten angestanden“ bleibt ein einzelner Fall. Und
+          auch ein Beleg hilft nur, wenn er genau zu der Begründung passt, neben der er steht. These, Begründung und
+          Beispiel oder Beleg zusammen sind ein **Argument**.
+
+          **Merke: Frag beim letzten Satz: Zeigt er einen Fall, oder sagt er, woher man es über viele weiß?**
   - type: section
     id: uebung
     title: Übungen
@@ -168,18 +167,31 @@ blocks:
                 "answer": { "these": "these-pro", "begruendung": "start-pro1-e", "beispiel": "start-pro1-b" },
               },
             ]
+  - type: section
+    id: selbst
+    title: "Frau Kramer fragt nach"
+    blocks:
       - type: open-task
         id: be-eigener-beleg
-        task: "Jemand begründet: „Wir brauchen mehr Fahrradständer, weil viele Räder keinen Platz haben.“ Schreib ein Beispiel und dazu einen Beleg. Erfinde die Zahlen und Personen, aber sag, woher der Beleg stammen würde."
+        task: |
+          Tom hat der Schulleiterin Frau Kramer geschrieben: „Wir brauchen mehr Fahrradständer, weil viele Räder keinen Platz
+          haben.“ Sie fragt zurück: „Kommt das wirklich oft vor?“ Tom hat drei Notizen (ausgedacht):
+
+          - **A:** „Am Dienstag fiel Selins Rad um, weil es an der Mauer lehnte.“
+          - **B:** „Der Hausmeister sagt: Die Ständer sind schon zwölf Jahre alt.“
+          - **C:** „Die Fahrrad-AG hat fünf Tage lang morgens gezählt: Es waren immer mehr als 55 Räder, aber es gibt nur 40
+            Plätze.“
+
+          Schreib Toms Antwort an Frau Kramer. Erkläre danach Tom, warum er dafür nicht A und nicht B nehmen soll.
         points:
-          - text: Mein Beispiel erzählt einen einzelnen Fall.
+          - text: "In der Antwort an Frau Kramer steht die Zählung: an fünf Tagen mehr als 55 Räder, aber nur 40 Plätze."
             source: /argument/beleg/#regel
-          - text: Mein Beleg gilt für mehr als einen Fall.
+          - text: "A ist nur ein einzelner Fall (ein Beispiel). Er zeigt nicht, wie oft Plätze fehlen."
             source: /argument/beleg/#regel
-          - text: Beide handeln davon, dass der Platz fehlt.
-            source: /argument/beleg/#uebung
-          - text: Ich nenne, woher die Zahl oder die Aussage stammt.
+          - text: "B passt nicht: Wie alt die Ständer sind, sagt nichts darüber, ob der Platz reicht."
             source: /argument/beleg/#regel
         solution: |
-          Beispiel: „Am Freitag lehnte Selins Rad an der Mauer, weil alle Ständer voll waren.“
-          Beleg: „Die Fahrrad-AG hat eine Woche lang jeden Morgen gezählt: 64 Räder stehen dort, aber es gibt nur 40 Ständer.“
+          An Frau Kramer: „Ja, das kommt jeden Tag vor. Die Fahrrad-AG hat fünf Tage lang gezählt: Immer standen mehr als 55 Räder
+          da, es gibt aber nur 40 Plätze.“
+
+          An Tom: „A erzählt nur von einem Rad an einem Tag. B sagt, wie alt die Ständer sind, und nicht, ob Platz fehlt.“

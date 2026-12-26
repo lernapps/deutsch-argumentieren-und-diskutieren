@@ -8,32 +8,48 @@ scope: |
   fügt hinzu, „noch wichtiger ist“ und „vor allem aber“ kündigen etwas Stärkeres an. „vor allem aber“ steht vor dem
   stärksten Argument. Ein argumentierender Text nennt die These und dann die Argumente in steigender Reihenfolge.
 blocks:
+  - type: text
+    text: |
+      Du weißt jetzt, welches Argument schwer wiegt. Wenn du vor der Klasse sprichst, sagst du oft mehrere. Dann kommt es auch
+      auf die Reihenfolge an, damit am Ende nicht das Schwächste im Ohr bleibt.
+
   - type: section
     id: einstieg
-    title: Zwei Reihenfolgen
+    title: Zweimal dieselbe Rede
     blocks:
+      - type: example
+        title: Zwei Fassungen (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Rede 1:** „Wir brauchen neue Bänke. Viele finden keinen Platz zum Essen. Außerdem splittert das Holz. Und
+              schön sind die alten auch nicht.“
+
+              **Rede 2:** „Wir brauchen neue Bänke. Schön sind die alten nicht. Außerdem splittert das Holz. Vor allem aber
+              finden viele keinen Platz zum Essen.“
       - type: single-choice
         id: os-raten
-        text: "Leo will im Klassenrat für neue Bänke sein. Er hat ein schwaches und ein starkes Argument. Wie baut er seinen Beitrag?"
+        text: Beide Reden nennen dieselben Gründe. Warum wirkt Rede 2 am Ende stärker?
         options:
-          - text: "Er sagt nur das starke, denn ein schwaches schadet jedem Beitrag."
+          - text: Sie nennt ganz zum Schluss noch einen zusätzlichen neuen Grund.
             correct: false
-            info: "Auch ein schwächeres Argument kann helfen, wenn es vorangeht."
-          - text: "Er beginnt mit dem starken und hört mit dem schwachen ruhig auf."
+            info: Zähl nach. Beide Reden haben drei Gründe.
+          - text: Sie lässt den schwachen Grund über das Aussehen einfach weg.
             correct: false
-            info: "Dann klingt der Beitrag am Ende schwächer, als er ist. Was bleibt im Ohr?"
-          - text: "Er beginnt mit dem schwachen und endet mit dem starken."
+            info: Der Grund steht auch in Rede 2, nur an einer anderen Stelle.
+          - text: Sie hört mit dem Grund auf, der am meisten zählt.
             correct: true
-            info: "So wird der Beitrag immer stärker, und das Beste bleibt am Ende im Kopf."
-        explanation: Diese Reihenfolge heißt steigernd.
+            info: In Rede 1 wird es nach dem ersten Satz immer schwächer.
+        explanation: Dieselben Gründe wirken verschieden, je nachdem, was zuletzt kommt.
   - type: section
     id: regel
     title: Steigernd aufbauen
     blocks:
       - type: text
         text: |
-          **These, dann Argumente von leicht nach schwer.** Gleich schwere dürfen die Plätze tauschen. Zwischen den
-          Argumenten stehen Überleitungen, die die Steigerung zeigen.
+          Rede 2 ist **steigernd** gebaut: erst das leichteste Argument, dann ein schwereres, das stärkste zuletzt, weil es
+          am Ende im Kopf bleibt. Gleich schwere dürfen die Plätze tauschen. Damit die Zuhörenden merken, dass es aufwärts
+          geht, verbindest du die Argumente mit Überleitungen:
       - type: table
         caption: Überleitungen in der Reihenfolge eines Textes
         header: [Stelle, Überleitung]
@@ -42,13 +58,11 @@ blocks:
           - ["ein weiteres", "Außerdem …"]
           - ["ein schwereres", "Noch wichtiger ist, dass …"]
           - ["das stärkste, zuletzt", "Vor allem aber …"]
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              „Vor allem aber“ vor ein leichtes Argument zu setzen. Die Überleitung verspricht dann etwas, das nicht
-              kommt.
+      - type: text
+        text: |
+          „Vor allem aber“ verspricht das Stärkste. Steht es vor etwas Leichtem, warten alle auf etwas, das nicht kommt.
+
+          **Merke: Erst die These, dann die Argumente von leicht nach schwer.**
   - type: section
     id: uebung
     title: Übungen
@@ -131,21 +145,31 @@ blocks:
             correct: true
             info: "Eine Person, dann viele ohne Beleg, dann viele mit Beleg."
         explanation: Auch bei Argumenten dagegen steigert man von leicht nach schwer.
+  - type: section
+    id: selbst
+    title: "Leos Nachricht"
+    blocks:
       - type: open-task
         id: os-text
         task: |
-          Schreib einen kurzen Text mit These und drei Argumenten zur Frage „Soll es eine Stunde Sport mehr geben?“.
-          Ordne steigernd und verbinde mit Überleitungen. Zahlen und Personen darfst du erfinden.
+          Leo will Herrn Brandt schreiben und zeigt dir vorher die Nachricht (ausgedacht):
+
+          „Die große Pause soll zehn Minuten länger werden. Vor allem aber ist es um diese Zeit draußen schön. Außerdem haben in
+          einer Umfrage 14 von 26 aus unserer Klasse gesagt, dass sie ihr Brot nicht schaffen und hungrig im Unterricht sitzen.
+          Noch wichtiger ist, dass ich dann länger Tischtennis spielen kann.“
+
+          Bau die Nachricht um und erkläre Leo in zwei Sätzen, warum.
         points:
-          - text: Mein Text beginnt mit einer klaren These.
-            source: /argument/beleg/#regel
-          - text: Die Argumente werden von leicht nach schwer stärker.
+          - text: "Der Hunger steht zuletzt: Er trifft viele, stört das Lernen und ist mit der Umfrage belegt."
             source: /ordnen/steigern/#regel
-          - text: Überleitungen zeigen die Steigerung, „vor allem aber“ steht vor dem stärksten.
+          - text: "Das Tischtennis steht vor den beiden anderen, weil es dort nur um Leo geht."
             source: /ordnen/steigern/#regel
-          - text: Jedes Argument hat eine Begründung.
-            source: /argument/pruefen/#regel
+          - text: "„Vor allem aber“ steht jetzt vor dem Hunger und nicht mehr vor dem schönen Wetter."
+            source: /ordnen/steigern/#regel
         solution: |
-          Ich bin für eine Stunde Sport mehr. Zunächst macht Sport vielen Spaß. Außerdem sitzen wir sonst den ganzen
-          Vormittag. Vor allem aber kann sich danach jeder besser konzentrieren: Die Schulärztin sagt, dass Bewegung
-          wach macht.
+          „Die große Pause soll zehn Minuten länger werden. Zunächst könnte ich dann länger Tischtennis spielen. Außerdem ist es um
+          diese Zeit draußen schön. Vor allem aber schaffen viele ihr Brot nicht: In einer Umfrage haben 14 von 26 aus unserer
+          Klasse gesagt, dass sie hungrig im Unterricht sitzen.“
+
+          An Leo: „Das Tischtennis nützt nur dir, deshalb steht es vorn. Der Hunger trifft viele und das Lernen, deshalb kommt er
+          zum Schluss.“

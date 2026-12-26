@@ -7,32 +7,37 @@ scope: |
   Lernen wiegen schwerer als etwas Schönes oder Lustiges)? Ist es belegt? Wie stark ein Argument ist, bleibt eine
   Abwägung. Nur ein vollständiges Argument mit Begründung bekommt ein Gewicht; Beispiel oder Beleg stützen es.
 blocks:
+  - type: text
+    text: |
+      Du kannst prüfen, ob ein Argument hält. Oft halten aber mehrere. Wenn die Bürgermeisterin nur kurz Zeit hat oder du im
+      Klassenrat nur einmal drankommst, musst du wissen, welches am meisten zählt.
+
   - type: section
     id: einstieg
-    title: Was wiegt mehr?
+    title: Alle drei stimmen
     blocks:
       - type: single-choice
         id: og-raten
-        text: "Die Klasse streitet über einen Zebrastreifen. Welches Argument dafür sollte die Bürgermeisterin am meisten beeindrucken?"
+        text: "Die Klasse will einen Zebrastreifen. Alle drei Sätze dafür sind wahr. Welcher sollte die Bürgermeisterin am meisten beeindrucken?"
         options:
           - text: "Mit einem Zebrastreifen hätte unsere Straße so ein Zeichen wie die Nachbarstraße."
             correct: false
             info: "Ein Zeichen wie nebenan ändert nichts daran, ob jemandem etwas passiert."
           - text: "Ohne Zebrastreifen müssen alle Kinder zwischen parkenden Autos über die Straße."
             correct: true
-            info: "Viele sind betroffen, und es geht um die Sicherheit."
+            info: "Alle Kinder sind betroffen, und es geht um ihre Sicherheit."
           - text: "Ein Zebrastreifen würde einigen Anwohnern den Weg zum Bäcker verkürzen."
             correct: false
-            info: "Das hilft nur wenigen. Frag: Wie viele betrifft es?"
-        explanation: Argumente wiegen verschieden schwer. Dafür gibt es drei Fragen.
+            info: "Das hilft nur wenigen, und die Folge ist klein."
+        explanation: Wahr sind alle drei. Sie zählen nur verschieden viel.
   - type: section
     id: regel
-    title: Drei Fragen
+    title: Wie schwer wiegt ein Argument?
     blocks:
       - type: text
         text: |
-          Stell an jedes Argument dieselben drei Fragen. Je öfter die Antwort „viele“, „schwer“ oder „ja“ ist, desto
-          mehr wiegt es. Das bleibt eine Abwägung: Manchmal sehen zwei Menschen das Gewicht verschieden.
+          Der Satz mit den parkenden Autos gewinnt, weil er **alle** Kinder betrifft und weil es um ihre **Sicherheit**
+          geht, nicht um ein Zeichen oder ein paar Schritte. Wie schwer ein Argument wiegt, findest du mit drei Fragen:
       - type: table
         caption: Drei Fragen an ein Argument
         header: [Frage, wiegt leicht, wiegt schwer]
@@ -43,22 +48,12 @@ blocks:
           - ["Ist es belegt?", "nur gesagt", "gezählt, befragt, von einer Fachperson"]
       - type: text
         text: |
-          Steht im Satz schon, woher man es weiß („Die Polizei hat gemessen: …“), dann sind Begründung und Beleg in
-          einem Satz verbunden.
-      - type: example
-        title: Zwei Argumente für Trinkwasser
-        blocks:
-          - type: text
-            text: |
-              „Ich mag Wasser.“ und „Die Schulärztin sagt: Wer zu wenig trinkt, bekommt Kopfweh.“ Das zweite wiegt
-              schwerer: Es geht um die Gesundheit, und eine Fachperson stützt es.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Nicht das Lustigste oder das, was **dir** am wichtigsten ist, wiegt am schwersten. Denk an die, die
-              entscheiden: Warum sollte sie das überzeugen?
+          Die Anzahl allein entscheidet nicht: Etwas Angenehmes für alle kann weniger wiegen als eine ernste Folge für
+          wenige. Deshalb bleibt es eine Abwägung, und zwei Menschen können das Gewicht verschieden sehen. Steht im Satz
+          schon, woher man es weiß („Die Polizei hat gemessen: …“), dann sind Begründung und Beleg in einem Satz
+          verbunden.
+
+          **Merke: Stell immer alle drei Fragen, nicht nur „Wie viele?“.**
   - type: section
     id: uebung
     title: Übungen
@@ -125,19 +120,32 @@ blocks:
           - left: "Mit Brunnen schreibt jeder in jedem Fach bessere Noten, das weiß man einfach."
             right: "Nicht belegt"
         explanation: "Die drei Fragen heißen: Wie viele betrifft es? Wie schwer wiegt die Folge? Ist es belegt?"
+  - type: section
+    id: selbst
+    title: "Geld für nur ein Vorhaben"
+    blocks:
       - type: open-task
         id: og-urteil
         task: |
-          Thema: Fahrradständer. Argument 1: „Viele Räder liegen übereinander und werden beschädigt.“ Argument 2: „Der
-          Hausmeister hat gezählt: In diesem Monat sind zwei Kinder über Räder am Eingang gestolpert.“ Welches wiegt
-          schwerer? Begründe mit den drei Fragen und sag, was dir für ein sicheres Urteil fehlt.
+          Die Schülervertretung hat Geld für nur **ein** Vorhaben. Zwei Anträge liegen auf dem Tisch (ausgedacht):
+
+          - **A, Sitzsäcke für die Pausenhalle:** „In unserer Umfrage haben sich 400 von 600 Kindern Sitzsäcke gewünscht, weil man
+            darauf gemütlicher sitzt als auf den Stühlen.“
+          - **B, eine Rampe vor der Bücherei:** „Vor der Tür sind drei Stufen, sagt der Hausmeister. Zwei Kinder, die einen
+            Rollstuhl benutzen, kommen deshalb nicht hinein.“
+
+          Schreib der Schülervertretung, welches Vorhaben du wählst. Nutze die drei Fragen und geh auch darauf ein, was für das
+          andere spricht.
         points:
-          - text: Ich habe alle drei Fragen an beide Argumente gestellt.
+          - text: "Ich habe verglichen, wie viele es betrifft: 400 Kinder wünschen sich Sitzsäcke, die Rampe brauchen zwei."
             source: /ordnen/gewicht/#regel
-          - text: Ich sage, welches schwerer wiegt, und warum.
+          - text: "Ich habe die Folge für die zwei bedacht: Ohne Rampe kommen sie gar nicht hinein. Ohne Sitzsäcke sitzt man nur weniger gemütlich."
             source: /ordnen/gewicht/#regel
-          - text: Ich nenne, was noch nicht belegt ist.
+          - text: "Ich habe entschieden und gesagt, welche Frage den Ausschlag gibt und was trotzdem für das andere Vorhaben spricht."
             source: /ordnen/gewicht/#regel
         solution: |
-          Argument 2 wiegt wohl schwerer: Es geht um Verletzungen und ist gezählt. Argument 1 betrifft mehr Kinder,
-          aber nur ihre Räder, und niemand hat nachgezählt. Sicherer wäre das Urteil mit einer Zählung der Schäden.
+          „Ich bin für die Rampe. Für die Sitzsäcke spricht, dass viel mehr Kinder sie sich wünschen, nämlich 400. Aber dabei geht
+          es darum, gemütlicher zu sitzen. Ohne Rampe kommen zwei Kinder überhaupt nicht in die Bücherei. Diese Folge wiegt
+          schwerer als die große Zahl. Beides ist belegt.“
+
+          Wer die Sitzsäcke wählt, muss auch erklären, wie die zwei Kinder trotzdem in die Bücherei kommen sollen.
